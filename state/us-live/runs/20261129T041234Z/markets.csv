@@ -1,0 +1,6 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20261129T041234Z,aec-utr-agufed-crofra-2026-11-28,utr-agufed-crofra-2026-11-28,Federico Aguilar Cardozo vs. Francisco Crosio,1795925554.3,1795879800.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261129T041234Z,aec-utr-traemm-nanlea-2026-11-28,utr-traemm-nanlea-2026-11-28,Emma Tran vs. Leana Nannapaneni,1795925554.3,1795838700.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261129T041234Z,aec-utr-tsaval-quioli-2026-11-29,utr-tsaval-quioli-2026-11-29,Valenova Tsai vs. Olivia Quigley,1795925554.3,1795853100.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261129T041234Z,aec-utr-pattho-bagdim-2026-11-29,utr-pattho-bagdim-2026-11-29,Thomas Patton vs. Dimitri Bagaric,1795925554.3,1795924800.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261129T041234Z,aec-utr-ishhar-niemar-2026-11-29,utr-ishhar-niemar-2026-11-29,Haruto Ishikawa vs. Marcus Nield,1795925554.3,1795923900.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
