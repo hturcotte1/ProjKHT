@@ -1,3 +1,6 @@
 run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
 20261129T141144Z,aec-utr-traemm-nanlea-2026-11-28,utr-traemm-nanlea-2026-11-28,Emma Tran vs. Leana Nannapaneni,1795961504.7,1795838700.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
 20261129T141144Z,aec-utr-tsaval-quioli-2026-11-29,utr-tsaval-quioli-2026-11-29,Valenova Tsai vs. Olivia Quigley,1795961504.7,1795853100.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261129T141144Z,aec-utr-dorluc-viebru-2026-11-29,utr-dorluc-viebru-2026-11-29,Luciano Doria vs. Bruno Vietri,1795965314.7,1795966200.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261129T141144Z,aec-utr-crofra-jarnic-2026-11-29,utr-crofra-jarnic-2026-11-29,Francisco Crosio vs. Nicolas Jara Lozano,1795965314.7,1795966200.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261129T141144Z,aec-utr-fraped-mentad-2026-11-29,utr-fraped-mentad-2026-11-29,Santiago Pedro Franchini vs. Tadeo Meneo,1795965314.7,1795966200.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
