@@ -1,22 +1,22 @@
-# Paper orders before games on Polymarket US: run ended 2026-11-29 09:11 UTC
+# Paper orders before games on Polymarket US: run ended 2026-11-29 14:11 UTC
 
 A simulation. No orders are placed and no key is used. What this is for, and the rules: docs/09_sports_rewards.md.
 
-- ran for 299 minutes; 150 rounds of readings; 62,868 order books read; 0 errors
-- games followed in their six hours before the start: 651; with a price to rest at: 557
-- times a resting order would have been traded against: 905
+- ran for 299 minutes; 150 rounds of readings; 56,335 order books read; 0 errors
+- games followed in their six hours before the start: 653; with a price to rest at: 551
+- times a resting order would have been traded against: 534
 
 By reward programme, for orders of 100 contracts on each side. The reward is what the published formula gives, before the $1 minimum; it is not money anyone has been paid.
 
 | Programme | Games | Pool a game | Hours watched | Of them quoted | Share of the score | Reward by formula | Times traded against |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| itf_moneyline_dayof_20261018 | 333 | $12.00 | 1,086 | 95% | 25% | $527.72 | 288 |
-| table_tennis_moneyline_day_of_20261018 | 222 | $1.67 | 647 | 31% | 57% | $52.86 | 106 |
-| atp_wta_moneyline_day_of_20261018 | 56 | $40.00 | 195 | 100% | 1% | $15.30 | 169 |
-| utr_moneyline_day_of_20261008 | 19 | $10.00 | 80 | 48% | 31% | $19.55 | 3 |
-| esports_moneyline_pre_game_20261008 | 17 | $10.00 | 49 | 98% | 12% | $9.27 | 313 |
-| darts_moneyline_day_of_20260924 | 2 | $5.00 | 3 | 100% | 10% | $0.24 | 0 |
-| cricket_moneyline_dayof_20260924 | 1 | $15.00 | 4 | 100% | 1% | $0.14 | 25 |
-| doubles_moneyline_day_of_20261018 | 1 | $10.00 | 1 | 100% | 14% | $0.28 | 1 |
+| itf_moneyline_dayof_20261018 | 310 | $12.00 | 919 | 92% | 25% | $426.96 | 218 |
+| table_tennis_moneyline_day_of_20261018 | 240 | $1.67 | 653 | 26% | 58% | $32.53 | 78 |
+| atp_wta_moneyline_day_of_20261018 | 56 | $40.00 | 153 | 98% | 1% | $6.68 | 115 |
+| esports_moneyline_pre_game_20261008 | 21 | $10.00 | 54 | 89% | 19% | $15.24 | 83 |
+| utr_moneyline_day_of_20261008 | 20 | $10.00 | 42 | 45% | 26% | $8.14 | 20 |
+| darts_moneyline_day_of_20260924 | 4 | $5.00 | 17 | 100% | 25% | $3.63 | 9 |
+| doubles_moneyline_day_of_20261018 | 1 | $10.00 | 5 | 100% | 37% | $2.80 | 5 |
+| nhl_regular_moneyline_day_of_20261018 | 1 | $33.00 | 1 | 100% | 0% | $0.02 | 6 |
 
 The judged totals over all runs are in reports/research/usr_summary.txt (scripts/us_rewards_score.py).
