@@ -1,6 +1,6 @@
 # Account status (paper)
 
-As of 2026-11-28 21:21 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-11-29 02:26 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
@@ -20,13 +20,13 @@ As of 2026-11-28 21:21 UTC. Started 2026-11-10 20:50 UTC.
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
 | Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.969 | $-0.24 | 61 |
-| US recession by end of 2026? | No | 20.4 | 0.979 | 0.969 | $-0.21 | 63 |
+| US recession by end of 2026? | No | 20.4 | 0.979 | 0.970 | $-0.19 | 63 |
 | 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.983 | $+0.21 | 64 |
 | Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.950 | $+0.00 | 64 |
 | Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.940 | $+0.11 | 81 |
 | Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.964 | $-0.18 | 92 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.953 | $-0.33 | 92 |
-| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.910 | $-1.45 | 106 |
+| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.908 | $-1.49 | 106 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.959 | $+0.99 | 123 |
 | Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.940 | $-0.21 | 123 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.935 | $-0.17 | 123 |
@@ -36,7 +36,7 @@ As of 2026-11-28 21:21 UTC. Started 2026-11-10 20:50 UTC.
 | Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.930 | $-0.21 | 123 |
 | Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.949 | $+0.08 | 123 |
 | Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.971 | $-0.04 | 123 |
-| Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.922 | $-0.29 | 141 |
+| Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.923 | $-0.27 | 141 |
 | Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.930 | $-0.06 | 141 |
 
 ## Resting orders
@@ -67,4 +67,4 @@ As of 2026-11-28 21:21 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-64 cycles from 2026-11-10 20:50 UTC to 2026-11-28 21:21 UTC; equity $1,000.00 → $996.00. The longest gap between two cycles was 12.1 hours.
+65 cycles from 2026-11-10 20:50 UTC to 2026-11-29 02:26 UTC; equity $1,000.00 → $996.00. The longest gap between two cycles was 12.1 hours.
