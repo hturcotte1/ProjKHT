@@ -1,0 +1,6 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20261130T050922Z,aec-utr-khalaq-dwyali-2026-11-29,utr-khalaq-dwyali-2026-11-29,Laquisa Khan vs. Aliyah Dwyer,1796015362.8,1796011800.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261130T050922Z,aec-utr-conluc-jonsco-2026-11-29,utr-conluc-jonsco-2026-11-29,Luca Connaughton vs. Scott Jones,1796015362.8,1796008500.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261130T050922Z,aec-utr-traemm-nanlea-2026-11-28,utr-traemm-nanlea-2026-11-28,Emma Tran vs. Leana Nannapaneni,1796015362.8,1795838700.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261130T050922Z,aec-utr-tsaval-quioli-2026-11-29,utr-tsaval-quioli-2026-11-29,Valenova Tsai vs. Olivia Quigley,1796015362.8,1795853100.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261130T050922Z,aec-utr-simash-tsaval-2026-11-30,utr-simash-tsaval-2026-11-30,Ashleigh Simes vs. Valenova Tsai,1796015362.8,1796009400.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
