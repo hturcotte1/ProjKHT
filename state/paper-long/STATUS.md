@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-11-29 19:13 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-11-30 01:30 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $996.51 |
+| Equity (positions marked at the bid) | $995.04 |
 | Starting bankroll | $1,000.00 |
-| Change | $-3.49 (-0.35%) |
+| Change | $-4.96 (-0.50%) |
 | Cash | $619.78 |
 | In positions (cost) | $380.22 |
 | Realised profit | $+0.00 |
@@ -21,21 +21,21 @@ As of 2026-11-29 19:13 UTC. Started 2026-11-10 20:50 UTC.
 |---|---|---:|---:|---:|---:|---:|
 | Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.971 | $-0.20 | 60 |
 | US recession by end of 2026? | No | 20.4 | 0.979 | 0.970 | $-0.19 | 62 |
-| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.983 | $+0.21 | 63 |
-| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.950 | $+0.00 | 63 |
+| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.977 | $+0.08 | 63 |
+| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.940 | $-0.21 | 63 |
 | Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.940 | $+0.11 | 80 |
-| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.980 | $+0.14 | 91 |
-| Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.953 | $-0.33 | 91 |
-| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.912 | $-1.41 | 105 |
+| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.981 | $+0.16 | 91 |
+| Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.941 | $-0.58 | 91 |
+| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.918 | $-1.28 | 105 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.959 | $+0.99 | 122 |
 | Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.940 | $-0.21 | 122 |
-| Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.937 | $-0.13 | 122 |
-| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.910 | $+0.00 | 122 |
-| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.850 | $-1.78 | 122 |
-| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.963 | $-0.14 | 122 |
+| Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.934 | $-0.19 | 122 |
+| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.920 | $+0.22 | 122 |
+| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.790 | $-3.07 | 122 |
+| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.966 | $-0.07 | 122 |
 | Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.930 | $-0.21 | 122 |
 | Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.947 | $+0.04 | 122 |
-| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.969 | $-0.08 | 122 |
+| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.971 | $-0.04 | 122 |
 | Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.924 | $-0.25 | 140 |
 | Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.930 | $-0.06 | 140 |
 
@@ -67,4 +67,4 @@ As of 2026-11-29 19:13 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-67 cycles from 2026-11-10 20:50 UTC to 2026-11-29 19:13 UTC; equity $1,000.00 → $996.51. The longest gap between two cycles was 12.1 hours.
+68 cycles from 2026-11-10 20:50 UTC to 2026-11-30 01:30 UTC; equity $1,000.00 → $995.04. The longest gap between two cycles was 12.1 hours.

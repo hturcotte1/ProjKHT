@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-11-29 19:13 UTC. Started 2026-11-10 07:37 UTC.
+As of 2026-11-30 01:29 UTC. Started 2026-11-10 07:37 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,004.25 |
+| Equity (positions marked at the bid) | $1,002.34 |
 | Starting bankroll | $1,000.00 |
-| Change | $+4.25 (+0.42%) |
+| Change | $+2.34 (+0.23%) |
 | Cash | $209.39 |
 | In positions (cost) | $791.29 |
 | Realised profit | $+0.68 |
@@ -23,28 +23,28 @@ As of 2026-11-29 19:13 UTC. Started 2026-11-10 07:37 UTC.
 | Iran leadership change by November 30? | No | 20.5 | 0.977 | 0.997 | $+0.41 | 1 |
 | Russia x Ukraine ceasefire agreement by November 30, 2026? | No | 20.8 | 0.960 | 0.995 | $+0.73 | 1 |
 | FAA outage attributed to hack? | No | 20.0 | 0.979 | 0.995 | $+0.32 | 1 |
-| US-Iran Final Nuclear Deal by November 30, 2026? | No | 6.4 | 0.968 | 0.994 | $+0.17 | 1 |
+| US-Iran Final Nuclear Deal by November 30, 2026? | No | 6.4 | 0.968 | 0.998 | $+0.19 | 1 |
 | Bab el-Mandeb Strait effectively closed by November 30? | No | 20.6 | 0.969 | 0.998 | $+0.60 | 1 |
-| NATO x Russia military clash by November 30, 2026? | No | 20.4 | 0.978 | 0.990 | $+0.25 | 1 |
+| NATO x Russia military clash by November 30, 2026? | No | 20.4 | 0.978 | 0.986 | $+0.16 | 1 |
 | Will WTI Crude Oil (WTI) hit (HIGH) $125 in November? | No | 20.7 | 0.969 | 0.997 | $+0.57 | 1 |
 | UAE x Saudi Arabia sever diplomatic relations in 2026? | No | 20.6 | 0.969 | 0.977 | $+0.17 | 32 |
 | China x Japan military clash before 2027? | No | 18.5 | 0.978 | 0.975 | $-0.06 | 32 |
-| Will Missouri enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.972 | 0.982 | $+0.20 | 32 |
-| Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.964 | $+0.04 | 32 |
+| Will Missouri enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.972 | 0.981 | $+0.18 | 32 |
+| Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.965 | $+0.06 | 32 |
 | France declares state of emergency by December 31, 2026? | No | 20.6 | 0.969 | 0.986 | $+0.35 | 32 |
 | Will Ukraine agree to give up the rest of Donbas by December 31, 2026? | No | 5.0 | 0.963 | 0.977 | $+0.07 | 32 |
-| Zelenskyy out as Ukraine president by end of 2026? | No | 20.8 | 0.961 | 0.987 | $+0.54 | 32 |
-| Will Anthony Fauci be arrested before 2027? | No | 20.6 | 0.970 | 0.969 | $-0.02 | 32 |
-| Will Russia enter Kramatorsk by December 31, 2026? | No | 20.8 | 0.960 | 0.950 | $-0.21 | 32 |
-| NATO article 5 before 2027? | No | 20.6 | 0.973 | 0.977 | $+0.08 | 32 |
+| Zelenskyy out as Ukraine president by end of 2026? | No | 20.8 | 0.961 | 0.988 | $+0.56 | 32 |
+| Will Anthony Fauci be arrested before 2027? | No | 20.6 | 0.970 | 0.975 | $+0.10 | 32 |
+| Will Russia enter Kramatorsk by December 31, 2026? | No | 20.8 | 0.960 | 0.957 | $-0.06 | 32 |
+| NATO article 5 before 2027? | No | 20.6 | 0.973 | 0.976 | $+0.06 | 32 |
 | Will Russia capture Sloviansk by December 31? | No | 0.5 | 0.965 | 0.976 | $+0.01 | 32 |
 | Trump out as President before 2027? | No | 20.5 | 0.977 | 0.985 | $+0.16 | 32 |
-| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.910 | $-1.04 | 32 |
+| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.832 | $-2.67 | 32 |
 | Delcy Rodríguez out as leader of Venezuela by December 31, 2026? | No | 20.8 | 0.964 | 0.943 | $-0.44 | 32 |
 | Andrew Tate released from custody by December 31, 2026? | No | 20.6 | 0.971 | 0.942 | $-0.60 | 32 |
 | Will Trump recognize Somaliland before 2027? | No | 20.9 | 0.957 | 0.963 | $+0.13 | 32 |
 | Will the U.S. invade Cuba in 2026? | No | 20.5 | 0.977 | 0.980 | $+0.06 | 32 |
-| China x Taiwan military clash before 2027? | No | 6.6 | 0.968 | 0.978 | $+0.07 | 32 |
+| China x Taiwan military clash before 2027? | No | 6.6 | 0.968 | 0.976 | $+0.05 | 32 |
 | Will Russia capture Lyman by December 31, 2026? | No | 20.8 | 0.963 | 0.982 | $+0.39 | 32 |
 | JD Vance out as VP by December 31? | No | 20.5 | 0.977 | 0.970 | $-0.14 | 32 |
 | Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.8 | 0.961 | 0.955 | $-0.12 | 32 |
@@ -54,7 +54,7 @@ As of 2026-11-29 19:13 UTC. Started 2026-11-10 07:37 UTC.
 | Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 16.2 | 0.960 | 0.976 | $+0.26 | 32 |
 | Milei out as President of Argentina before 2027? | No | 20.5 | 0.975 | 0.982 | $+0.14 | 32 |
 | Cuban regime falls in 2026? | No | 20.5 | 0.974 | 0.977 | $+0.06 | 32 |
-| Will Russia capture Orikhiv by December 31, 2026? | No | 20.9 | 0.955 | 0.954 | $-0.02 | 32 |
+| Will Russia capture Orikhiv by December 31, 2026? | No | 20.9 | 0.955 | 0.931 | $-0.50 | 32 |
 | US x Russia military clash by December 31, 2026? | No | 20.5 | 0.974 | 0.973 | $-0.02 | 32 |
 | U.S. agrees to a new trade deal with "Pakistan" before 2027? | No | 20.6 | 0.971 | 0.966 | $-0.11 | 32 |
 | Will Austria recognize Palestine before 2027? | No | 20.8 | 0.962 | 0.971 | $+0.18 | 32 |
@@ -93,4 +93,4 @@ As of 2026-11-29 19:13 UTC. Started 2026-11-10 07:37 UTC.
 
 ## Equity history
 
-73 cycles from 2026-11-10 07:37 UTC to 2026-11-29 19:12 UTC; equity $999.24 → $1,004.25. The longest gap between two cycles was 12.1 hours.
+74 cycles from 2026-11-10 07:37 UTC to 2026-11-30 01:29 UTC; equity $999.24 → $1,002.34. The longest gap between two cycles was 12.1 hours.
