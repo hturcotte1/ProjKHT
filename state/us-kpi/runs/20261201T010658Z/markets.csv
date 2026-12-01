@@ -113,3 +113,8 @@ run,slug,program,pool,target,discount,max_spread,period,question,window_start,wi
 20261201T010658Z,kpic-zs-q1arr-2026-12-02-above-3pt88b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Zscaler Q1 FY2027 Total ARR?,,,1797480000.0,,1796087230.3,,1795229912.0,after
 20261201T010658Z,kpic-zs-q1arr-2026-12-02-above-3pt89b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Zscaler Q1 FY2027 Total ARR?,,,1797480000.0,,1796087230.3,,1795229912.0,after
 20261201T010658Z,kpic-zs-q1eps-2026-12-02-above-1pt19,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Will Zscaler (ZS) beat Q1 FY2027 quarterly earnings?,,,1797480000.0,,1796087230.3,,1795229794.0,after
+20261201T010658Z,kpic-ant-fy27rev-2028-02-24-above-100b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Anthropic FY2027 Revenue?,,,1836273600.0,,1796090881.2,,1796089416.0,
+20261201T010658Z,kpic-ant-fy27rev-2028-02-24-above-120b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Anthropic FY2027 Revenue?,,,1836273600.0,,1796090881.2,,1796089416.0,
+20261201T010658Z,kpic-ant-fy27rev-2028-02-24-above-140b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Anthropic FY2027 Revenue?,,,1836273600.0,,1796090881.2,,1796089416.0,
+20261201T010658Z,kpic-ant-fy27rev-2028-02-24-above-160b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Anthropic FY2027 Revenue?,,,1836273600.0,,1796090881.2,,1796089416.0,
+20261201T010658Z,kpic-ant-fy27rev-2028-02-24-above-180b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Anthropic FY2027 Revenue?,,,1836273600.0,,1796090881.2,,1796089416.0,
