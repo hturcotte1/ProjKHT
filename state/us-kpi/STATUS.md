@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 01 December 2026, 01:06 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 01 December 2026, 06:05 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261130T200751Z`: 298 minutes, 67,944 readings of 114 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261201T010658Z`: 298 minutes, 70,314 readings of 119 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -17,6 +17,11 @@
 | `kpic-amzn-fy26capex-2027-02-04-above-220b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-amzn-fy26capex-2027-02-04-above-230b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-amzn-fy26capex-2027-02-04-above-240b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-fy27rev-2028-02-24-above-100b` | kpic_20261116 | $250 | 500 | 474 |
+| `kpic-ant-fy27rev-2028-02-24-above-120b` | kpic_20261116 | $250 | 500 | 474 |
+| `kpic-ant-fy27rev-2028-02-24-above-140b` | kpic_20261116 | $250 | 500 | 474 |
+| `kpic-ant-fy27rev-2028-02-24-above-160b` | kpic_20261116 | $250 | 500 | 474 |
+| `kpic-ant-fy27rev-2028-02-24-above-180b` | kpic_20261116 | $250 | 500 | 474 |
 | `kpic-ant-q4rev-2027-02-25-above-20pt5b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q4rev-2027-02-25-above-21pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q4rev-2027-02-25-above-21pt5b` | kpic_20261116 | $250 | 500 | 596 |
