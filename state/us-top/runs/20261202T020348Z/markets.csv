@@ -1,0 +1,7 @@
+run,slug,program,pool,target,discount,max_spread,period,question,window_start,window_end,end,price_to_beat,first_seen,asset,listed,reports
+20261202T020348Z,cpagsp-silver-updown-1d-2026-12-01-2315z,metals_silver_updown_1d_20261110,750.0,3000.0,0.3,0.03,daily_event,Silver Up or Down Daily,1796166900.0,1796248800.0,1796250600.0,43.183,1796177028.8,commodity:silver,1796080514.0,
+20261202T020348Z,cpausp-gold-updown-1d-2026-12-01-2315z,metals_gold_updown_1d_20261110,1000.0,5000.0,0.3,0.03,daily_event,Gold Up or Down Daily,1796166900.0,1796248800.0,1796250600.0,3606.01,1796177028.8,commodity:gold,1796080511.0,
+20261202T020348Z,cpc-btc-updown-1d-2026-12-01-2200z,crypto_btc_updown_1d_20261110,400.0,10000.0,0.3,0.03,daily_event,BTC Up or Down Daily,1796162400.0,1796248800.0,1796250600.0,60315.38,1796177028.8,crypto:btc,1796072419.0,
+20261202T020348Z,cpceth-eth-updown-1d-2026-12-01-2200z,crypto_alt_updown_1d_20261110,150.0,2000.0,0.3,0.05,daily_event,ETH Up or Down Daily,1796162400.0,1796248800.0,1796250600.0,1678.54,1796177028.8,crypto:eth,1796072718.0,
+20261202T020348Z,cpcsol-sol-updown-1d-2026-12-01-2200z,crypto_alt_updown_1d_20261110,150.0,2000.0,0.3,0.05,daily_event,SOL Up or Down Daily,1796162400.0,1796248800.0,1796250600.0,73.155,1796177028.8,crypto:sol,1796073021.0,
+20261202T020348Z,cpcxrp-xrp-updown-1d-2026-12-01-2200z,crypto_alt_updown_1d_20261110,150.0,2000.0,0.3,0.05,daily_event,XRP Up or Down Daily,1796162400.0,1796248800.0,1796250600.0,0.95711,1796177028.8,crypto:xrp,1796073139.0,
