@@ -1,12 +1,12 @@
 Test L3: selling far brackets while the bids are there (docs/11_crypto_us.md, section 13)
-scored 27 November 2026, 09:34 UTC. Paper sales against bids seen in the book. No order was placed.
-recorded: 398,038 readings of 2,404 brackets, from 12 Nov 16:30 to 26 Nov 22:00 UTC
+scored 02 December 2026, 09:07 UTC. Paper sales against bids seen in the book. No order was placed.
+recorded: 525,798 readings of 3,176 brackets, from 12 Nov 16:30 to 01 Dec 22:01 UTC
 
 what became of each bracket followed (a bracket is counted once, by its sale or by how its last reading was judged)
-   trade                                                     369
-   far enough, nobody bidding                               1606
-   not far enough                                            369
-   the index is in this bracket                               60
+   trade                                                     373
+   far enough, nobody bidding                               2234
+   not far enough                                            489
+   the index is in this bracket                               80
 
 L3-all (every sale the rule finds, 2,000 contracts a bracket at most)
      evening  counted  btc_stretches  recorded  sales  of_a_contract_or_more  contracts  tied_up  premium  settled  lost    pnl
@@ -25,6 +25,11 @@ L3-all (every sale the rule finds, 2,000 contracts a bracket at most)
 24 Nov 22:00     True            165      True     18                     18   14052.80 13912.26   127.32     True     0 127.32
 25 Nov 22:00     True            164      True     10                      3    1537.70  1522.32    13.93     True     0  13.93
 26 Nov 22:00     True            165      True      2                      2    1100.34  1089.34     9.97     True     0   9.97
+27 Nov 22:00     True            165      True      0                      0       0.00     0.00     0.00     True     0   0.00
+28 Nov 22:00     True            165      True      2                      2    1673.00  1656.27    15.16     True     0  15.16
+29 Nov 22:00     True            165      True      2                      2    1875.69  1856.93    16.99     True     0  16.99
+30 Nov 22:00     True            165      True      0                      0       0.00     0.00     0.00     True     0   0.00
+01 Dec 22:00     True            165      True      0                      0       0.00     0.00     0.00     True     0   0.00
    by ladder (largest_sale is the most that ladder can lose; still_next: bids sold to that stood as large at the bracket's next reading)
      evening coin horizon  brackets  contracts  premium  tied_up  largest_sale  first_minutes_left  last_minutes_left  nearest still_next  lost    pnl
 12 Nov 22:00  btc   daily        43    23032.2   208.70 22801.87       1980.00                 330                  4   0.0248   43 of 43     0 208.70
@@ -66,6 +71,8 @@ L3-all (every sale the rule finds, 2,000 contracts a bracket at most)
 25 Nov 22:00  btc   daily         7        0.7     0.01     0.69          0.10                 330                294   0.1097     7 of 7     0   0.01
 25 Nov 22:00  xrp   daily         3     1537.0    13.92  1521.63        511.83                 329                227   0.1892     3 of 3     0  13.92
 26 Nov 22:00  xrp   daily         2     1100.3     9.97  1089.34        590.38                 323                309   0.2114     2 of 2     0   9.97
+28 Nov 22:00  xrp   daily         2     1673.0    15.16  1656.27        855.36                 329                283   0.2024     2 of 2     0  15.16
+29 Nov 22:00  btc   daily         2     1875.7    16.99  1856.93       1024.25                 330                314   0.1093     1 of 2     0  16.99
 
 L3-10k ($10,000 to tie up at each settlement time)
      evening  counted  btc_stretches  recorded  sales  of_a_contract_or_more  contracts  tied_up  premium  settled  lost   pnl
@@ -84,6 +91,11 @@ L3-10k ($10,000 to tie up at each settlement time)
 24 Nov 22:00     True            165      True     14                     14   10101.02 10000.00    91.52     True     0 91.52
 25 Nov 22:00     True            164      True     10                      3    1537.70  1522.32    13.93     True     0 13.93
 26 Nov 22:00     True            165      True      2                      2    1100.34  1089.34     9.97     True     0  9.97
+27 Nov 22:00     True            165      True      0                      0       0.00     0.00     0.00     True     0  0.00
+28 Nov 22:00     True            165      True      2                      2    1673.00  1656.27    15.16     True     0 15.16
+29 Nov 22:00     True            165      True      2                      2    1875.69  1856.93    16.99     True     0 16.99
+30 Nov 22:00     True            165      True      0                      0       0.00     0.00     0.00     True     0  0.00
+01 Dec 22:00     True            165      True      0                      0       0.00     0.00     0.00     True     0  0.00
    by ladder (largest_sale is the most that ladder can lose; still_next: bids sold to that stood as large at the bracket's next reading)
      evening coin horizon  brackets  contracts  premium  tied_up  largest_sale  first_minutes_left  last_minutes_left  nearest still_next  lost   pnl
 12 Nov 22:00  btc   daily        10     7101.1    64.37  7030.01        995.05                 330                314   0.1091   10 of 10     0 64.37
@@ -122,9 +134,11 @@ L3-10k ($10,000 to tie up at each settlement time)
 25 Nov 22:00  btc   daily         7        0.7     0.01     0.69          0.10                 330                294   0.1097     7 of 7     0  0.01
 25 Nov 22:00  xrp   daily         3     1537.0    13.92  1521.63        511.83                 329                227   0.1892     3 of 3     0 13.92
 26 Nov 22:00  xrp   daily         2     1100.3     9.97  1089.34        590.38                 323                309   0.2114     2 of 2     0  9.97
+28 Nov 22:00  xrp   daily         2     1673.0    15.16  1656.27        855.36                 329                283   0.2024     2 of 2     0 15.16
+29 Nov 22:00  btc   daily         2     1875.7    16.99  1856.93       1024.25                 330                314   0.1093     1 of 2     0 16.99
 
 Evenings before 13 November were looked at before the rule was fixed. They are shown and counted for nothing.
-Verdict by the bar fixed in advance, for L3-10k: PASSED: 14 evenings, $54.35 an evening on average (at least $50 asked), brackets sold that paid: 0 (none allowed)
+Verdict by the bar fixed in advance, for L3-10k: NOT PASSED: 19 evenings, $41.74 an evening on average (at least $50 asked), brackets sold that paid: 0 (none allowed)
 Test L3 was closed on 18 November 2026 with the verdict of that day (docs/11, section 13). The line above is what the same bar
 reads on everything recorded since, and decides nothing.
 
@@ -146,5 +160,10 @@ the fee of an order placed through the API (0.0695 x price x (1 - price) a contr
 24 Nov 22:00    False      True         18       14052.80   130.87         0         14       10101.02    94.07         0              10             6517.80         60.70              0     True
 25 Nov 22:00    False      True         10        1537.70    14.32         0         10        1537.70    14.32         0              10             1537.70         14.32              0     True
 26 Nov 22:00    False      True          2        1100.34    10.25         0          2        1100.34    10.25         0               2             1100.34         10.25              0     True
+27 Nov 22:00     True      True          0           0.00     0.00         0          0           0.00     0.00         0               0                0.00          0.00              0     True
+28 Nov 22:00     True      True          2        1673.00    15.58         0          2        1673.00    15.58         0               2             1673.00         15.58              0     True
+29 Nov 22:00     True      True          2        1875.69    17.47         0          2        1875.69    17.47         0               1             1034.60          9.63              0     True
+30 Nov 22:00     True      True          0           0.00     0.00         0          0           0.00     0.00         0               0                0.00          0.00              0     True
+01 Dec 22:00     True      True          0           0.00     0.00         0          0           0.00     0.00         0               0                0.00          0.00              0     True
 Evenings before 27 November were scored before L4 was fixed. They are shown and counted for nothing.
-Verdict by the bar fixed in advance, for L4: NOT YET JUDGED: 0 evenings recorded and settled from 27 November, 14 are asked for
+Verdict by the bar fixed in advance, for L4: NOT YET JUDGED: 5 evenings recorded and settled from 27 November, 14 are asked for

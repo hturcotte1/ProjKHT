@@ -1,77 +1,87 @@
 Test R2: resting orders before UTR matches (docs/13_round_six.md, section 3)
-scored 27 November 2026, 09:01 UTC. Paper accounts. No order was placed and no reward was paid to anyone.
+scored 02 December 2026, 09:02 UTC. Paper accounts. No order was placed and no reward was paid to anyone.
 games count from 19 November 2026 (US Eastern)
 
 ===== R2-utr: the rule of R1, 250 contracts a side =====
-games followed since then: 6,463; started more than 12 hours ago: 6,039; of them settled: 6,039
-UTR, 250 contracts a side: reward by the formula $1,583.04; after the $1 minimum $1,544.07; games traded against 234 of 566 (13,353 contracts)
-   fills held to the result $8.51; at the last middle before the start $-745.61; net $1,552.58; a game $2.743; z by date 3.44 over 8 dates
-   if rewards were capped at a share of the account's own executed volume (described only): 100%: $365.92; 50%: $288.49; 10%: $134.74
-       day  games  hours_quoted  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid     net  net_a_game
-2026-11-19    104       183.182           0.569      145.020            24           2512.80             -124.318             10.843  20.702       0.199
-2026-11-20     96       344.842           0.566      288.012            50           3099.69               73.908           -197.456 361.920       3.770
-2026-11-21     72       242.483           0.529      202.066            33           2208.17              104.862           -134.681 306.929       4.263
-2026-11-22     48       150.816           0.581      139.001            24            786.06              -72.143            -49.013  66.857       1.393
-2026-11-23     66       250.376           0.575      216.034            31           1931.10             -230.795           -184.155 -14.760      -0.224
-2026-11-24     66       237.524           0.637      225.230            25            700.88              144.560            -40.059 369.791       5.603
-2026-11-25     60       222.926           0.651      231.282            28           1109.89               -7.102            -62.256 224.180       3.736
-2026-11-26     54       162.071           0.433       97.426            19           1004.15              119.533            -88.829 216.959       4.018
-Verdict by the bar fixed in advance, R2-utr: NOT YET JUDGED: 566 games on 8 US dates; 800 on 12 are asked for
+games followed since then: 10,677; started more than 12 hours ago: 10,076; of them settled: 10,054
+UTR, 250 contracts a side: reward by the formula $2,568.91; after the $1 minimum $2,503.83; games traded against 408 of 939 (21,810 contracts)
+   fills held to the result $-1,377.42; at the last middle before the start $-1,226.44; net $1,126.41; a game $1.200; z by date 1.37 over 13 dates
+   if rewards were capped at a share of the account's own executed volume (described only): 100%: $713.32; 50%: $579.61; 10%: $256.03
+       day  games  hours_quoted  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid      net  net_a_game
+2026-11-19    104       183.182           0.569      145.020            24           2512.80             -124.318             10.843   20.702       0.199
+2026-11-20     96       344.842           0.566      288.012            50           3099.69               73.908           -197.456  361.920       3.770
+2026-11-21     72       242.483           0.529      202.066            33           2208.17              104.862           -134.681  306.929       4.263
+2026-11-22     48       150.816           0.581      139.001            24            786.06              -72.143            -49.013   66.857       1.393
+2026-11-23     66       250.376           0.575      216.034            31           1931.10             -230.795           -184.155  -14.760      -0.224
+2026-11-24     66       237.524           0.637      225.230            25            700.88              144.560            -40.059  369.791       5.603
+2026-11-25     60       222.926           0.651      231.282            28           1109.89               -7.102            -62.256  224.180       3.736
+2026-11-26     55       162.071           0.433       97.426            19           1004.15              119.533            -88.829  216.959       3.945
+2026-11-27     69       204.229           0.575      178.638            30           2077.75             -411.390              5.703 -232.752      -3.373
+2026-11-28     74       201.906           0.540      173.820            32           1366.73               16.534            -89.344  190.354       2.572
+2026-11-29     56       143.202           0.547      128.128            19            258.02              -31.468             -7.098   96.660       1.726
+2026-11-30    104       322.703           0.569      279.894            53           2731.96             -601.387           -341.232 -321.493      -3.091
+2026-12-01     69       237.007           0.548      199.276            40           2022.86             -358.214            -48.866 -158.938      -2.303
+Verdict by the bar fixed in advance, R2-utr: DOES NOT PASS: 939 games on 13 US dates, $1.200 a game, z 1.37 (at least 3 asked)
    UTR at every order size (described; only the size named above is judged)
  contracts_a_side  games  reward_paid  contracts_filled  fills_at_settlement  fills_at_last_mid      net  net_a_game  z_by_date
-               25    566       53.783           2879.34              -74.897           -110.464  -21.115      -0.037     -0.263
-               50    566      351.553           4720.35             -119.089           -212.687  232.464       0.411      1.834
-              100    566      689.678           7563.74             -154.403           -374.757  535.275       0.946      2.445
-              250    566     1544.070          13352.74                8.507           -745.605 1552.577       2.743      3.441
-              500    566     1885.037          19791.75              383.061          -1157.680 2268.098       4.007      2.791
+               25    939       82.535           4980.85             -341.612           -169.515 -259.077      -0.276     -1.984
+               50    939      561.311           8016.33             -571.879           -331.426  -10.569      -0.011     -0.047
+              100    939     1119.254          12621.90             -892.236           -608.616  227.018       0.242      0.578
+              250    939     2503.826          21810.06            -1377.418          -1226.442 1126.408       1.200      1.366
+              500    939     3076.908          31817.88            -1918.588          -1891.670 1158.320       1.234      0.799
    every programme at 250 contracts a side (described)
-                               program  games  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid      net  net_a_game
-          itf_moneyline_dayof_20261018   1405           0.323     3798.394           937         144078.74            -1328.026          -2159.292 2470.367       1.758
-         utr_moneyline_day_of_20261008    566           0.572     1544.070           234          13352.74                8.507           -745.605 1552.577       2.743
-     atp_wta_moneyline_day_of_20261018    405           0.034      209.655           387         100759.13              930.248           -143.871 1139.903       2.815
-   esports_moneyline_pre_game_20261008    377           0.247      442.904           340          82854.14            -1268.997          -1134.450 -826.093      -2.191
-table_tennis_moneyline_day_of_20261018    301           0.591      133.693            94           5866.33             -462.992           -150.142 -329.298      -1.094
-     doubles_moneyline_day_of_20261018    151           0.348      350.761           105          12150.10              304.077           -189.640  654.838       4.337
-       darts_moneyline_day_of_20260924    127           0.570       82.943            30           2306.73              128.468            -10.521  211.411       1.665
- nhl_regular_moneyline_day_of_20261018     53           0.005        0.000            53          26500.00              106.744            106.744  106.744       2.014
-  power_slap_moneyline_day_of_20261006      8           0.661       53.582             4            287.83             -141.174             11.333  -87.592     -10.949
-   ufc_prelim_moneyline_dayof_20260924      7           0.008        0.000             7           3500.00               15.753             15.753   15.753       2.250
-     ufc_main_moneyline_dayof_20260924      5           0.002        0.000             5           2500.00               12.431             12.431   12.431       2.486
-      cricket_moneyline_dayof_20260924      2           0.108        0.000             2           1000.00                1.272              1.272    1.272       0.636
+                               program  games  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid       net  net_a_game
+          itf_moneyline_dayof_20261018   2458           0.343     6849.131          1725         270706.32            -8182.628          -3713.745 -1333.497      -0.543
+         utr_moneyline_day_of_20261008    939           0.566     2503.826           408          21810.06            -1377.418          -1226.442  1126.408       1.200
+     atp_wta_moneyline_day_of_20261018    681           0.040      395.930           647         174460.39             1389.197           -250.093  1785.126       2.621
+   esports_moneyline_pre_game_20261008    546           0.240      621.640           500         131512.14            -2158.334          -1455.741 -1536.694      -2.814
+table_tennis_moneyline_day_of_20261018    541           0.578      280.266           164           8853.99             -414.636           -201.996  -134.371      -0.248
+       darts_moneyline_day_of_20260924    246           0.500      215.928            77           4757.65              355.727            -20.377   571.655       2.324
+     doubles_moneyline_day_of_20261018    197           0.357      454.673           142          16507.76             -285.243           -300.453   169.430       0.860
+ nhl_regular_moneyline_day_of_20261018     89           0.005        0.000            89          44500.00              167.851            167.851   167.851       1.886
+  power_slap_moneyline_day_of_20261006      8           0.661       53.582             4            287.83             -141.174             11.333   -87.592     -10.949
+   ufc_prelim_moneyline_dayof_20260924      7           0.008        0.000             7           3500.00               15.753             15.753    15.753       2.250
+     ufc_main_moneyline_dayof_20260924      5           0.002        0.000             5           2500.00               12.431             12.431    12.431       2.486
+      cricket_moneyline_dayof_20260924      4           0.084        0.000             4           2000.00                2.811              2.811     2.811       0.703
 
 ===== R2-top: orders at the best price itself, 100 contracts a side =====
-games followed since then: 6,463; started more than 12 hours ago: 6,039; of them settled: 6,039
-UTR, 100 contracts a side: reward by the formula $1,260.55; after the $1 minimum $1,216.20; games traded against 291 of 566 (11,480 contracts)
-   fills held to the result $-595.48; at the last middle before the start $-733.28; net $620.72; a game $1.097; z by date 3.11 over 8 dates
-   if rewards were capped at a share of the account's own executed volume (described only): 100%: $448.20; 50%: $339.67; 10%: $152.75
-       day  games  hours_quoted  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid     net  net_a_game
-2026-11-19    104       301.708           0.257      106.107            28           1408.09               -7.101            -57.176  99.006       0.952
-2026-11-20     96       473.962           0.307      200.415            55           2953.29             -221.932           -122.219 -21.518      -0.224
-2026-11-21     72       327.529           0.333      155.501            39           1885.38              -18.862           -111.069 136.639       1.898
-2026-11-22     48       205.764           0.347      104.408            29            670.85              -82.896            -24.742  21.512       0.448
-2026-11-23     66       342.128           0.333      155.040            37           1767.22              -97.174            -94.766  57.866       0.877
-2026-11-24     66       331.789           0.353      168.815            37           1011.64              -53.140            -85.634 115.675       1.753
-2026-11-25     60       265.035           0.427      175.246            33            846.79               -1.295            -61.122 173.951       2.899
-2026-11-26     54       240.839           0.451      150.668            33            937.14             -113.083           -176.555  37.585       0.696
-Verdict by the bar fixed in advance, R2-top: NOT YET JUDGED: 566 games on 8 US dates; 800 on 12 are asked for
+games followed since then: 10,677; started more than 12 hours ago: 10,076; of them settled: 10,054
+UTR, 100 contracts a side: reward by the formula $1,964.60; after the $1 minimum $1,874.02; games traded against 545 of 939 (24,946 contracts)
+   fills held to the result $-2,572.05; at the last middle before the start $-1,758.85; net $-698.03; a game $-0.743; z by date -0.85 over 13 dates
+   if rewards were capped at a share of the account's own executed volume (described only): 100%: $813.53; 50%: $671.33; 10%: $346.31
+       day  games  hours_quoted  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid      net  net_a_game
+2026-11-19    104       301.708           0.257      106.107            28           1408.09               -7.101            -57.176   99.006       0.952
+2026-11-20     96       473.962           0.307      200.415            55           2953.29             -221.932           -122.219  -21.518      -0.224
+2026-11-21     72       327.529           0.333      155.501            39           1885.38              -18.862           -111.069  136.639       1.898
+2026-11-22     48       205.764           0.347      104.408            29            670.85              -82.896            -24.742   21.512       0.448
+2026-11-23     66       342.128           0.333      155.040            37           1767.22              -97.174            -94.766   57.866       0.877
+2026-11-24     66       331.789           0.353      168.815            37           1011.64              -53.140            -85.634  115.675       1.753
+2026-11-25     60       265.035           0.427      175.246            33            846.79               -1.295            -61.122  173.951       2.899
+2026-11-26     55       243.634           0.446      150.668            33            937.14             -113.083           -176.555   37.585       0.683
+2026-11-27     69       329.571           0.273      122.254            48           1837.51             -126.195            -86.161   -3.940      -0.057
+2026-11-28     74       354.710           0.273      132.688            49           2173.76             -243.577           -183.767 -110.889      -1.499
+2026-11-29     56       311.491           0.230       96.662            36           2002.86             -240.940           -170.760 -144.278      -2.576
+2026-11-30    104       552.337           0.258      174.683            70           4080.33             -770.850           -381.528 -596.166      -5.732
+2026-12-01     69       318.674           0.335      131.529            51           3370.72             -595.006           -203.354 -463.477      -6.717
+Verdict by the bar fixed in advance, R2-top: DOES NOT PASS: 939 games on 13 US dates, $-0.743 a game, z -0.85 (at least 3 asked)
    UTR at every order size (described; only the size named above is judged)
- contracts_a_side  games  reward_paid  contracts_filled  fills_at_settlement  fills_at_last_mid      net  net_a_game  z_by_date
-               25    566      455.622           4313.68             -212.937           -210.580  242.685       0.429      3.810
-               50    566      814.220           7118.86             -367.078           -396.347  447.142       0.790      3.454
-              100    566     1216.200          11480.40             -595.484           -733.284  620.716       1.097      3.110
-              250    566     3102.865          20623.02             -821.141          -1601.433 2281.724       4.031      6.388
-              500    566     3404.719          30213.64            -1075.011          -2509.041 2329.708       4.116      3.047
+ contracts_a_side  games  reward_paid  contracts_filled  fills_at_settlement  fills_at_last_mid       net  net_a_game  z_by_date
+               25    939      676.365           8939.51             -770.777           -475.924   -94.412      -0.101     -0.398
+               50    939     1235.479          15081.59            -1441.355           -920.904  -205.876      -0.219     -0.447
+              100    939     1874.015          24945.58            -2572.050          -1758.855  -698.035      -0.743     -0.851
+              250    939     5406.062          47307.97            -5079.530          -4041.530   326.532       0.348      0.199
+              500    939     6008.436          70996.69            -8285.913          -6525.646 -2277.477      -2.425     -0.803
    every programme at 100 contracts a side (described)
-                               program  games  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid      net  net_a_game
-          itf_moneyline_dayof_20261018   1405           0.214     1725.278           981          88256.81            -1922.566          -1136.859 -197.288      -0.140
-         utr_moneyline_day_of_20261008    566           0.344     1216.200           291          11480.40             -595.484           -733.284  620.716       1.097
-     atp_wta_moneyline_day_of_20261018    405           0.017       28.033           392          50903.48              551.990           -121.104  580.023       1.432
-   esports_moneyline_pre_game_20261008    377           0.184      205.701           355          49173.20            -1047.507           -929.505 -841.806      -2.233
-table_tennis_moneyline_day_of_20261018    301           0.719      591.916           256          16558.86            -1187.447           -900.652 -595.530      -1.979
-     doubles_moneyline_day_of_20261018    151           0.284      217.044           123          10449.22             -131.359           -292.054   85.685       0.567
-       darts_moneyline_day_of_20260924    127           0.297      113.121            45           2399.64              -89.797            -67.320   23.324       0.184
- nhl_regular_moneyline_day_of_20261018     53           0.002        0.000            53          10600.00               45.514             45.514   45.514       0.859
-  power_slap_moneyline_day_of_20261006      8           0.538       70.145             6            461.24             -135.664            -24.259  -65.518      -8.190
-   ufc_prelim_moneyline_dayof_20260924      7           0.004        0.000             7           1400.00                6.000              6.000    6.000       0.857
-     ufc_main_moneyline_dayof_20260924      5           0.001        0.000             5           1000.00                5.000              5.000    5.000       1.000
-      cricket_moneyline_dayof_20260924      2           0.057        0.000             2            400.00                1.906              1.906    1.906       0.953
+                               program  games  share_of_score  reward_paid  games_filled  contracts_filled  fills_at_settlement  fills_at_last_mid       net  net_a_game
+          itf_moneyline_dayof_20261018   2458           0.237     3256.214          1879         174216.16            -7686.547          -3690.494 -4430.333      -1.802
+         utr_moneyline_day_of_20261008    939           0.313     1874.015           545          24945.58            -2572.050          -1758.855  -698.035      -0.743
+     atp_wta_moneyline_day_of_20261018    681           0.019       53.467           657          88513.08              702.731           -198.809   756.198       1.110
+   esports_moneyline_pre_game_20261008    546           0.178      268.946           519          74524.59            -1674.161          -1164.893 -1405.215      -2.574
+table_tennis_moneyline_day_of_20261018    541           0.710     1174.061           486          25178.02            -1773.234          -1177.454  -599.173      -1.108
+       darts_moneyline_day_of_20260924    246           0.322      260.560           119           5567.88              -14.320           -177.831   246.240       1.001
+     doubles_moneyline_day_of_20261018    197           0.299      275.043           166          14259.96             -666.740           -441.821  -391.697      -1.988
+ nhl_regular_moneyline_day_of_20261018     89           0.002        0.000            89          17800.00               72.764             72.764    72.764       0.818
+  power_slap_moneyline_day_of_20261006      8           0.538       70.145             6            461.24             -135.664            -24.259   -65.518      -8.190
+   ufc_prelim_moneyline_dayof_20260924      7           0.004        0.000             7           1400.00                6.000              6.000     6.000       0.857
+     ufc_main_moneyline_dayof_20260924      5           0.001        0.000             5           1000.00                5.000              5.000     5.000       1.000
+      cricket_moneyline_dayof_20260924      4           0.042        0.000             4            800.00                3.445              3.445     3.445       0.861

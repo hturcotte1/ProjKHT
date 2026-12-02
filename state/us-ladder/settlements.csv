@@ -423,6 +423,8 @@ cpc-btc-range-day-2026-11-25-52000,0.0
 cpc-btc-range-day-2026-11-25-64750,0.0
 cpc-btc-range-day-2026-11-25-65250,0.0
 cpc-btc-range-day-2026-11-25-67500,0.0
+cpc-btc-range-day-2026-11-29-above-66500,0.0
+cpc-btc-range-day-2026-11-29-below-52000,0.0
 cpc-btc-range-wk-2026-11-13-56000,0.0
 cpc-btc-range-wk-2026-11-13-56500,0.0
 cpc-btc-range-wk-2026-11-13-57000,0.0
@@ -1098,6 +1100,8 @@ cpcxrp-xrp-range-day-2026-11-25-above-1p1,0.0
 cpcxrp-xrp-range-day-2026-11-25-below-0p7,0.0
 cpcxrp-xrp-range-day-2026-11-26-above-1p15,0.0
 cpcxrp-xrp-range-day-2026-11-26-below-0p75,0.0
+cpcxrp-xrp-range-day-2026-11-28-above-1p15,0.0
+cpcxrp-xrp-range-day-2026-11-28-below-0p75,0.0
 cpcxrp-xrp-range-wk-2026-11-13-0p7,0.0
 cpcxrp-xrp-range-wk-2026-11-13-0p75,0.0
 cpcxrp-xrp-range-wk-2026-11-13-0p8,0.0

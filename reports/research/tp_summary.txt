@@ -1,6 +1,6 @@
 Test G1: small orders at the best prices of single-market reward programmes (docs/13_round_six.md, section 4)
-scored 27 November 2026, 09:01 UTC. A paper account. No order was placed and no reward was paid to anyone.
-recorded: 131,035 readings of 54 markets, from 18 Nov 15:29 to 27 Nov 08:25 UTC
+scored 02 December 2026, 09:02 UTC. A paper account. No order was placed and no reward was paid to anyone.
+recorded: 203,472 readings of 80 markets, from 18 Nov 15:29 to 02 Dec 07:54 UTC
 
 each market-day, 100 contracts a side (qualifies: share of the time the book was paid; resting: share of the time our orders rested; share: our part of the score while resting)
        day                 program  whole  open_hours  cover  qualifies  resting  share  reward_paid  fills   bought     sold  held_at_end  settle  pnl_fills      net
@@ -31,9 +31,24 @@ each market-day, 100 contracts a side (qualifies: share of the time the book was
 2026-11-26    crypto_alt_updown_1d   True      23.922  0.997      0.024    0.001  0.256        0.000      0     0.00     0.00         0.00     1.0      0.000    0.000
 2026-11-26    crypto_alt_updown_1d   True      23.989  0.997      0.716    0.559  0.323       27.086    127  2235.31  2335.31      -100.00     1.0   -146.944 -119.859
 2026-11-26    crypto_alt_updown_1d   True      23.956  0.997      0.747    0.630  0.241       22.728    167  3737.41  3837.41      -100.00     1.0   -121.731  -99.003
-2026-11-27    crypto_alt_updown_1d  False      24.000  0.432      0.380    0.364  0.223       12.150     63  1408.94  1405.03         3.91     NaN        NaN      NaN
-2026-11-27    crypto_alt_updown_1d  False      24.000  0.433      0.424    0.392  0.244       14.333     65  1169.34  1193.75       -24.41     NaN        NaN      NaN
-2026-11-27    crypto_alt_updown_1d  False      24.000  0.432      0.385    0.349  0.247       12.940     54   982.47  1082.47      -100.00     NaN        NaN      NaN
+2026-11-27    crypto_alt_updown_1d   True      23.963  0.996      0.458    0.440  0.213       14.045     75  1657.68  1557.68       100.00     0.0   -103.331  -89.287
+2026-11-27    crypto_alt_updown_1d   True      24.005  0.996      0.531    0.485  0.246       17.875     86  1538.08  1538.08         0.00     1.0    -63.718  -45.843
+2026-11-27    crypto_alt_updown_1d   True      23.980  0.996      0.471    0.418  0.236       14.782     73  1397.91  1297.91       100.00     0.0    -88.530  -73.748
+2026-11-28    crypto_alt_updown_1d   True      23.997  0.959      0.230    0.209  0.219        6.866     33   775.58   675.58       100.00     0.0    -31.520  -24.654
+2026-11-28    crypto_alt_updown_1d   True      23.939  0.959      0.167    0.158  0.387        9.176     21   233.14   165.75        67.39     0.0    -18.891   -9.715
+2026-11-28    crypto_alt_updown_1d   True      24.014  0.959      0.325    0.266  0.278       11.067     33   319.47   403.17       -83.70     0.0     12.003   23.069
+2026-11-29    crypto_alt_updown_1d   True      24.000  0.995      0.034    0.034  0.239        1.233      3   100.00   101.82        -1.82     0.0      0.928    2.161
+2026-11-29    crypto_alt_updown_1d   True      23.975  0.995      0.494    0.430  0.224       14.445     59  1004.58  1080.18       -75.60     1.0    -19.163   -4.717
+2026-11-29    crypto_alt_updown_1d   True      23.925  0.995      0.416    0.335  0.201       10.104     50  1069.64   969.64       100.00     0.0   -135.222 -125.118
+2026-11-30    crypto_alt_updown_1d   True      23.957  0.995      0.925    0.597  0.068        6.117    161  3463.34  3563.34      -100.00     1.0   -238.724 -232.607
+2026-11-30    crypto_alt_updown_1d   True      23.998  0.995      0.821    0.331  0.067        3.302     45   664.25   567.76        96.49     1.0     29.081   32.383
+2026-11-30    crypto_alt_updown_1d   True      23.990  0.995      0.830    0.365  0.080        4.392     57  1030.86  1130.86      -100.00     1.0    -70.572  -66.180
+2026-12-01    crypto_alt_updown_1d   True      23.946  0.995      0.872    0.710  0.123       13.099    154  2549.08  2449.08       100.00     1.0     33.055   46.154
+2026-12-01    crypto_alt_updown_1d   True      23.921  0.995      0.678    0.356  0.119        6.351     89   558.25   498.66        59.59     1.0    -15.997   -9.646
+2026-12-01    crypto_alt_updown_1d   True      23.913  0.995      0.556    0.483  0.061        4.414    145  4520.69  4520.69         0.00     1.0    -49.073  -44.659
+2026-12-02    crypto_alt_updown_1d  False      24.000  0.408      0.408    0.318  0.055        2.605     63   453.53   459.69        -6.16     NaN        NaN      NaN
+2026-12-02    crypto_alt_updown_1d  False      24.000  0.409      0.409    0.238  0.036        1.295     20   157.59    60.26        97.33     NaN        NaN      NaN
+2026-12-02    crypto_alt_updown_1d  False      24.000  0.408      0.405    0.344  0.096        4.947     88  1758.84  1758.84         0.00     NaN        NaN      NaN
 2026-11-18    crypto_btc_updown_1d  False      24.000  0.271      0.090    0.090  0.015        0.000    133  2916.88  2916.87         0.01     0.0     18.941   18.941
 2026-11-19    crypto_btc_updown_1d   True      23.934  0.996      0.652    0.652  0.033        8.644    600 14721.14 14621.14       100.00     0.0   -272.886 -264.242
 2026-11-20    crypto_btc_updown_1d   True      23.948  0.997      0.007    0.007  0.011        0.000      8   248.12   223.54        24.58     0.0      0.974    0.974
@@ -43,46 +58,57 @@ each market-day, 100 contracts a side (qualifies: share of the time the book was
 2026-11-24    crypto_btc_updown_1d   True      23.962  0.996      0.224    0.224  0.038        3.416    152  3551.05  3651.05      -100.00     0.0     18.995   22.412
 2026-11-25    crypto_btc_updown_1d   True      23.963  0.995      0.312    0.312  0.040        5.021    291  6254.68  6154.68       100.00     1.0    -50.590  -45.570
 2026-11-26    crypto_btc_updown_1d   True      23.997  0.997      0.585    0.585  0.042        9.941    546 11661.96 11561.96       100.00     1.0   -159.467 -149.527
-2026-11-27    crypto_btc_updown_1d  False      24.000  0.432      0.262    0.262  0.034        3.584    227  4013.32  4042.12       -28.80     NaN        NaN      NaN
+2026-11-27    crypto_btc_updown_1d   True      23.988  0.996      0.460    0.460  0.040        7.376    388  5892.82  5992.82      -100.00     0.0    -49.072  -41.696
+2026-11-28    crypto_btc_updown_1d   True      23.939  0.959      0.202    0.202  0.045        3.637    120  1965.47  2065.47      -100.00     0.0     48.484   52.121
+2026-11-29    crypto_btc_updown_1d   True      23.984  0.995      0.645    0.645  0.039       10.067    458  9486.49  9486.49         0.00     1.0    -30.721  -20.654
+2026-11-30    crypto_btc_updown_1d   True      23.965  0.995      0.659    0.659  0.037        9.707    628 13757.90 13810.90       -53.00     0.0   -103.997  -94.290
+2026-12-01    crypto_btc_updown_1d   True      23.996  0.995      0.616    0.616  0.028        6.910    566 11918.30 11918.30         0.00     1.0     43.924   50.834
+2026-12-02    crypto_btc_updown_1d  False      24.000  0.408      0.404    0.404  0.031        4.947    262  5432.02  5413.95        18.07     NaN        NaN      NaN
 2026-11-18   metals_gold_updown_1d  False      22.750  0.286      0.023    0.023  0.012        0.000      6    74.44    91.00       -16.56     0.0      1.076    1.076
 2026-11-19   metals_gold_updown_1d   True      22.692  0.996      0.700    0.692  0.031       21.128    435 13352.09 13352.09         0.00     0.0   -316.271 -295.143
 2026-11-20   metals_gold_updown_1d   True      22.682  0.997      0.518    0.452  0.039       17.564    285  5901.97  5801.97       100.00     0.0    -92.597  -75.033
 2026-11-23   metals_gold_updown_1d   True      22.716  0.996      0.831    0.825  0.017       13.976    442 13335.79 13435.79      -100.00     1.0   -163.769 -149.793
 2026-11-24   metals_gold_updown_1d   True      22.737  0.996      0.782    0.778  0.032       24.546    256  8998.99  8948.53        50.46     0.0   -184.912 -160.366
 2026-11-25   metals_gold_updown_1d   True      22.738  0.995      0.760    0.725  0.045       32.993    384 10850.08 10801.20        48.88     1.0   -276.618 -243.625
-2026-11-27   metals_gold_updown_1d  False      22.750  0.402      0.400    0.384  0.018        7.083     93   917.32  1017.32      -100.00     NaN        NaN      NaN
+2026-11-27   metals_gold_updown_1d   True      20.674  0.996      0.914    0.895  0.019       17.080    137  1797.37  1799.39        -2.02     1.0    -42.781  -25.701
+2026-11-30   metals_gold_updown_1d   True      22.748  0.995      0.715    0.706  0.045       31.849    255  4665.35  4765.35      -100.00     0.0    -90.216  -58.367
+2026-12-01   metals_gold_updown_1d   True      22.704  0.995      0.894    0.857  0.049       42.389    445 11637.11 11537.11       100.00     0.0   -285.377 -242.989
+2026-12-02   metals_gold_updown_1d  False      22.750  0.375      0.364    0.364  0.018        6.525    104  3758.20  3658.20       100.00     NaN        NaN      NaN
 2026-11-18 metals_silver_updown_1d  False      22.750  0.286      0.000    0.000  0.000        0.000      0     0.00     0.00         0.00     0.0      0.000    0.000
 2026-11-19 metals_silver_updown_1d   True      22.700  0.996      0.704    0.699  0.032       16.622    429 15094.21 14994.21       100.00     0.0   -350.344 -333.722
 2026-11-20 metals_silver_updown_1d   True      22.673  0.997      0.745    0.703  0.040       20.840    203  7110.32  7105.27         5.05     0.0   -159.831 -138.991
 2026-11-23 metals_silver_updown_1d   True      22.716  0.996      0.792    0.788  0.020       11.674    340 12422.30 12322.30       100.00     1.0   -224.484 -212.810
 2026-11-24 metals_silver_updown_1d   True      22.703  0.996      0.705    0.705  0.031       16.430    118  4314.81  4314.81         0.00     0.0   -113.282  -96.852
 2026-11-25 metals_silver_updown_1d   True      22.696  0.995      0.819    0.812  0.040       24.416    302 10706.20 10606.95        99.25     1.0   -269.895 -245.479
-2026-11-27 metals_silver_updown_1d  False      22.750  0.400      0.400    0.400  0.036       10.786    110  2034.38  1940.33        94.05     NaN        NaN      NaN
+2026-11-27 metals_silver_updown_1d   True      20.632  0.996      0.737    0.737  0.030       16.465    152  2927.77  3025.29       -97.52     1.0    -47.040  -30.575
+2026-11-30 metals_silver_updown_1d   True      22.698  0.995      0.821    0.821  0.013        8.248    102  2824.02  2924.02      -100.00     0.0   -111.864 -103.616
+2026-12-01 metals_silver_updown_1d   True      22.696  0.995      0.926    0.924  0.042       29.330    370 15918.66 15835.30        83.36     1.0   -465.813 -436.483
+2026-12-02 metals_silver_updown_1d  False      22.750  0.375      0.371    0.371  0.014        3.777     92  3867.60  3967.60      -100.00     NaN        NaN      NaN
 
 by programme and order size, market-days recorded whole and settled
                 program  size  days  reward  fills  contracts  pnl_fills      net    a_day    worst     t  cap_100  cap_50  cap_10
-   crypto_alt_updown_1d    25    24  127.12   2796   34878.85    -521.51  -394.39   -16.43   -67.49 -4.74   127.12  127.12  127.12
-   crypto_alt_updown_1d    50    24  197.31   2848   63688.54   -1056.36  -859.05   -35.79  -140.01 -5.11   197.31  197.31  197.31
-   crypto_alt_updown_1d   100    24  292.23   2898  115762.87   -2102.79 -1810.56   -75.44  -286.84 -5.31   292.23  292.23  292.23
-   crypto_alt_updown_1d   250    24  472.51   3100  231653.35   -4484.37 -4011.86  -167.16  -679.04 -4.70   472.51  472.51  472.51
-   crypto_alt_updown_1d   500    24  639.04   3237  364191.25   -7196.26 -6557.21  -273.22 -1225.56 -3.98   639.04  639.04  639.04
-   crypto_btc_updown_1d    25     8    6.26   1544   24364.76    -104.89   -98.63   -12.33   -58.09 -1.65     6.26    6.26    6.26
-   crypto_btc_updown_1d    50     8   13.93   1597   43315.00    -231.27  -217.34   -27.17  -123.61 -1.67    13.93   13.93   13.93
-   crypto_btc_updown_1d   100     8   27.02   1645   75437.28    -501.74  -474.72   -59.34  -264.24 -1.70    27.02   27.02   27.02
-   crypto_btc_updown_1d   250     8   61.83   1721  151256.34   -1352.34 -1290.51  -161.31  -721.38 -1.71    61.83   61.83   61.83
-   crypto_btc_updown_1d   500     8  109.00   1811  245012.79   -2829.89 -2720.90  -340.11 -1551.36 -1.72   109.00  109.00  109.00
-  metals_gold_updown_1d    25     5   34.94   1739   29127.27    -241.16  -206.23   -41.25   -69.73 -4.48    34.94   34.94   34.94
-  metals_gold_updown_1d    50     5   63.30   1768   54945.34    -500.42  -437.13   -87.43  -144.33 -4.71    63.30   63.30   63.30
-  metals_gold_updown_1d   100     5  110.21   1802  104778.50   -1034.17  -923.96  -184.79  -295.14 -4.81   110.21  110.21  110.21
-  metals_gold_updown_1d   250     5  218.98   1842  247621.07   -2584.99 -2366.01  -473.20  -747.64 -4.73   218.98  218.98  218.98
-  metals_gold_updown_1d   500     5  352.71   1858  476709.49   -5192.08 -4839.37  -967.87 -1495.04 -4.78   352.71  352.71  352.71
-metals_silver_updown_1d    25     5   26.18   1353   26141.66    -275.38  -249.20   -49.84   -82.93 -4.74    26.18   26.18   26.18
-metals_silver_updown_1d    50     5   49.56   1376   50887.22    -554.11  -504.54  -100.91  -165.19 -4.82    49.56   49.56   49.56
-metals_silver_updown_1d   100     5   89.98   1392   98991.38   -1117.84 -1027.85  -205.57  -333.72 -4.96    89.98   89.98   89.98
-metals_silver_updown_1d   250     5  174.53   1419  236417.50   -2805.22 -2630.69  -526.14  -842.47 -5.08   174.53  174.53  174.53
-metals_silver_updown_1d   500     5  278.53   1430  456884.78   -5747.99 -5469.47 -1093.89 -1701.08 -5.09   278.53  278.53  278.53
+   crypto_alt_updown_1d    25    39  185.29   3789   47784.48    -682.23  -496.94   -12.74   -67.49 -4.53   185.29  185.29  183.37
+   crypto_alt_updown_1d    50    39  288.35   3878   87019.43   -1407.47 -1119.11   -28.70  -140.01 -5.08   288.35  288.35  287.19
+   crypto_alt_updown_1d   100    39  429.50   3982  157165.62   -2862.46 -2432.96   -62.38  -286.84 -5.48   429.50  429.50  429.50
+   crypto_alt_updown_1d   250    39  690.54   4231  316225.61   -6357.54 -5667.00  -145.31  -679.04 -5.17   690.54  690.54  690.54
+   crypto_alt_updown_1d   500    39  927.85   4420  500313.91  -10283.86 -9356.01  -239.90 -1225.56 -4.60   927.85  927.85  927.85
+   crypto_btc_updown_1d    25    13   16.34   3603   55093.46     -82.67   -66.33    -5.10   -58.09 -0.90    16.34   16.34   16.34
+   crypto_btc_updown_1d    50    13   33.58   3711   95827.40    -235.69  -202.11   -15.55  -123.61 -1.34    33.58   33.58   33.58
+   crypto_btc_updown_1d   100    13   64.72   3805  161732.24    -593.12  -528.41   -40.65  -264.24 -1.68    64.72   64.72   64.72
+   crypto_btc_updown_1d   250    13  146.97   3985  310577.56   -1772.43 -1625.46  -125.04  -721.38 -1.96   146.97  146.97  146.97
+   crypto_btc_updown_1d   500    13  256.21   4142  481141.89   -3740.09 -3483.88  -267.99 -1551.36 -2.06   256.21  256.21  256.21
+  metals_gold_updown_1d    25     8   68.69   2541   40743.67    -333.90  -265.21   -33.15   -69.73 -4.02    68.69   68.69   68.69
+  metals_gold_updown_1d    50     8  121.82   2593   75768.76    -698.29  -576.48   -72.06  -144.33 -4.32   121.82  121.82  121.82
+  metals_gold_updown_1d   100     8  201.52   2639  140980.18   -1452.54 -1251.02  -156.38  -295.14 -4.50   201.52  201.52  201.52
+  metals_gold_updown_1d   250     8  385.92   2694  322395.03   -3627.84 -3241.93  -405.24  -747.64 -4.52   385.92  385.92  385.92
+  metals_gold_updown_1d   500     8  611.27   2731  609113.45   -7214.05 -6602.78  -825.35 -1495.04 -4.53   611.27  611.27  611.27
+metals_silver_updown_1d    25     8   44.79   1963   38110.04    -436.10  -391.30   -48.91  -111.33 -3.96    44.79   44.79   44.79
+metals_silver_updown_1d    50     8   82.01   1997   73759.90    -870.46  -788.44   -98.56  -219.84 -4.05    82.01   82.01   82.01
+metals_silver_updown_1d   100     8  144.03   2016  142446.44   -1742.55 -1598.53  -199.82  -436.48 -4.17   144.03  144.03  144.03
+metals_silver_updown_1d   250     8  278.12   2060  338078.45   -4399.08 -4120.96  -515.12 -1139.72 -4.18   278.12  278.12  278.12
+metals_silver_updown_1d   500     8  448.70   2087  652084.57   -9061.74 -8613.04 -1076.63 -2416.28 -4.14   448.70  448.70  448.70
 
-Verdict by the bar fixed in advance (gold and silver together, 100 contracts a side): NOT YET JUDGED: 10 market-days recorded whole and settled on 5 dates; 10 on 6 are asked for
+Verdict by the bar fixed in advance (gold and silver together, 100 contracts a side): DOES NOT PASS: 16 market-days on 8 dates, net $-178.10 a market-day on average (at least $20 asked), t -6.11 (at least 3 asked)
 
 Test Q1: the target size at the last tick of a side nobody is standing on (docs/13_round_six.md, section 4b)
 each market-day (qualifies: share of the time the book was paid as it was; resting: share of the time our order rested and made it paid)
@@ -114,9 +140,24 @@ each market-day (qualifies: share of the time the book was paid as it was; resti
 2026-11-26    crypto_alt_updown_1d   True      23.922      0.024    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
 2026-11-26    crypto_alt_updown_1d   True      23.989      0.716    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
 2026-11-26    crypto_alt_updown_1d   True      23.956      0.747    0.001        0.000      0    0.00    0.00     1.0      0.000    0.000
-2026-11-27    crypto_alt_updown_1d  False      24.000      0.380    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
-2026-11-27    crypto_alt_updown_1d  False      24.000      0.424    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
-2026-11-27    crypto_alt_updown_1d  False      24.000      0.385    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
+2026-11-27    crypto_alt_updown_1d   True      23.963      0.458    0.080        3.695      1    5.00    0.00     0.0     -0.050    3.645
+2026-11-27    crypto_alt_updown_1d   True      24.005      0.531    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
+2026-11-27    crypto_alt_updown_1d   True      23.980      0.471    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
+2026-11-28    crypto_alt_updown_1d   True      23.997      0.230    0.015        1.119      1    0.01    0.00     0.0     -0.000    1.119
+2026-11-28    crypto_alt_updown_1d   True      23.939      0.167    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
+2026-11-28    crypto_alt_updown_1d   True      24.014      0.325    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
+2026-11-29    crypto_alt_updown_1d   True      24.000      0.034    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
+2026-11-29    crypto_alt_updown_1d   True      23.975      0.494    0.001        0.000      0    0.00    0.00     1.0      0.000    0.000
+2026-11-29    crypto_alt_updown_1d   True      23.925      0.416    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
+2026-11-30    crypto_alt_updown_1d   True      23.957      0.925    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
+2026-11-30    crypto_alt_updown_1d   True      23.998      0.821    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
+2026-11-30    crypto_alt_updown_1d   True      23.990      0.830    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
+2026-12-01    crypto_alt_updown_1d   True      23.946      0.872    0.052        1.174      2    0.00 1014.32     1.0    -10.143   -8.969
+2026-12-01    crypto_alt_updown_1d   True      23.921      0.678    0.080        5.587      1    0.00    2.02     1.0     -0.020    5.567
+2026-12-01    crypto_alt_updown_1d   True      23.913      0.556    0.025        1.549      0    0.00    0.00     1.0      0.000    1.549
+2026-12-02    crypto_alt_updown_1d  False      24.000      0.408    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
+2026-12-02    crypto_alt_updown_1d  False      24.000      0.409    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
+2026-12-02    crypto_alt_updown_1d  False      24.000      0.405    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
 2026-11-18    crypto_btc_updown_1d  False      24.000      0.090    0.018        3.235     16 5945.50    0.00     0.0    -59.455  -56.220
 2026-11-19    crypto_btc_updown_1d   True      23.934      0.652    0.005        0.000      4 1987.16    0.00     0.0    -19.872  -19.872
 2026-11-20    crypto_btc_updown_1d   True      23.948      0.007    0.058        9.952     30 8384.28    0.00     0.0    -83.843  -73.891
@@ -126,29 +167,40 @@ each market-day (qualifies: share of the time the book was paid as it was; resti
 2026-11-24    crypto_btc_updown_1d   True      23.962      0.224    0.020        2.056      6  754.92    0.00     0.0     -7.549   -5.493
 2026-11-25    crypto_btc_updown_1d   True      23.963      0.312    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
 2026-11-26    crypto_btc_updown_1d   True      23.997      0.585    0.003        0.000      3    0.00 2292.25     1.0    -22.923  -22.923
-2026-11-27    crypto_btc_updown_1d  False      24.000      0.262    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
+2026-11-27    crypto_btc_updown_1d   True      23.988      0.460    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
+2026-11-28    crypto_btc_updown_1d   True      23.939      0.202    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
+2026-11-29    crypto_btc_updown_1d   True      23.984      0.645    0.002        0.000      0    0.00    0.00     1.0      0.000    0.000
+2026-11-30    crypto_btc_updown_1d   True      23.965      0.659    0.042        5.295     23 4242.91    0.00     0.0    -42.429  -37.134
+2026-12-01    crypto_btc_updown_1d   True      23.996      0.616    0.018        2.143     10    0.00 3184.92     1.0    -31.849  -29.706
+2026-12-02    crypto_btc_updown_1d  False      24.000      0.404    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
 2026-11-18   metals_gold_updown_1d  False      22.750      0.023    0.182       87.761      4 4981.56    0.00     0.0    -49.816   37.946
 2026-11-19   metals_gold_updown_1d   True      22.692      0.700    0.029       14.229      1 3903.37    0.00     0.0    -39.034  -24.805
 2026-11-20   metals_gold_updown_1d   True      22.682      0.518    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
 2026-11-23   metals_gold_updown_1d   True      22.716      0.831    0.078       38.436      4    0.00 3171.23     1.0    -31.712    6.724
 2026-11-24   metals_gold_updown_1d   True      22.737      0.782    0.001        0.000      1 5000.00    0.00     0.0    -50.000  -50.000
 2026-11-25   metals_gold_updown_1d   True      22.738      0.760    0.017        8.429      1 5000.00    0.00     1.0   4950.000 4958.429
-2026-11-27   metals_gold_updown_1d  False      22.750      0.400    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
+2026-11-27   metals_gold_updown_1d   True      20.674      0.914    0.002        1.039      1    0.00 3026.23     1.0    -30.262  -29.224
+2026-11-30   metals_gold_updown_1d   True      22.748      0.715    0.011        5.032      1 5000.00    0.00     0.0    -50.000  -44.968
+2026-12-01   metals_gold_updown_1d   True      22.704      0.894    0.010        4.651      1  480.00    0.00     0.0     -4.800   -0.149
+2026-12-02   metals_gold_updown_1d  False      22.750      0.364    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
 2026-11-18 metals_silver_updown_1d  False      22.750      0.000    0.000        0.000      0    0.00    0.00     0.0      0.000    0.000
 2026-11-19 metals_silver_updown_1d   True      22.700      0.704    0.017        6.333      1 3000.00    0.00     0.0    -30.000  -23.667
 2026-11-20 metals_silver_updown_1d   True      22.673      0.745    0.042       14.103      0    0.00    0.00     0.0      0.000   14.103
 2026-11-23 metals_silver_updown_1d   True      22.716      0.792    0.058       21.297      0    0.00    0.00     1.0      0.000   21.297
 2026-11-24 metals_silver_updown_1d   True      22.703      0.705    0.003        1.028      1 3000.00    0.00     0.0    -30.000  -28.972
 2026-11-25 metals_silver_updown_1d   True      22.696      0.819    0.041       15.284      2    0.71    0.00     1.0      0.703   15.986
-2026-11-27 metals_silver_updown_1d  False      22.750      0.400    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
+2026-11-27 metals_silver_updown_1d   True      20.632      0.737    0.002        0.000      1    0.00 3000.00     1.0    -30.000  -30.000
+2026-11-30 metals_silver_updown_1d   True      22.698      0.821    0.064       22.959      2 3639.00    0.00     0.0    -36.390  -13.431
+2026-12-01 metals_silver_updown_1d   True      22.696      0.926    0.000        0.000      0    0.00    0.00     1.0      0.000    0.000
+2026-12-02 metals_silver_updown_1d  False      22.750      0.371    0.000        0.000      0    0.00    0.00     NaN        NaN      NaN
 
 by programme, market-days recorded whole and settled
                 program  days  with_reward  reward  fills   bought    sold  pnl_fills     net  a_day  worst
-   crypto_alt_updown_1d    24            5   26.16      6  1039.58    0.00     -10.40   15.76   0.66  -4.00
-   crypto_btc_updown_1d     8            2   12.01     43 11126.36 2292.25    -134.19 -122.18 -15.27 -73.89
-  metals_gold_updown_1d     5            3   61.09      7 13903.37 3171.23    4829.25 4890.35 978.07 -50.00
-metals_silver_updown_1d     5            5   58.04      4  6000.71    0.00     -59.30   -1.25  -0.25 -28.97
+   crypto_alt_updown_1d    39           10   39.28     11  1044.59 1016.34     -20.61   18.67   0.48  -8.97
+   crypto_btc_updown_1d    13            4   19.45     76 15369.27 5477.17    -208.46 -189.02 -14.54 -73.89
+  metals_gold_updown_1d     8            6   71.82     10 19383.37 6197.46    4744.19 4816.01 602.00 -50.00
+metals_silver_updown_1d     8            6   81.00      7  9639.71 3000.00    -125.69  -44.68  -5.59 -30.00
 
-described, not judged: gold and silver as if each order were traded against in full 50 minutes after it first rested, as the one real order of this kind seen so far was (gold, 18 November 2026): reward $87.98, fills $7,660.97, net $7,748.94 on 10 market-days, $774.89 a market-day
+described, not judged: gold and silver as if each order were traded against in full 50 minutes after it first rested, as the one real order of this kind seen so far was (gold, 18 November 2026): reward $111.47, fills $7,515.90, net $7,627.37 on 16 market-days, $476.71 a market-day
 
-Verdict by the bar fixed in advance (gold and silver together): NOT YET JUDGED: 10 market-days recorded whole and settled on 5 dates; 10 on 6 are asked for
+Verdict by the bar fixed in advance (gold and silver together): DOES NOT PASS: 16 market-days on 8 dates, net $298.21 a market-day on average (at least $20 asked); fills cost $332.20 against $152.82 of reward (at most 25% asked); a reward on 12 market-days (at least 4 asked)
