@@ -1308,6 +1308,11 @@ not think of that when I wrote the bar. The verdict will be reported by
 the bar as it stands, with this beside it, and I will not call it
 evidence that the order earns money.
 
+*Corrected on 2 December:* the paragraph above is wrong about how the bar
+reads. The script fixed on 18 November counts what the losing fills cost
+and does not set the ticket against them, so the test did not read as a
+pass. See the note of that date.
+
 It also turns round a sentence of mine in section 4b: that selling 5,000
 contracts at a cent "earns $50 by the evening on $4,950 put up, with
 nothing to fear short of gold rising 2.8% in four hours". Seven days
@@ -1515,6 +1520,267 @@ before it had 36.0 and 51.8. The recorder of the gold, silver and coin
 up-or-down markets reads its six markets every 30.0 seconds on two
 requests a second, as it did on four. The ladder recorder is running in
 the same run for the first evening of test L4. Nothing was scored.
+
+**2 December, 09:18 UTC. Fourth check-in. Four tests are read, each
+once, by the bars fixed on 18 November. R2 does not pass. G1 does not
+pass. Q1 does not pass. D1 passes only if the wait before a late match is
+paid as play, which nobody outside the exchange knows. K1 and L4 have not
+reached their counts.**
+
+*Health.* 22 finished runs of the job since the afternoon of
+27 November and no error in any recorder's log. One machine was lost, on
+28 November at 08:15 UTC.
+The job started the next run five seconds later, and the hourly save had
+kept everything up to 07:20, so 55 minutes of recording are missing. The
+earnings recorder takes 30.0 seconds a round with up to 119 markets. The
+watchdog is active. The paper trader's schedule had not fired for twenty
+hours and was started by hand. The reward schedule, read at 09:09 UTC,
+has the same ten fields: no cap, no minimum volume, and the pools of the
+programmes tested here are what they were. The fee page reads as on
+27 November. One line on it had not been noted: deposits by card or
+wallet cost 2% from 1 December, the first one free.
+
+### R2: does not pass. The account is ahead, and thirteen dates cannot tell that from luck
+
+939 UTR games on 13 US dates, 19 November to 1 December. The bar asked
+for a mean result per game above zero with z of 3 by date.
+
+| Account | Reward after the $1 minimum | Games traded against | Fills, held to the result | Net | A game | z by date | Verdict |
+|---|---:|---:|---:|---:|---:|---:|---|
+| R2-utr, 250 a side | $2,503.83 | 408 of 939 | −$1,377.42 | +$1,126.41 | +$1.20 | 1.37 | **does not pass** |
+| R2-top, 100 a side at the best price | $1,874.02 | 545 of 939 | −$2,572.05 | −$698.03 | −$0.74 | −0.85 | **does not pass** |
+
+By date, R2-utr: +$21, +$362, +$307, +$67, −$15, +$370, +$224, +$217,
+−$233, +$190, +$97, −$321, −$159. Ahead on nine dates of thirteen. On
+27 November it stood at +$1,553 and z 3.4 after eight dates. The five
+dates since took $426 off it.
+
+What changed in those five dates, and what did not (described):
+
+| R2-utr, a game | 19 to 26 November, 567 games | 27 November to 1 December, 372 games |
+|---|---:|---:|
+| Reward by the formula | $2.72 | $2.58 |
+| The fills, valued at the last middle before the start | −$1.32 | −$1.29 |
+| The fills, held to the result | +$0.02 | −$3.73 |
+
+The reward did not change, and neither did what it costs to be traded
+against, measured where the price stood just before the match. What
+changed is how the matches ended for the contracts the account was left
+holding: level on the first eight dates, $1,386 down on the last five.
+That is the result of some four hundred small bets on tennis matches,
+and I cannot tell a bad week from a change. The rule holds what it is
+filled to the result, so those results are part of the test, and the
+test is not passed. Valued at the last middle instead, the account is
++$1,277 and ahead on twelve dates of thirteen. That figure judges
+nothing: nobody can sell at the middle. Closing each position as a taker
+before the start would cost a third to a half of it, by a rough count:
+the fee alone is about a cent and a half a contract, on 21,810
+contracts.
+
+R2-top fared worse, and for a reason that is in the readings. From
+27 November the best price in UTR is a more crowded and a more dangerous
+place: the paper order there held 27% of the score where it had held
+34%, and 36 contracts a game were traded against it where there had
+been 20. Its cost at the last middle doubled, from $1.29 to $2.76 a
+game.
+
+Beside the judged figures. At every size, R2-utr's rule: 25 contracts
+−$259, 50 −$11, 100 +$227, 250 +$1,126, 500 +$1,158. The rehearsal of
+the order system on UTR, which picks its own games: $1,908 of reward
+after the minimum, −$779 settled. Under a cap at 100% of what the
+account itself traded, R2-utr's reward would be $713 and the account
+$664 behind. The other programmes at 250 a side: ITF −$1,333 on 2,458
+games, e-sports −$1,537, table tennis −$134, doubles +$169, darts +$572,
+ATP and WTA +$1,785, of which $1,389 is how the matches ended. And the
+caveat of section 4d: the matches of test D1 began 53 minutes after
+their first listed start on average and 34 at the median, so if the six
+paid hours are counted back from the real start, 14% of R2's resting
+time earned nothing and its reward is nearer $2,150 than $2,504.
+
+*What it comes to.* At 250 contracts a side the formula pays about $2.67
+a UTR game and being traded against costs about $1.31, on every stretch
+of these two weeks. The dollar and a third between them is real on
+paper. It is before the risk of what the account is left holding, which
+in thirteen dates was as large as the margin itself, and it is all
+reward. If the exchange pays what its formula says, these thirteen dates
+were $87 a day as the test counts it, for about $5,600 resting by the
+estimate of section 3. If it does not, there is nothing here.
+
+### G1: does not pass
+
+16 market-days on 8 dates: gold and silver on 19, 20, 23, 24, 25, 27 and
+30 November and 1 December.
+
+| Date | Gold: reward | Gold: fills | Gold: net | Silver: reward | Silver: fills | Silver: net |
+|---|---:|---:|---:|---:|---:|---:|
+| 19 Nov | $21.13 | −$316.27 | −$295.14 | $16.62 | −$350.34 | −$333.72 |
+| 20 Nov | $17.56 | −$92.60 | −$75.03 | $20.84 | −$159.83 | −$138.99 |
+| 23 Nov | $13.98 | −$163.77 | −$149.79 | $11.67 | −$224.48 | −$212.81 |
+| 24 Nov | $24.55 | −$184.91 | −$160.37 | $16.43 | −$113.28 | −$96.85 |
+| 25 Nov | $32.99 | −$276.62 | −$243.62 | $24.42 | −$269.89 | −$245.48 |
+| 27 Nov | $17.08 | −$42.78 | −$25.70 | $16.46 | −$47.04 | −$30.57 |
+| 30 Nov | $31.85 | −$90.22 | −$58.37 | $8.25 | −$111.86 | −$103.62 |
+| 1 Dec | $42.39 | −$285.38 | −$242.99 | $29.33 | −$465.81 | −$436.48 |
+| **All** | **$201.52** | **−$1,452.54** | **−$1,251.02** | **$144.03** | **−$1,742.55** | **−$1,598.53** |
+
+−$178.10 a market-day where +$20 was asked, t −6.1. Every one of the
+sixteen is behind, by $26 to $436; the worst is silver on 1 December.
+$346 of reward against $3,195 lost on 283,427 contracts traded against,
+a little over a cent on each. No size does better: at 25 contracts a
+side it is −$33 a market-day in gold and −$49 in silver, at 500 it is
+−$825 and −$1,077. A cap would change nothing, since the account trades
+far more than it is paid. The four coins, described: 52 market-days,
+$494 of reward, −$3,456 on fills.
+
+The first thing listed against it on 18 November was that the good
+seconds are the dangerous ones. That is all there was to it. An order at
+the best price of a market that follows a live price is traded against
+by whoever sees the price move first, and the reward for standing there
+is a few percent of a pool shared with firms fifty times the size.
+
+### Q1: does not pass, and my note of 27 November said it would
+
+The same 16 market-days. The bar has three parts, and the script that
+applies it was committed with the rule on 18 November at 16:52 UTC and
+has not been touched since.
+
+| Part of the bar | Asked | Result | |
+|---|---|---|---|
+| Net result a market-day | $20 or more | +$298.21 | holds, on one ticket |
+| What the fills cost, against the reward | a quarter at most | $332.20 against $152.82 | **fails** |
+| Market-days with a reward | 4 or more | 12 | holds |
+
+On 27 November I wrote that the lottery ticket of 25 November made the
+fills "cost nothing" and that the test would therefore read as a pass. I
+wrote that from memory of my own bar, and it was wrong. The script takes
+what the fills cost as the losses on the market-days whose fills lost,
+and does not set a winning day against them. The words of the bar could
+be read either way. The script was the reading fixed in advance, and it
+is the one that makes sense: the order is there to earn a reward
+cheaply, and it paid out more than twice what it earned.
+
+| Date | Gold: order rested | Gold: reward | Gold: fills | Silver: order rested | Silver: reward | Silver: fills |
+|---|---:|---:|---:|---:|---:|---:|
+| 19 Nov | 40 min | $14.23 | −$39.03 | 23 min | $6.33 | −$30.00 |
+| 20 Nov | never | none | | 58 min | $14.10 | |
+| 23 Nov | 106 min | $38.44 | −$31.71 | 80 min | $21.30 | |
+| 24 Nov | 1.5 min | under $1 | −$50.00 | 4.5 min | $1.03 | −$30.00 |
+| 25 Nov | 23 min | $8.43 | **+$4,950.00** | 56 min | $15.28 | +$0.70 |
+| 27 Nov | 3 min | $1.04 | −$30.26 | 2.5 min | under $1 | −$30.00 |
+| 30 Nov | 15 min | $5.03 | −$50.00 | 87 min | $22.96 | −$36.39 |
+| 1 Dec | 13 min | $4.65 | −$4.80 | never | none | |
+
+Reward $152.82, losing fills −$332.20, the one ticket +$4,950.70: net
++$4,771.32. Without the ticket, −$228.68. On twelve market-days of
+sixteen the order was traded against, on ten of them for 3,000
+contracts or more, and often within minutes of first resting. With each
+order counted as traded
+against in full fifty minutes after it first rested (described):
++$7,627, which is the accident of 25 November twice, and −$373 without
+it. Section 4b said on 18 November that I expected the real order to
+lose. It does on paper too, on every day but one.
+
+### D1: passes only if the wait is paid as play
+
+838 UTR matches on 14 US dates. The script's line: "PASSES ONLY IF PLAY
+IS COUNTED FROM THE LISTED START: paid as the six hours before the start
+−$0.020 a match, z −0.03; paid as play from the listed start $2.628 a
+match, z 3.64".
+
+| At 500 contracts a side | Reward | Fills and their closing | Net | A match | z by date |
+|---|---:|---:|---:|---:|---:|
+| The wait paid as the six hours before the start | $499.43 | −$516.34 | −$16.92 | −$0.02 | −0.03 |
+| The wait paid as play | $2,718.76 | −$516.34 | +$2,202.42 | +$2.63 | 3.64 |
+
+| Matches | Number | Fills and closing | Net, as the six hours before | Net, with the wait as play |
+|---|---:|---:|---:|---:|
+| The listing showed play when it began | 817 | −$795.80 | −$300.04 | +$1,902.84 |
+| Called off before play | 17 | −$45.25 | −$43.16 | −$36.18 |
+| Played, and never shown as played | 4 | +$324.71 | +$326.28 | +$335.76 |
+
+Which reading is right is not known. The exchange's help page says the
+pool called "live" runs from the start of a game until it settles. It
+does not say whether a match that is late has started. Nothing public
+says, and no reward statement has ever been seen from here.
+
+What the two weeks do say. Matches began 53 minutes after their first
+listed start on average and 34 at the median; a quarter more than 70
+minutes; 33 more than three hours. The orders rested in 565 matches of
+838. Being there costs something: fills had to be closed in 52 matches,
+12,596 contracts, $84 of fees, and where the listing worked that cost
+$796 against $496 of the smaller reward. The dearest two were on
+30 November, 500 contracts each, $141 and $105, and four matches of
+that day cost $365 between them: by the time the listing showed play
+the price had run. No match since 20 November was played without the
+listing showing it, in 667 more. The four of that day still carry the
+careful reading from −$343 to −$17, by luck.
+
+So this is a test whose answer turns on one fact that paper cannot
+reach. On the careful reading it is level and not worth an order. On the
+other it is the best figure in this repository: about $2.60 a match on
+about sixty matches a day.
+
+### K1: six events on two report dates; twelve on five are asked for
+
+| Event | Hours recorded | Book qualified | Share | Reward | Traded against | Fills and closing, fee included | Net |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Analog Devices, 24 Nov | 73.6 | 86% | 3.8% | $25.12 | 11 times | +$1.15 | +$26.27 |
+| Dell, 24 Nov | 87.8 | 96% | 3.1% | $27.24 | 3 times | −$16.85 | +$10.39 |
+| Dick's, 24 Nov | 73.6 | 93% | 3.7% | $24.79 | 4 times | −$16.16 | +$8.63 |
+| CrowdStrike, 1 Dec | 254.2 | 98% | 1.4% | $34.30 | 18 times | −$55.36 | −$21.06 |
+| Marvell, 1 Dec | 254.2 | 92% | 3.5% | $83.83 | 35 times | −$116.26 | −$32.43 |
+| Okta, 1 Dec | 254.2 | 95% | 1.9% | $46.26 | 10 times | −$9.14 | +$37.11 |
+| **All six** | | | | **$241.54** | | **−$212.62** | **+$28.92** |
+
+$4.82 an event where $5 is asked, with no t to speak of. Two of the
+three of 1 December lost, and both the way section 4c said it could
+happen. CrowdStrike's market stood at 40¢ and 41¢ until 23 November and
+at 98¢ and 99¢ three hours later, eight days before the report, with
+the account 100 contracts short: $57. Marvell's ran from 48¢ to 77¢ on
+the day of its report, and at the cut-off the account was 86 contracts
+short and bought them back at 83¢ to 92¢ and over, from a book that had
+thinned out. Described: at 500 contracts a side the six events
+made +$361, because the target is only 500 and the reward grows faster
+than the fills. Zscaler's cut-off is at 20:00 UTC today, Broadcom's on
+9 December and Micron's on 17 December. That is nine events on five
+dates if nothing else is listed, so the count still needs three more
+companies.
+
+### L4: five evenings of fourteen, described
+
+The account that is judged collected $0, $15.58, $9.63, $0 and $0 on the
+evenings of 27 November to 1 December: $5.04 an evening where $50 is
+asked. The large bids on the far brackets have not been there since
+24 November. It is read on 11 December as fixed.
+
+### What paper cannot show
+
+- **No reward has ever been paid to anyone here.** Every reward above is
+  the filed formula taken at its word. R2's margin and the whole of D1's
+  better reading are reward and nothing else.
+- **Fills are inferred** from running totals of trading, with our order
+  put first in line. That is unkind to an order at the best price and
+  kind to one a tick behind, and it is the same rule in every test.
+- **Nobody could react to a paper order.** In UTR the best price became
+  more crowded from 27 November without any order of ours. With real
+  orders there it would not become less so.
+- **The exchange can cap a reward** at a share of what the account
+  itself trades. No cap and no minimum volume is in the public schedule
+  today. Under a cap R2 is behind.
+
+### What follows
+
+Round six tested six ways of being paid for resting orders on Polymarket
+US. Four have been read and none is confirmed. One is ahead without
+proof (R2, a tick behind the best price before UTR matches), and one
+depends on a fact only the exchange knows (D1). Both rest entirely on
+the exchange paying what its formula says, and after four weeks of paper
+that is the one thing that would tell more than another paper test. The
+cheapest ways to learn it are in section 5. Placing a real order is the
+owner's decision, and I have placed none.
+
+The recording job runs to 20 December for K1 and L4. Their check-ins
+are set for 11 and 19 December.
 
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
