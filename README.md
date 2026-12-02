@@ -73,6 +73,7 @@ bar written down before its data existed. None passes outright**
 | D1 | 838 UTR matches on 14 dates. Level (−$17) if the wait before a late match is paid like the six hours before it. +$2,202, or +$2.63 a match with z 3.6, if it is paid as play | **Passes only on the second reading.** Which one the exchange uses is not published |
 | K1 | Six earnings events of the twelve asked for: +$29 at 100 contracts a side. Two lost to price jumps before the report | Read when twelve are in |
 | L4 | The ladder test again, from 27 November: $5 an evening over its first five where $50 is asked. The large bids went away again on 25 November | Read on 11 December |
+| **R2c**, new | R2-utr's orders on the UTR matches from 3 December, forty dates of them | Read about 13 January |
 
 What that leaves: two reward ideas in UTR tennis that are ahead on paper
 and unproven (R2 and D1), both resting entirely on the exchange paying
@@ -87,8 +88,12 @@ would not. Whether to place a real order is the owner's decision.
   search here was read again at the new fee, and none of them finds
   anything it did not find before. From 1 December a deposit by card or
   wallet costs 2%, the first one free.
-- **The recording job runs to 20 December** for K1 and L4 (it was to
-  stop on 3 December). To stop it sooner: an empty file
+- **R2's question is being asked again, of new matches.** Thirteen days
+  were too few for an account that swings as this one does. Test R2c
+  (`docs/13_round_six.md`, section 7) is the same account on the UTR
+  matches from 3 December, read once at forty dates, about 11 January.
+- **The recording job runs to 25 January 2027** for R2c, K1 and L4 (it
+  was to stop on 3 December). To stop it sooner: an empty file
   `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
   *us-rewards-watchdog* in the Actions tab.
 
@@ -382,7 +387,7 @@ tests that ended that day, and was started again the same evening for the
 two tests of round six (`docs/13_round_six.md`): the paper orders before
 games now keep a second account beside the first, and a new recorder,
 `kht us-top`, reads the gold, silver and coin up-or-down markets every
-half minute (`state/us-top/`). It stops by itself on 20 December 2026 (moved from 3 December on 27 November, for the earnings test and the second ladder test).
+half minute (`state/us-top/`). It stops by itself on 25 January 2027 (it was to stop on 3 December; it was moved for the earnings test, the second ladder test and, on 2 December, the second UTR test).
 What it ran in its first week, in the words written then:
 the **paper orders before games**
 (`kht us-rewards`, `state/us-rewards/`). It follows every game in the
