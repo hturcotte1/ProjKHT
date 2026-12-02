@@ -18,6 +18,12 @@ it is where the idea came from. Everything else recorded is described.
 
 It uses the accounting of scripts/us_rewards_score.py and changes none of it.
 Writes reports/research/usr2_*.csv and usr2_summary.txt.
+
+Test R2 was read on 2 December 2026: neither account passed, and R2-utr was
+ahead without proof. Below it the script scores test R2c (docs/13, section
+7), fixed that day: the same account and the same measure on the games from
+3 December (US Eastern), none of which had been played, read once when
+forty US dates are in.
 """
 
 from __future__ import annotations
@@ -44,6 +50,8 @@ PROGRAMME = "utr_moneyline"
 ACCOUNTS = (("R2-utr", "us-rewards", 250, "the rule of R1, 250 contracts a side"),
             ("R2-top", "us-rewards-top", 100, "orders at the best price itself, 100 contracts a side"))
 MIN_GAMES, MIN_DATES, BAR = 800, 12, 3.0
+R2C_FROM = 1_796_274_000.0          # 3 December 2026, 00:00 US Eastern (05:00 UTC): test R2c counts games starting from here
+R2C_MIN_GAMES, R2C_MIN_DATES, R2C_BAR = 2000, 40, 2.5
 SIZES = (25, 50, 100, 250, 500)
 pd.set_option("display.width", 250)
 pd.set_option("display.max_rows", 400)
@@ -74,6 +82,28 @@ def verdict(j: pd.DataFrame) -> tuple[str, float, float, int]:
     return ("PASSES" if mean > 0 and z >= BAR else "DOES NOT PASS") + f": {n:,} games on {dates} US dates, ${mean:,.3f} a game, z {z:.2f} (at least {BAR:g} asked)", mean, z, k
 
 
+def continued(j: pd.DataFrame, since: float = R2C_FROM) -> pd.DataFrame:
+    """The games of test R2c: those the judge of R2 takes whose start is on or after 3 December 2026 (US Eastern)."""
+    return j[j["start"] >= since]
+
+
+def verdict_continued(j: pd.DataFrame) -> tuple[str, float, float, int]:
+    """The bar of docs/13, section 7: 2,000 games on 40 US dates from 3 December; mean net a game above zero with z of 2.5, each date one observation.
+
+    Of the first forty dates only: a forty-first is not read.
+    """
+    if not len(j):
+        return "NOT YET JUDGED: no game has settled", float("nan"), float("nan"), 0
+    days = sorted(j["day"].unique())
+    j = j[j["day"].isin(days[:R2C_MIN_DATES])]
+    n, dates = len(j), j["day"].nunique()
+    mean, z, k = usr.clustered_z(j["net"].to_numpy(), j["day"].to_numpy())
+    if n < R2C_MIN_GAMES or dates < R2C_MIN_DATES:
+        return f"NOT YET JUDGED: {n:,} games on {dates} US dates; {R2C_MIN_GAMES:,} on {R2C_MIN_DATES} are asked for", mean, z, k
+    return (("PASSES" if mean > 0 and z >= R2C_BAR else "DOES NOT PASS")
+            + f": {n:,} games on the first {dates} US dates, ${mean:,.3f} a game, z {z:.2f} (at least {R2C_BAR:g} asked)"), mean, z, k
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--state", default=str(ROOT / "state"), help="the folder that holds us-rewards and us-rewards-top")
@@ -92,6 +122,7 @@ def main() -> int:
     say("Test R2: resting orders before UTR matches (docs/13_round_six.md, section 3)")
     say(f"scored {pd.Timestamp.now(tz='UTC'):%d %B %Y, %H:%M} UTC. Paper accounts. No order was placed and no reward was paid to anyone.")
     say(f"games count from {pd.Timestamp(COUNTED_FROM, unit='s', tz='UTC').tz_convert('America/New_York'):%d %B %Y} (US Eastern)")
+    again = pd.DataFrame()
     for name, folder, size, what in ACCOUNTS:
         state = base / folder
         g, h, log = usr.load(state) if (state / "runs").exists() else (pd.DataFrame(), pd.DataFrame(), pd.DataFrame())
@@ -108,6 +139,8 @@ def main() -> int:
             f"{int(pd.Index(finished).isin(settle.index).sum()):,}")
         per, f = usr.account(d, facts, h, settle, size, now)
         j = judged(per)
+        if name == "R2-utr":
+            again = continued(j)
         text, mean, z, k = verdict(j)
         if len(j):
             say(f"UTR, {size} contracts a side: reward by the formula ${j['reward_formula'].sum():,.2f}; after the $1 minimum ${j['reward_paid'].sum():,.2f}; "
@@ -142,6 +175,17 @@ def main() -> int:
             say(f"   every programme at {size} contracts a side (described)")
             say(t[["program", "games", "share_of_score", "reward_paid", "games_filled", "contracts_filled", "fills_at_settlement", "fills_at_last_mid", "net",
                    "net_a_game"]].round(3).to_string(index=False))
+    say()
+    say(f"===== Test R2c (docs/13, section 7): the account R2-utr on games from {pd.Timestamp(R2C_FROM, unit='s', tz='UTC').tz_convert('America/New_York'):%d %B %Y} (US Eastern) =====")
+    text_c, mean_c, z_c, k_c = verdict_continued(again)
+    if len(again):
+        say(f"so far: {len(again):,} games on {again['day'].nunique()} US dates; reward after the $1 minimum ${again['reward_paid'].sum():,.2f}; fills held to the result "
+            f"${again['pnl_settle'].sum():,.2f}; net ${again['net'].sum():,.2f}; a game ${mean_c:,.3f}; z by date {z_c:.2f}")
+        by_day = usr.table_by(again, "day")
+        by_day.round(3).to_csv(out / "usr2_by_day_r2c.csv", index=False)
+        say(by_day[["day", "games", "reward_paid", "games_filled", "contracts_filled", "fills_at_settlement", "fills_at_last_mid", "net", "net_a_game"]].round(3).to_string(index=False))
+    say("Test R2 was read on 2 December 2026 (docs/13, section 6). Its lines above are what its bar reads on everything recorded since, and decide nothing.")
+    say(f"Verdict by the bar fixed in advance, R2c: {text_c}")
     (out / "usr2_summary.txt").write_text("\n".join(lines) + "\n")
     return 0
 

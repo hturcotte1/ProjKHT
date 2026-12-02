@@ -708,6 +708,22 @@ $300, enough to clear the $1 minimum and to be read off an earnings
 record. It needs no program and no key, only an order placed by hand, and
 it is the owner's decision.
 
+*Added on 2 December:* that market closed on 30 November, and nothing as
+clean is open today. A search of the 13,804 open markets in programmes
+paid by the day found none whose result is already public and which
+still carries a pool worth reading. Markets that look decided by their
+prices are not: a bid of 98¢ beside an offer of 99¢ for 40,000 contracts
+is somebody collecting a reward, and says nothing about the result. The
+recipe stands, and it comes round: a season's winner after the final,
+left listed for a week or two. Until then the cheapest real order that
+would show on an earnings record carries a little risk. One UTR match,
+250 contracts on each side a tick behind the best prices for the six
+hours before its listed start, by hand: about $2.70 of reward by the
+formula, traded against in four matches of ten, at a cost of about $3
+when it is and $125 at the very worst. Left in place until the match
+really starts, the same order would also show which pool pays for the
+wait, which is all that test D1 turns on.
+
 The order of section 4b looked like a second way: on an afternoon when
 the gold market shows no bid, a buy order for 5,000 contracts at 1¢,
 earning about $22 an hour by the formula. *Corrected the same day,
@@ -1572,10 +1588,11 @@ and I cannot tell a bad week from a change. The rule holds what it is
 filled to the result, so those results are part of the test, and the
 test is not passed. Valued at the last middle instead, the account is
 +$1,277 and ahead on twelve dates of thirteen. That figure judges
-nothing: nobody can sell at the middle. Closing each position as a taker
-before the start would cost a third to a half of it, by a rough count:
-the fee alone is about a cent and a half a contract, on 21,810
-contracts.
+nothing: nobody can sell at the middle. *Corrected the same day:* I first
+wrote here that closing each position as a taker before the start would
+cost a third to a half of it. Measured on the books of test D1, it would
+cost more than all of it, and the middle itself is not a fair measure in
+most of these matches. Both are in section 7.
 
 R2-top fared worse, and for a reason that is in the readings. From
 27 November the best price in UTR is a more crowded and a more dangerous
@@ -1779,8 +1796,55 @@ that is the one thing that would tell more than another paper test. The
 cheapest ways to learn it are in section 5. Placing a real order is the
 owner's decision, and I have placed none.
 
-The recording job runs to 20 December for K1 and L4. Their check-ins
-are set for 11 and 19 December.
+The recording job runs on for K1, L4 and, from today, test R2c (section
+7), which asks R2's question again of new games with a count that can
+answer it.
+
+**2 December, 09:45 UTC. Looked at after the verdicts: the earnings
+markets, three weeks in.** Exploration on the recordings of test K1, read
+once. None of it is tested and none of it changes K1.
+
+*How a new market opens.* 146 markets were read from within six hours of
+their listing. Nearly all of them, 141, open the same way: about an hour
+after listing, a bid for 500 contracts at 1¢ and an offer of 500 at 99¢,
+which is the target size at the last ticks and says nothing. Real prices come
+within minutes to a few hours, at first the same price on every strike
+of a ladder (86¢ against 99¢ on all five of Broadcom's revenue strikes),
+then apart. Whoever is there first with a view does well: the bid of
+77¢ on "more than 47 SpaceX launches" was worth 7¢ a day later. But the
+sizes are tens of contracts, and under 100 traded in 117 of the 146
+markets in their first day. It is not a living.
+
+*Earnings per share.* Nine such markets have settled, each of the form
+"above" one figure. Eight paid. A day after listing they had stood at
+66¢ on average, and from 29¢ to 91¢. Buying all nine there would have
+made 35% and proves nothing at nine: one more miss and it is 18%.
+CrowdStrike's went from 40¢ to 98¢ in three hours on 23 November, eight
+days before its report. Marvell's went from 48¢ to 77¢ on the day of
+its report and then settled at nothing. Somebody knew, or read, what
+the first prices did not, and was not always right. That is the risk K1 carries and also, for anyone who
+knows these companies' figures better than a placeholder does, the
+opportunity. I do not, and have no test for it.
+
+*Prices that contradict each other.* Two kinds, counted over every
+half-minute reading, at the fee of an order placed through the API.
+A higher "above" strike bid for more than a lower one is offered at: yes,
+in 15 events of 19, and the largest is still there, 6,000 contracts of
+SpaceX launches at 1.3¢ each, $80. It has stood for four days because
+taking it ties up about $6,000 until February for that $80. And every
+bracket of a set of which exactly one pays, on offer together for under
+a dollar: twice, in Okta's and Micron's ladders, 2¢ to 5¢ a set on 400
+to 800 sets, $15 to $32 a time, for some minutes to an hour. That one is
+a sure gain with the money back within three weeks, and it is small.
+(Twice more, for a minute each, every bracket of a set could have been
+sold for a cent or two over a dollar.) In
+70 snapshots of the news markets since 11 November there is no case of
+it outside the earnings ladders that survives a count of the answers.
+
+*What I make of it.* The earnings markets are the one corner of the
+exchange where prices are still being found by hand, and they are too
+thin to carry a strategy of their own: tens of dollars at a time. K1
+goes on as fixed.
 
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
@@ -1791,3 +1855,103 @@ markets, 84 of 100 markets on the 2028 state winners. Making such a book
 qualify takes the whole target size on both sides, which is market making
 with a view on the price and not what either test does. It is noted here
 as a third thing to look at once these two have reported.
+
+## 7. Test R2c: the same account on new games, fixed at 09:44 UTC on 2 December
+
+**Fixed before any game it counts had been played.**
+
+### Why another test
+
+R2 was read today and did not pass: +$1.20 a game, z 1.37 (section 6).
+Its bar asked for z of 3 on at least twelve dates. The thirteen dates
+show how much the account's result swings from one date to the next:
+$3.16 a game. With that much swing, twelve dates could only have shown z
+of 3 for a margin of $2.70 a game or more. The test was too short for
+the size of the thing it was looking for. That is a fault in my design
+of 18 November, made from one week in which the account had been ahead
+on six or seven dates of seven.
+
+The owner's instruction is to keep the paper trading running until there
+is a significant result. A test that is read again until it passes is
+not a test. So this is a new one, with its own games, its own count and
+its own bar. R2's games are not in it.
+
+### What was looked at before this was fixed
+
+R2's thirteen dates, in every way section 6 reports them. And, today, two
+ways of deciding sooner than the results of the matches allow. Neither
+works, and both say something about this market.
+
+*Valuing the fills at the last middle before the start.* UTR books are
+too thin for that. Ten to fifteen minutes before the first listed start,
+on 976 matches recorded for test D1, the best bid and the best offer are
+for two contracts each at the median. They stand a cent apart and mean
+little. The prices at which 250 contracts could really be sold and
+bought are 14¢ apart at the median, and in a quarter of the matches one
+side has no depth at all. 62% of the contracts R2-utr was filled for
+were in matches of that kind. Their fills read −$1,090 at the last
+middle and −$22 at the result. In the matches with deeper books it was
+the other way round: −$140 at a middle that asks for size, −$1,082 at
+the result. A measure that far from the result in both directions is not
+one I can judge by, and the figure "at the last middle" in section 6 is
+worth no more than that.
+
+*Closing what is left as a taker.* Selling 250 contracts in such a book
+costs 7¢ a contract below the middle at the median, where the whole
+reward for a game is about half a cent for each contract resting. An account in this
+market either holds what it is filled to the result or works out of it
+with resting orders, which is what the rule does.
+
+So the result of the match is the only fair measure of a fill, and it is
+a noisy one. Only more matches can settle it.
+
+### The test
+
+1. **The account** is R2-utr exactly: the rule of R1 (`docs/09`, section
+   5), UTR matches only, 250 contracts a side, the same recorder and the
+   same script.
+2. **The games** are UTR games whose start, as last recorded, is on or
+   after 3 December 2026 (US Eastern).
+3. **The measure** is R2's: for each game the reward after the $1
+   minimum plus the fills at the result. Each US date is one
+   observation.
+4. **The count.** The first forty US dates from 3 December on which UTR
+   games were played, and at least 2,000 games. That is 11 January if no
+   day is empty. A forty-first date is not read.
+5. **The bar.**
+
+> R2c passes if the mean result per game is above zero with z of at
+> least 2.5.
+
+One look, at the first check-in after the fortieth date.
+
+### Why 2.5 and not 3
+
+R2 asked for 3 because five tests were read side by side and any of them
+could have come up by luck. This is one account, named in advance, on a
+question that has been asked once. z of 2.5 is one chance in 160 of
+being luck. I am lowering the figure and saying so. The script prints z,
+and whoever reads the result can hold it to 3.
+
+### What it can show, worked out now
+
+- If the true margin is what R2 averaged, $1.20 a game, forty dates give
+  z of about 2.4, and the test passes about one time in two.
+- If it is the $2.74 of R2's first eight dates, it passes nearly always.
+- If it is nothing, it passes one time in 160.
+
+So a pass will mean something, and a fail with the account still ahead
+will not mean much. If it is ahead and unproven, the two periods are
+reported together, described. If it is behind, the lead is dropped.
+
+A pass would say that the reward by the exchange's formula is larger
+than what the orders lose. It would not say that anyone is paid.
+
+### What runs, and until when
+
+The recording job was to stop on 20 December. It now stops by itself on
+25 January 2027, which leaves room for days without UTR matches round
+the holidays. Checks are set for 11 December (L4), 19 December (K1) and
+13 January (R2c). To stop the job sooner: an empty file
+`state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
+*us-rewards-watchdog* in the Actions tab.
