@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 03 December 2026, 02:29 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 03 December 2026, 07:28 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261202T213143Z`: 298 minutes, 58,734 readings of 102 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261203T023051Z`: 298 minutes, 57,216 readings of 96 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -102,9 +102,3 @@
 | `kpic-ttwo-gta6units-2027-03-31-gte70m` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ttwo-gta6units-2027-03-31-gte80m` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ttwo-gta6units-2027-03-31-gte90m` | kpic_20261116 | $250 | 500 | 596 |
-| `kpic-zs-q1arr-2026-12-02-above-3pt85b` | kpic_20261116 | $250 | 500 | 253 |
-| `kpic-zs-q1arr-2026-12-02-above-3pt86b` | kpic_20261116 | $250 | 500 | 253 |
-| `kpic-zs-q1arr-2026-12-02-above-3pt87b` | kpic_20261116 | $250 | 500 | 253 |
-| `kpic-zs-q1arr-2026-12-02-above-3pt88b` | kpic_20261116 | $250 | 500 | 253 |
-| `kpic-zs-q1arr-2026-12-02-above-3pt89b` | kpic_20261116 | $250 | 500 | 253 |
-| `kpic-zs-q1eps-2026-12-02-above-1pt19` | kpic_20261116 | $250 | 500 | 253 |
