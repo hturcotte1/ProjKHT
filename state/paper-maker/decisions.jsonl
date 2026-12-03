@@ -611,3 +611,4 @@
 {"action": "blocked", "market_id": 2668007, "reason": "Will a US-Iran deal in 2026 include Surrender of Iranian Enr | buy 'No' at 0.970, est. 0.982, edge 1.21c, 30d", "ts": 1796202173.1119337, "why": "theme 'iran' exposure 99.98 above cap 80.00"}
 {"action": "blocked", "market_id": 665330, "reason": "Will Germany recognize Palestine before 2027? | buy 'No' at 0.971, est. 0.983, edge 1.18c, 30d", "ts": 1796202173.1119337, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 3914548, "reason": "Will Putin meet with Zelenskyy by December 31, 2026? | buy 'No' at 0.971, est. 0.983, edge 1.18c, 30d", "ts": 1796202173.1119337, "why": "theme 'ukraine' exposure 99.98 above cap 80.00"}
+{"action": "screened", "by_limit": {"event": 6, "theme 'iran'": 22, "theme 'middle-east'": 8, "theme 'tech'": 14, "theme 'ukraine'": 7, "theme 'venezuela'": 5, "total": 28}, "count": 90, "ts": 1796305861.4718347}

@@ -220,3 +220,4 @@
 {"action": "blocked", "market_id": 4178730, "reason": "Will the 30-year Treasury yield hit 5.80% before 2027? | buy 'No' at 0.972, est. 0.979, edge 0.70c, 29d", "ts": 1796202187.077708, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 4178733, "reason": "Will the 30-year Treasury yield dip below 4.80% before 2027? | buy 'No' at 0.979, est. 0.985, edge 0.61c, 29d", "ts": 1796202187.077708, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 4178731, "reason": "Will the 30-year Treasury yield hit 6.00% before 2027? | buy 'No' at 0.980, est. 0.986, edge 0.59c, 29d", "ts": 1796202187.077708, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 17, "theme 'big-tech'": 4, "theme 'israel'": 3, "theme 'middle-east'": 3, "theme 'russia'": 1, "theme 'tech'": 22, "theme 'ukraine'": 1, "theme 'ukraine-map'": 2, "total": 32}, "count": 85, "ts": 1796305869.958571}
