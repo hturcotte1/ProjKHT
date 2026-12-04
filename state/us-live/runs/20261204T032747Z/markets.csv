@@ -1,0 +1,6 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20261204T032747Z,aec-utr-girjam-jonsco-2026-12-02,utr-girjam-jonsco-2026-12-02,James Girdler vs. Scott Jones,1796354867.7,1796350500.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261204T032747Z,aec-utr-kimeli-dwyali-2026-12-03,utr-kimeli-dwyali-2026-12-03,Elicia Kim vs. Aliyah Dwyer,1796354867.7,1796347800.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261204T032747Z,aec-utr-mandev-juusan-2026-12-04,utr-mandev-juusan-2026-12-04,Dev Mangat vs. Sander Juuhl Sivertsen,1796354867.7,1796351400.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261204T032747Z,aec-utr-yuram-mamvio-2026-12-04,utr-yuram-mamvio-2026-12-04,Ramey Yu vs. Violetta Mamina,1796354867.7,1796351400.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
+20261204T032747Z,aec-utr-norkri-lammar-2026-12-04,utr-norkri-lammar-2026-12-04,Kristina Nordikyan vs. Marley Lambert,1796354867.7,1796351400.0,utr_moneyline_day_of_20261008,10.0,250.0,0.35,0.07,utr_moneyline_live_20261008,50.0,500.0,0.3,0.06
