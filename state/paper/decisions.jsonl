@@ -209,3 +209,4 @@
 {"action": "blocked", "market_id": 694937, "reason": "Will BP be acquired before 2027? | buy 'No' at 0.980, est. 0.986, edge 0.52c, 30d", "ts": 1796202143.911628, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 2299952, "reason": "Will Anthropic's valuation hit (HIGH) $3.0T by December 31? | buy 'No' at 0.980, est. 0.986, edge 0.52c, 34d", "ts": 1796202143.911628, "why": "total exposure cap"}
 {"action": "screened", "by_limit": {"event": 4, "theme 'economy'": 2, "theme 'iran'": 13, "theme 'middle-east'": 9, "theme 'ukraine'": 6, "theme 'venezuela'": 5, "total": 28}, "count": 67, "ts": 1796305843.9116907}
+{"action": "screened", "by_limit": {"event": 3, "theme 'economy'": 2, "theme 'iran'": 13, "theme 'middle-east'": 11, "theme 'oil'": 2, "theme 'ukraine'": 5, "theme 'venezuela'": 3, "total": 28}, "count": 67, "ts": 1796372848.9697356}
