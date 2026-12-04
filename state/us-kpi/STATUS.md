@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 04 December 2026, 18:24 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 04 December 2026, 23:24 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261204T132637Z`: 298 minutes, 57,216 readings of 96 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261204T182624Z`: 298 minutes, 59,871 readings of 105 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -22,6 +22,10 @@
 | `kpic-ant-fy27rev-2028-02-24-above-140b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-160b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-180b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q1rev-2027-05-13-above-23pt0b` | kpic_20261116 | $250 | 500 | 295 |
+| `kpic-ant-q1rev-2027-05-13-above-25pt0b` | kpic_20261116 | $250 | 500 | 295 |
+| `kpic-ant-q1rev-2027-05-13-above-27pt0b` | kpic_20261116 | $250 | 500 | 295 |
+| `kpic-ant-q1rev-2027-05-13-above-29pt0b` | kpic_20261116 | $250 | 500 | 295 |
 | `kpic-ant-q4rev-2027-02-25-above-20pt5b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q4rev-2027-02-25-above-21pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q4rev-2027-02-25-above-21pt5b` | kpic_20261116 | $250 | 500 | 596 |
@@ -62,6 +66,11 @@
 | `kpic-mu-q1nand-2026-12-17-above-17pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-mu-q1nand-2026-12-17-above-18pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-mu-q1nand-2026-12-17-above-19pt0b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-nvda-fy28dcrev-2028-02-23-above-600b` | kpic_20261116 | $250 | 500 | 295 |
+| `kpic-nvda-fy28dcrev-2028-02-23-above-650b` | kpic_20261116 | $250 | 500 | 295 |
+| `kpic-nvda-fy28dcrev-2028-02-23-above-700b` | kpic_20261116 | $250 | 500 | 295 |
+| `kpic-nvda-fy28dcrev-2028-02-23-above-750b` | kpic_20261116 | $250 | 500 | 295 |
+| `kpic-nvda-fy28dcrev-2028-02-23-above-800b` | kpic_20261116 | $250 | 500 | 295 |
 | `kpic-nvda-q4dcrev-2027-02-24-above-119b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-nvda-q4dcrev-2027-02-24-above-121b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-nvda-q4dcrev-2027-02-24-above-123b` | kpic_20261116 | $250 | 500 | 596 |
