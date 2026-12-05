@@ -703,3 +703,4 @@
 {"action": "blocked", "market_id": 665333, "reason": "Will Austria recognize Palestine before 2027? | buy 'No' at 0.980, est. 0.989, edge 0.90c, 26d", "ts": 1796491284.218055, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 666593, "reason": "Will Trump meet with Kim Jong Un in 2026? | buy 'No' at 0.980, est. 0.989, edge 0.90c, 26d", "ts": 1796491284.218055, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 695208, "reason": "New COVID variant of concern before 2027? | buy 'No' at 0.980, est. 0.989, edge 0.90c, 26d", "ts": 1796491284.218055, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 10, "theme 'iran'": 27, "theme 'middle-east'": 5, "theme 'ukraine'": 7, "theme 'venezuela'": 3, "total": 43}, "count": 95, "ts": 1796513047.5483596}
