@@ -125,3 +125,8 @@ run,slug,program,pool,target,discount,max_spread,period,question,window_start,wi
 20261204T232525Z,kpic-tsm-fy27capexg-2027-01-14-above-85b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,TSMC FY2027 Capex Guidance?,,,1801195200.0,,1796432196.5,,1796429891.0,
 20261204T232525Z,kpic-tsm-fy27capexg-2027-01-14-above-89b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,TSMC FY2027 Capex Guidance?,,,1801195200.0,,1796432196.5,,1796429891.0,
 20261204T232525Z,kpic-tsm-fy27capexg-2027-01-14-above-93b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,TSMC FY2027 Capex Guidance?,,,1801195200.0,,1796432196.5,,1796429891.0,
+20261204T232525Z,kpic-amzn-fy27capexg-2027-02-04-above-265b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Amazon FY2027 Capex Guidance?,,,1803009600.0,,1796435798.8,,1796431473.0,
+20261204T232525Z,kpic-amzn-fy27capexg-2027-02-04-above-285b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Amazon FY2027 Capex Guidance?,,,1803009600.0,,1796435798.8,,1796431473.0,
+20261204T232525Z,kpic-amzn-fy27capexg-2027-02-04-above-305b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Amazon FY2027 Capex Guidance?,,,1803009600.0,,1796435798.8,,1796431473.0,
+20261204T232525Z,kpic-amzn-fy27capexg-2027-02-04-above-325b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Amazon FY2027 Capex Guidance?,,,1803009600.0,,1796435798.8,,1796431473.0,
+20261204T232525Z,kpic-amzn-fy27capexg-2027-02-04-above-345b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Amazon FY2027 Capex Guidance?,,,1803009600.0,,1796435798.8,,1796431473.0,
