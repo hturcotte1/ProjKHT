@@ -670,3 +670,4 @@
 {"action": "blocked", "market_id": 5151872, "reason": "Sweden snap election called in 2026? | buy 'No' at 0.968, est. 0.980, edge 1.18c, 27d", "ts": 1796405098.942276, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 6438436, "reason": "US imports Russian diesel by January 31? | buy 'No' at 0.920, est. 0.942, edge 2.17c, 58d", "ts": 1796405098.942276, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 677356, "reason": "Will India strike Pakistan by December 31, 2026? | buy 'No' at 0.976, est. 0.986, edge 1.03c, 27d", "ts": 1796405098.942276, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 9, "theme 'iran'": 25, "theme 'middle-east'": 6, "theme 'tech'": 16, "theme 'ukraine'": 6, "theme 'venezuela'": 3, "total": 33}, "count": 98, "ts": 1796429448.3648567}

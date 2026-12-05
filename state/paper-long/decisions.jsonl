@@ -118,3 +118,4 @@
 {"action": "order", "dte": 101.58835990866577, "edge": 0.011647474406157987, "filled": 0.0, "kind": "MAKER", "market_id": 5686361, "order_id": "paper-87", "p_win": 0.982647474406158, "price": 0.961, "reason": "Will \"Behemoth!\" be nominated for Best Original Score at the | buy 'No' at 0.971, est. 0.983, edge 1.16c, 102d", "side": "BUY", "size": 20.81, "status": "OPEN", "ts": 1796305905.7038913}
 {"action": "screened", "by_limit": {"event": 10, "theme 'nvidia'": 1}, "count": 11, "ts": 1796372903.6718829}
 {"action": "screened", "by_limit": {"event": 8}, "count": 8, "ts": 1796405125.2864232}
+{"action": "screened", "by_limit": {"event": 7, "theme 'nvidia'": 1}, "count": 8, "ts": 1796429479.5430915}

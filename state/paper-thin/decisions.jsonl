@@ -248,3 +248,4 @@
 {"action": "blocked", "market_id": 4178731, "reason": "Will the 30-year Treasury yield hit 6.00% before 2027? | buy 'No' at 0.980, est. 0.986, edge 0.59c, 27d", "ts": 1796372867.5000358, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 680601, "reason": "Negative GDP growth in 2026? | buy 'No' at 0.980, est. 0.988, edge 0.79c, 56d", "ts": 1796372867.5000358, "why": "total exposure cap"}
 {"action": "screened", "by_limit": {"event": 18, "theme 'big-tech'": 8, "theme 'israel'": 3, "theme 'middle-east'": 1, "theme 'russia'": 1, "theme 'tech'": 16, "theme 'ukraine'": 2, "theme 'ukraine-map'": 4, "total": 29}, "count": 82, "ts": 1796405107.931421}
+{"action": "screened", "by_limit": {"event": 17, "theme 'big-tech'": 9, "theme 'israel'": 2, "theme 'middle-east'": 2, "theme 'tech'": 18, "theme 'trump'": 8, "theme 'ukraine'": 2, "theme 'ukraine-map'": 3, "total": 25}, "count": 86, "ts": 1796429454.0373716}
