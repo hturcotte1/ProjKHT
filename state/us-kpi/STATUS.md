@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 05 December 2026, 04:23 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 05 December 2026, 09:22 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261204T232525Z`: 298 minutes, 74,094 readings of 131 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261205T042438Z`: 298 minutes, 78,076 readings of 131 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -17,11 +17,11 @@
 | `kpic-amzn-fy26capex-2027-02-04-above-220b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-amzn-fy26capex-2027-02-04-above-230b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-amzn-fy26capex-2027-02-04-above-240b` | kpic_20261116 | $250 | 500 | 596 |
-| `kpic-amzn-fy27capexg-2027-02-04-above-265b` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-amzn-fy27capexg-2027-02-04-above-285b` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-amzn-fy27capexg-2027-02-04-above-305b` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-amzn-fy27capexg-2027-02-04-above-325b` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-amzn-fy27capexg-2027-02-04-above-345b` | kpic_20261116 | $250 | 500 | 294 |
+| `kpic-amzn-fy27capexg-2027-02-04-above-265b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-amzn-fy27capexg-2027-02-04-above-285b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-amzn-fy27capexg-2027-02-04-above-305b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-amzn-fy27capexg-2027-02-04-above-325b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-amzn-fy27capexg-2027-02-04-above-345b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-100b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-120b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-140b` | kpic_20261116 | $250 | 500 | 596 |
@@ -55,16 +55,16 @@
 | `kpic-crwv-q4rpo-2027-02-25-above-137pt5b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-crwv-q4rpo-2027-02-25-above-140pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-crwv-q4rpo-2027-02-25-above-142pt5b` | kpic_20261116 | $250 | 500 | 596 |
-| `kpic-googl-fy27capexg-2027-02-04-above-275b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-googl-fy27capexg-2027-02-04-above-300b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-googl-fy27capexg-2027-02-04-above-325b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-googl-fy27capexg-2027-02-04-above-350b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-googl-fy27capexg-2027-02-04-above-375b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-meta-fy27capexg-2027-01-27-above-190b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-meta-fy27capexg-2027-01-27-above-205b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-meta-fy27capexg-2027-01-27-above-220b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-meta-fy27capexg-2027-01-27-above-235b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-meta-fy27capexg-2027-01-27-above-250b` | kpic_20261116 | $250 | 500 | 504 |
+| `kpic-googl-fy27capexg-2027-02-04-above-275b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-googl-fy27capexg-2027-02-04-above-300b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-googl-fy27capexg-2027-02-04-above-325b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-googl-fy27capexg-2027-02-04-above-350b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-googl-fy27capexg-2027-02-04-above-375b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-meta-fy27capexg-2027-01-27-above-190b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-meta-fy27capexg-2027-01-27-above-205b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-meta-fy27capexg-2027-01-27-above-220b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-meta-fy27capexg-2027-01-27-above-235b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-meta-fy27capexg-2027-01-27-above-250b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-mu-q1dram-2026-12-17-above-42b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-mu-q1dram-2026-12-17-above-44b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-mu-q1dram-2026-12-17-above-46b` | kpic_20261116 | $250 | 500 | 596 |
@@ -86,11 +86,11 @@
 | `kpic-nvda-fy28dcrev-2028-02-23-above-700b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-nvda-fy28dcrev-2028-02-23-above-750b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-nvda-fy28dcrev-2028-02-23-above-800b` | kpic_20261116 | $250 | 500 | 596 |
-| `kpic-nvda-q1fy28revg-2027-02-24-above-137pt5b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-nvda-q1fy28revg-2027-02-24-above-142pt5b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-nvda-q1fy28revg-2027-02-24-above-147pt5b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-nvda-q1fy28revg-2027-02-24-above-152pt5b` | kpic_20261116 | $250 | 500 | 504 |
-| `kpic-nvda-q1fy28revg-2027-02-24-above-157pt5b` | kpic_20261116 | $250 | 500 | 504 |
+| `kpic-nvda-q1fy28revg-2027-02-24-above-137pt5b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-nvda-q1fy28revg-2027-02-24-above-142pt5b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-nvda-q1fy28revg-2027-02-24-above-147pt5b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-nvda-q1fy28revg-2027-02-24-above-152pt5b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-nvda-q1fy28revg-2027-02-24-above-157pt5b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-nvda-q4dcrev-2027-02-24-above-119b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-nvda-q4dcrev-2027-02-24-above-121b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-nvda-q4dcrev-2027-02-24-above-123b` | kpic_20261116 | $250 | 500 | 596 |
@@ -114,12 +114,12 @@
 | `kpic-spcx-q4launches-2027-02-17-above-43` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-spcx-q4launches-2027-02-17-above-45` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-spcx-q4launches-2027-02-17-above-47` | kpic_20261116 | $250 | 500 | 596 |
-| `kpic-tsm-fy27capexg-2027-01-14-above-73b` | kpic_20261116 | $250 | 500 | 414 |
-| `kpic-tsm-fy27capexg-2027-01-14-above-77b` | kpic_20261116 | $250 | 500 | 414 |
-| `kpic-tsm-fy27capexg-2027-01-14-above-81b` | kpic_20261116 | $250 | 500 | 414 |
-| `kpic-tsm-fy27capexg-2027-01-14-above-85b` | kpic_20261116 | $250 | 500 | 414 |
-| `kpic-tsm-fy27capexg-2027-01-14-above-89b` | kpic_20261116 | $250 | 500 | 414 |
-| `kpic-tsm-fy27capexg-2027-01-14-above-93b` | kpic_20261116 | $250 | 500 | 414 |
+| `kpic-tsm-fy27capexg-2027-01-14-above-73b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-tsm-fy27capexg-2027-01-14-above-77b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-tsm-fy27capexg-2027-01-14-above-81b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-tsm-fy27capexg-2027-01-14-above-85b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-tsm-fy27capexg-2027-01-14-above-89b` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-tsm-fy27capexg-2027-01-14-above-93b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ttwo-gta6units-2026-12-31-gte33m` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ttwo-gta6units-2026-12-31-gte36m` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ttwo-gta6units-2026-12-31-gte39m` | kpic_20261116 | $250 | 500 | 596 |
