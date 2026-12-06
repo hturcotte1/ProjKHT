@@ -224263,3 +224263,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1796510742,cancel,aec-utr-baoden-conluc-2026-12-05,ask,ORDER_INTENT_BUY_SHORT,0.7,138.0,1796510892,paper-325380,
 1796510742,place,aec-utr-baoden-conluc-2026-12-05,ask,ORDER_INTENT_SELL_LONG,0.71,112.0,1796510922,paper-325381,
 1796510742,place,aec-utr-baoden-conluc-2026-12-05,ask,ORDER_INTENT_BUY_SHORT,0.71,138.0,1796510922,paper-325382,
+1796516442,stop,,,,,,,,the run ended

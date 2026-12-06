@@ -1,10 +1,10 @@
 # Crypto ladders before they settle
 
-*Written by `kht us-lasttick` at the end of a run: 05 December 2026, 19:21 UTC. This copy of the recorder read only range markets, from 330 minutes before their end. It lists what was read. The rule of `docs/11_crypto_us.md`, section 12, is applied by `scripts/us_ladder_score.py`, not here.*
+*Written by `kht us-lasttick` at the end of a run: 06 December 2026, 00:20 UTC. This copy of the recorder read only range markets, from 330 minutes before their end. It lists what was read. The rule of `docs/11_crypto_us.md`, section 12, is applied by `scripts/us_ladder_score.py`, not here.*
 
-- Run `20261205T142325Z`: 298 minutes, 116 listings, 15,566 readings of 181 markets ending at 1 different times, 0 errors.
-- At the last reading before their end, 5 markets had a best bid of 1¢ (380 contracts) and 0 a best offer of 99¢ (0 contracts). This counts every such market, near the price or far from it.
-- Index levels last published: BTC 43,232.48, ETH 1,322.43, SOL 55.7608, XRP 0.7298.
+- Run `20261205T192242Z`: 298 minutes, 107 listings, 14,480 readings of 181 markets ending at 1 different times, 0 errors.
+- At the last reading before their end, 3 markets had a best bid of 1¢ (80 contracts) and 22 a best offer of 99¢ (136,884 contracts). This counts every such market, near the price or far from it.
+- Index levels last published: BTC 43,153.93, ETH 1,334.64, SOL 56.8142, XRP 0.7388.
 
 | Markets followed | Number |
 |---|---:|
