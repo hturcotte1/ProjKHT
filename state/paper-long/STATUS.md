@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-06 13:48 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-06 21:34 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $992.42 |
+| Equity (positions marked at the bid) | $991.63 |
 | Starting bankroll | $1,000.00 |
-| Change | $-7.58 (-0.76%) |
+| Change | $-8.37 (-0.84%) |
 | Cash | $559.72 |
 | In positions (cost) | $440.28 |
 | Realised profit | $+0.00 |
@@ -20,33 +20,27 @@ As of 2026-12-06 13:48 UTC. Started 2026-11-10 20:50 UTC.
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
 | Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.979 | $-0.04 | 53 |
-| US recession by end of 2026? | No | 20.4 | 0.979 | 0.975 | $-0.08 | 55 |
-| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.976 | $+0.06 | 57 |
-| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.959 | $+0.19 | 57 |
-| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.930 | $+0.67 | 57 |
-| Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.967 | $+0.68 | 74 |
-| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.962 | $-0.23 | 85 |
-| Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 85 |
-| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.918 | $-1.28 | 99 |
-| Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.959 | $+0.99 | 116 |
-| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.950 | $+0.00 | 116 |
-| Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.930 | $-0.28 | 116 |
-| Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.930 | $-0.27 | 116 |
-| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.810 | $-2.20 | 116 |
-| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.730 | $-4.36 | 116 |
-| Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.890 | $+0.00 | 116 |
-| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.950 | $-0.40 | 116 |
-| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.920 | $-0.43 | 116 |
-| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.950 | $+0.11 | 116 |
-| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.975 | $+0.04 | 116 |
+| US recession by end of 2026? | No | 20.4 | 0.979 | 0.974 | $-0.10 | 55 |
+| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.978 | $+0.10 | 56 |
+| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.959 | $+0.19 | 56 |
+| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.930 | $+0.67 | 56 |
+| Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.967 | $+0.68 | 73 |
+| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.963 | $-0.21 | 84 |
+| Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 84 |
+| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.925 | $-1.14 | 98 |
+| Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.960 | $+1.01 | 115 |
+| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.950 | $+0.00 | 115 |
+| Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.921 | $-0.47 | 115 |
+| Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.930 | $-0.27 | 115 |
+| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.840 | $-1.54 | 115 |
+| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.670 | $-5.65 | 115 |
+| Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.880 | $-0.22 | 115 |
+| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.950 | $-0.40 | 115 |
+| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.920 | $-0.43 | 115 |
+| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.952 | $+0.15 | 115 |
+| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.975 | $+0.04 | 115 |
 | Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.922 | $-0.29 | 133 |
-| Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.920 | $-0.27 | 134 |
-
-## Resting orders
-
-| Market | Side | Price | Size | Filled |
-|---|---|---:|---:|---:|
-| Will "Behemoth!" be nominated for Best Original Score at the 99th Acad | BUY No | 0.961 | 20.8 | 0.0 |
+| Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.920 | $-0.27 | 133 |
 
 ## Latest fills
 
@@ -70,4 +64,4 @@ As of 2026-12-06 13:48 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-81 cycles from 2026-11-10 20:50 UTC to 2026-12-06 13:48 UTC; equity $1,000.00 → $992.42. The longest gap between two cycles was 28.8 hours.
+82 cycles from 2026-11-10 20:50 UTC to 2026-12-06 21:34 UTC; equity $1,000.00 → $991.63. The longest gap between two cycles was 28.8 hours.
