@@ -8696,3 +8696,12 @@ vmc-ushrmov-ny-22-2026-11-03-dgte30,539713,politics,USCONGRESS,futures,94353,NY-
 windcli-wind-daily-kmdw-2026-12-05-lte9,3182638,climate,WEATHER,futures,343247,Peak wind in Chicago on Dec 5?,9 mph or below,Peak wind in Chicago on Dec 5?,2026-12-20T19:00:00Z,0.01,0.11,1796513073
 windcli-wind-daily-kmdw-2026-12-07-35to39,3241888,climate,WEATHER,futures,351219,Peak wind in Chicago on Dec 7?,35 to 39 mph,Peak wind in Chicago on Dec 7?,2026-12-22T19:00:00Z,0.01,0.11,1796513073
 windcli-wind-daily-ksea-2026-12-07-gte35,3241904,climate,WEATHER,futures,351222,Peak wind in Seattle on Dec 7?,35 mph or above,Peak wind in Seattle on Dec 7?,2026-12-22T19:00:00Z,0.01,0.11,1796513073
+raincli-rain-daily-2026-12-07-klax,3241857,climate,WEATHER,futures,351193,Where will it rain on Dec 7?,Los Angeles,Where will it rain on Dec 7?,2026-12-22T04:59:59Z,0.01,0.11,1796530685
+raincli-rain-daily-2026-12-07-ksfo,3241854,climate,WEATHER,futures,351193,Where will it rain on Dec 7?,San Francisco,Where will it rain on Dec 7?,2026-12-22T04:59:59Z,0.01,0.11,1796530685
+rotc-t-werwul-2026-12-28-gte85,3194045,culture,MOVIES,futures,344860,Werwulf Rotten Tomatoes Score?,85+,Werwulf Rotten Tomatoes Score?,2026-12-28T15:00:00Z,0.01,0.11,1796530685
+tc-temp-aushigh-2026-12-05-gte82lt83f,3181712,climate,WEATHER,futures,343134,Highest temperature in Austin on December 5?,82 to 83,Highest temperature in Austin on December 5?,2026-12-06T11:00:00Z,0.01,0.11,1796530685
+tc-temp-aushigh-2026-12-05-gte84lt85f,3181713,climate,WEATHER,futures,343134,Highest temperature in Austin on December 5?,84 to 85,Highest temperature in Austin on December 5?,2026-12-06T11:00:00Z,0.01,0.11,1796530685
+tc-temp-nyclow-2026-12-06-gte45lt46f,3207576,climate,WEATHER,futures,347079,Lowest temperature in NYC on December 6?,45 to 46,Lowest temperature in NYC on December 6?,2026-12-07T10:00:00Z,0.01,0.11,1796530685
+tc-temp-seahigh-2026-12-06-gte43lt44f,3207630,climate,WEATHER,futures,347093,Highest temperature in Seattle on December 6?,43 to 44,Highest temperature in Seattle on December 6?,2026-12-07T13:00:00Z,0.01,0.11,1796530685
+tc-temp-seahigh-2026-12-06-lt43f,3207629,climate,WEATHER,futures,347093,Highest temperature in Seattle on December 6?,42 or below,Highest temperature in Seattle on December 6?,2026-12-07T13:00:00Z,0.01,0.11,1796530685
+windcli-wind-daily-ksea-2026-12-05-lte4,3182644,climate,WEATHER,futures,343248,Peak wind in Seattle on Dec 5?,4 mph or below,Peak wind in Seattle on Dec 5?,2026-12-20T19:00:00Z,0.01,0.11,1796530685

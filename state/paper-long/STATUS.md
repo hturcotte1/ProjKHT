@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-05 23:24 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-06 04:18 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $993.21 |
+| Equity (positions marked at the bid) | $993.40 |
 | Starting bankroll | $1,000.00 |
-| Change | $-6.79 (-0.68%) |
+| Change | $-6.60 (-0.66%) |
 | Cash | $559.72 |
 | In positions (cost) | $440.28 |
 | Realised profit | $+0.00 |
@@ -20,22 +20,22 @@ As of 2026-12-05 23:24 UTC. Started 2026-11-10 20:50 UTC.
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
 | Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.979 | $-0.04 | 54 |
-| US recession by end of 2026? | No | 20.4 | 0.979 | 0.971 | $-0.17 | 56 |
+| US recession by end of 2026? | No | 20.4 | 0.979 | 0.976 | $-0.06 | 56 |
 | 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.978 | $+0.10 | 57 |
 | Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.958 | $+0.17 | 57 |
 | US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.920 | $+0.44 | 57 |
 | Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.967 | $+0.68 | 74 |
 | Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.981 | $+0.16 | 85 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 85 |
-| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.917 | $-1.31 | 99 |
+| Will "Chains of Love" from Wuthering Heights be nominated for Best Ori | No | 20.4 | 0.981 | 0.943 | $-0.77 | 99 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.959 | $+0.99 | 116 |
 | Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.950 | $+0.00 | 116 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.931 | $-0.25 | 116 |
 | Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.930 | $-0.27 | 116 |
 | Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.890 | $-0.44 | 116 |
-| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.680 | $-5.43 | 116 |
+| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.660 | $-5.86 | 116 |
 | Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.890 | $+0.00 | 116 |
-| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.951 | $-0.38 | 116 |
+| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.950 | $-0.40 | 116 |
 | Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.920 | $-0.43 | 116 |
 | Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.950 | $+0.11 | 116 |
 | Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.975 | $+0.04 | 116 |
@@ -70,4 +70,4 @@ As of 2026-12-05 23:24 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-79 cycles from 2026-11-10 20:50 UTC to 2026-12-05 23:24 UTC; equity $1,000.00 → $993.21. The longest gap between two cycles was 28.8 hours.
+80 cycles from 2026-11-10 20:50 UTC to 2026-12-06 04:18 UTC; equity $1,000.00 → $993.40. The longest gap between two cycles was 28.8 hours.
