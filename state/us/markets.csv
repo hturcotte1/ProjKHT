@@ -8772,3 +8772,28 @@ vmc-ushrmov-va-08-2026-11-03-d45-50,662468,politics,USCONGRESS,futures,101596,VA
 windcli-wind-daily-klga-2026-12-08-20to24,3274874,climate,WEATHER,futures,355019,Peak wind in New York on Dec 8?,20 to 24 mph,Peak wind in New York on Dec 8?,2026-12-23T19:00:00Z,0.01,0.11,1796592877
 windcli-wind-daily-kmdw-2026-12-07-40to44,3241889,climate,WEATHER,futures,351219,Peak wind in Chicago on Dec 7?,40 to 44 mph,Peak wind in Chicago on Dec 7?,2026-12-22T19:00:00Z,0.01,0.11,1796592877
 windcli-wind-daily-kmdw-2026-12-08-20to24,3274877,climate,WEATHER,futures,355025,Peak wind in Chicago on Dec 8?,20 to 24 mph,Peak wind in Chicago on Dec 8?,2026-12-23T19:00:00Z,0.01,0.11,1796592877
+cpagsp-silver-updown-15m-2026-12-07-0245z,3282375,finance,COMMODITY,,355632,Silver Up or Down 15m,Silver Up or Down 15m,Silver Up or Down 15m,2026-12-07T03:30:00Z,0.01,0.11,1796612002
+cpagsp-silver-updown-1d-2026-12-06-2315z,3261932,finance,COMMODITY,,353189,Silver Up or Down Daily,Silver Up or Down Daily,Silver Up or Down Daily,2026-12-07T22:30:00Z,0.01,0.11,1796612002
+cpagsp-silver-updown-1h-2026-12-07-0200z,3266078,finance,COMMODITY,,353804,Silver Up or Down Hourly,Silver Up or Down Hourly,Silver Up or Down Hourly,2026-12-07T03:30:00Z,0.01,0.11,1796612002
+cpausp-gold-updown-15m-2026-12-07-0245z,3282376,finance,COMMODITY,,355633,Gold Up or Down 15m,Gold Up or Down 15m,Gold Up or Down 15m,2026-12-07T03:30:00Z,0.01,0.11,1796612002
+cpausp-gold-updown-1d-2026-12-06-2315z,3261951,finance,COMMODITY,,353198,Gold Up or Down Daily,Gold Up or Down Daily,Gold Up or Down Daily,2026-12-07T22:30:00Z,0.01,0.11,1796612002
+cpausp-gold-updown-1h-2026-12-07-0200z,3266059,finance,COMMODITY,,353797,Gold Up or Down Hourly,Gold Up or Down Hourly,Gold Up or Down Hourly,2026-12-07T03:30:00Z,0.01,0.11,1796612002
+cpngf-natgas-updown-15m-2026-12-07-0245z,3282383,finance,COMMODITY,,355640,Natural Gas Up or Down 15m,Natural Gas Up or Down 15m,Natural Gas Up or Down 15m,2026-12-07T03:30:00Z,0.01,0.11,1796612002
+cpngf-natgas-updown-1d-2026-12-06-2315z,3261924,finance,COMMODITY,,353181,Natural Gas Up or Down Daily,Natural Gas Up or Down Daily,Natural Gas Up or Down Daily,2026-12-07T22:30:00Z,0.01,0.11,1796612002
+cpwtif-wti-updown-15m-2026-12-07-0245z,3282373,finance,COMMODITY,,355630,WTI Crude Up or Down 15m,WTI Crude Up or Down 15m,WTI Crude Up or Down 15m,2026-12-07T03:30:00Z,0.01,0.11,1796612002
+cpwtif-wti-updown-1d-2026-12-06-2315z,3261923,finance,COMMODITY,,353180,WTI Crude Up or Down Daily,WTI Crude Up or Down Daily,WTI Crude Up or Down Daily,2026-12-07T22:30:00Z,0.01,0.11,1796612002
+cpwtif-wti-updown-1h-2026-12-07-0200z,3266051,finance,COMMODITY,,353789,WTI Crude Up or Down Hourly,WTI Crude Up or Down Hourly,WTI Crude Up or Down Hourly,2026-12-07T03:30:00Z,0.01,0.11,1796612002
+rotc-t-werwul-2026-12-28-gte90,3194043,culture,MOVIES,futures,344860,Werwulf Rotten Tomatoes Score?,90+,Werwulf Rotten Tomatoes Score?,2026-12-28T15:00:00Z,0.01,0.11,1796612002
+tc-temp-aushigh-2026-12-07-gte59lt60f,3240442,climate,WEATHER,futures,351033,Highest temperature in Austin on December 7?,59 to 60,Highest temperature in Austin on December 7?,2026-12-08T11:00:00Z,0.01,0.11,1796612002
+tc-temp-aushigh-2026-12-07-gte61lt62f,3240443,climate,WEATHER,futures,351033,Highest temperature in Austin on December 7?,61 to 62,Highest temperature in Austin on December 7?,2026-12-08T11:00:00Z,0.01,0.11,1796612002
+tc-temp-aushigh-2026-12-07-gte65f,3240445,climate,WEATHER,futures,351033,Highest temperature in Austin on December 7?,65 or above,Highest temperature in Austin on December 7?,2026-12-08T11:00:00Z,0.01,0.11,1796612002
+tc-temp-mdwlow-2026-12-07-gte34lt35f,3240414,climate,WEATHER,futures,351027,Lowest temperature in Chicago on December 7?,34 to 35,Lowest temperature in Chicago on December 7?,2026-12-08T11:00:00Z,0.01,0.11,1796612002
+tc-temp-mdwlow-2026-12-07-gte36f,3240415,climate,WEATHER,futures,351027,Lowest temperature in Chicago on December 7?,36 or above,Lowest temperature in Chicago on December 7?,2026-12-08T11:00:00Z,0.01,0.11,1796612002
+tc-temp-nyclow-2026-12-07-gte39lt40f,3240394,climate,WEATHER,futures,351024,Lowest temperature in NYC on December 7?,39 to 40,Lowest temperature in NYC on December 7?,2026-12-08T10:00:00Z,0.01,0.11,1796612002
+tc-temp-nyclow-2026-12-07-gte41lt42f,3240395,climate,WEATHER,futures,351024,Lowest temperature in NYC on December 7?,41 to 42,Lowest temperature in NYC on December 7?,2026-12-08T10:00:00Z,0.01,0.11,1796612002
+tc-temp-nyclow-2026-12-07-gte43lt44f,3240396,climate,WEATHER,futures,351024,Lowest temperature in NYC on December 7?,43 to 44,Lowest temperature in NYC on December 7?,2026-12-08T10:00:00Z,0.01,0.11,1796612002
+tc-temp-nyclow-2026-12-07-gte45f,3240397,climate,WEATHER,futures,351024,Lowest temperature in NYC on December 7?,45 or above,Lowest temperature in NYC on December 7?,2026-12-08T10:00:00Z,0.01,0.11,1796612002
+tc-temp-seahigh-2026-12-06-gte51f,3207634,climate,WEATHER,futures,347093,Highest temperature in Seattle on December 6?,51 or above,Highest temperature in Seattle on December 6?,2026-12-07T13:00:00Z,0.01,0.11,1796612002
+tc-temp-seahigh-2026-12-07-lt46f,3240446,climate,WEATHER,futures,351034,Highest temperature in Seattle on December 7?,45 or below,Highest temperature in Seattle on December 7?,2026-12-08T13:00:00Z,0.01,0.11,1796612002
+windcli-wind-daily-kmdw-2026-12-06-lte24,3208520,climate,WEATHER,futures,347232,Peak wind in Chicago on Dec 6?,24 mph or below,Peak wind in Chicago on Dec 6?,2026-12-21T19:00:00Z,0.01,0.11,1796612002
+windcli-wind-daily-ksea-2026-12-06-lte9,3208527,climate,WEATHER,futures,347238,Peak wind in Seattle on Dec 6?,9 mph or below,Peak wind in Seattle on Dec 6?,2026-12-21T19:00:00Z,0.01,0.11,1796612002

@@ -707,3 +707,4 @@
 {"action": "screened", "by_limit": {"event": 9, "theme 'iran'": 20, "theme 'middle-east'": 8, "theme 'ukraine'": 9, "theme 'venezuela'": 3, "total": 48}, "count": 97, "ts": 1796530660.6976924}
 {"action": "screened", "by_limit": {"event": 10, "theme 'iran'": 19, "theme 'middle-east'": 6, "theme 'ukraine'": 8, "theme 'venezuela'": 3, "total": 44}, "count": 90, "ts": 1796564865.806506}
 {"action": "screened", "by_limit": {"event": 9, "theme 'iran'": 15, "theme 'middle-east'": 8, "theme 'ukraine'": 8, "theme 'venezuela'": 3, "total": 45}, "count": 88, "ts": 1796592850.2526143}
+{"action": "screened", "by_limit": {"event": 10, "theme 'iran'": 20, "theme 'middle-east'": 4, "theme 'ukraine'": 8, "theme 'venezuela'": 4, "total": 44}, "count": 90, "ts": 1796611981.9359505}

@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-06 21:34 UTC. Started 2026-11-10 07:37 UTC.
+As of 2026-12-07 02:53 UTC. Started 2026-11-10 07:37 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,002.65 |
+| Equity (positions marked at the bid) | $1,004.02 |
 | Starting bankroll | $1,000.00 |
-| Change | $+2.65 (+0.26%) |
+| Change | $+4.02 (+0.40%) |
 | Cash | $222.48 |
 | In positions (cost) | $781.21 |
 | Realised profit | $+3.69 |
@@ -23,37 +23,37 @@ As of 2026-12-06 21:34 UTC. Started 2026-11-10 07:37 UTC.
 | Bab el-Mandeb Strait effectively closed by November 30? | No | 20.6 | 0.969 | 0.997 | $+0.58 | -6 |
 | US announces end of Iranian blockade by December 15, 2026? | No | 20.8 | 0.960 | 0.980 | $+0.42 | 9 |
 | UAE x Saudi Arabia sever diplomatic relations in 2026? | No | 20.6 | 0.969 | 0.963 | $-0.12 | 25 |
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.970 | $+0.21 | 25 |
-| China x Japan military clash before 2027? | No | 18.5 | 0.978 | 0.969 | $-0.17 | 25 |
-| US recognizes Russian sovereignty over Ukraine by December 31, 2026? | No | 20.8 | 0.961 | 0.960 | $-0.02 | 25 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.975 | $+0.31 | 25 |
+| China x Japan military clash before 2027? | No | 18.5 | 0.978 | 0.975 | $-0.06 | 25 |
+| US recognizes Russian sovereignty over Ukraine by December 31, 2026? | No | 20.8 | 0.961 | 0.964 | $+0.06 | 25 |
 | Will Missouri enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.972 | 0.986 | $+0.29 | 25 |
 | Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.977 | $+0.31 | 25 |
-| Sudan civil war ceasefire by December 31, 2026? | No | 5.0 | 0.960 | 0.924 | $-0.18 | 25 |
-| France declares state of emergency by December 31, 2026? | No | 20.6 | 0.969 | 0.991 | $+0.45 | 25 |
+| Sudan civil war ceasefire by December 31, 2026? | No | 5.0 | 0.960 | 0.930 | $-0.15 | 25 |
+| France declares state of emergency by December 31, 2026? | No | 20.6 | 0.969 | 0.986 | $+0.35 | 25 |
 | Will Ukraine agree to give up the rest of Donbas by December 31, 2026? | No | 5.0 | 0.963 | 0.985 | $+0.11 | 25 |
 | Zelenskyy out as Ukraine president by end of 2026? | No | 20.8 | 0.961 | 0.976 | $+0.31 | 25 |
 | Will Anthony Fauci be arrested before 2027? | No | 20.6 | 0.970 | 0.981 | $+0.22 | 25 |
 | Will Russia enter Kramatorsk by December 31, 2026? | No | 20.8 | 0.960 | 0.972 | $+0.25 | 25 |
-| NATO article 5 before 2027? | No | 20.6 | 0.973 | 0.952 | $-0.43 | 25 |
+| NATO article 5 before 2027? | No | 20.6 | 0.973 | 0.953 | $-0.41 | 25 |
 | Will Russia capture Sloviansk by December 31? | No | 0.5 | 0.965 | 0.976 | $+0.01 | 25 |
-| Trump out as President before 2027? | No | 20.5 | 0.977 | 0.984 | $+0.14 | 25 |
-| Marco Rubio out as Secretary of State by December 31, 2026? | No | 11.5 | 0.953 | 0.944 | $-0.11 | 25 |
-| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.947 | $-0.27 | 25 |
-| Delcy Rodríguez out as leader of Venezuela by December 31, 2026? | No | 20.8 | 0.964 | 0.944 | $-0.42 | 25 |
+| Trump out as President before 2027? | No | 20.5 | 0.977 | 0.985 | $+0.16 | 25 |
+| Marco Rubio out as Secretary of State by December 31, 2026? | No | 11.5 | 0.953 | 0.951 | $-0.03 | 25 |
+| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.948 | $-0.25 | 25 |
+| Delcy Rodríguez out as leader of Venezuela by December 31, 2026? | No | 20.8 | 0.964 | 0.968 | $+0.07 | 25 |
 | Andrew Tate released from custody by December 31, 2026? | No | 20.6 | 0.971 | 0.972 | $+0.02 | 25 |
 | Will Trump recognize Somaliland before 2027? | No | 20.9 | 0.957 | 0.963 | $+0.13 | 25 |
 | Will the U.S. invade Cuba in 2026? | No | 20.5 | 0.977 | 0.965 | $-0.25 | 25 |
-| China x Taiwan military clash before 2027? | No | 6.6 | 0.968 | 0.983 | $+0.10 | 25 |
-| Will Russia capture Lyman by December 31, 2026? | No | 20.8 | 0.963 | 0.962 | $-0.02 | 25 |
-| JD Vance out as VP by December 31? | No | 20.5 | 0.977 | 0.962 | $-0.31 | 25 |
-| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.8 | 0.961 | 0.765 | $-4.08 | 25 |
+| China x Taiwan military clash before 2027? | No | 6.6 | 0.968 | 0.985 | $+0.11 | 25 |
+| Will Russia capture Lyman by December 31, 2026? | No | 20.8 | 0.963 | 0.966 | $+0.06 | 25 |
+| JD Vance out as VP by December 31? | No | 20.5 | 0.977 | 0.970 | $-0.14 | 25 |
+| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.8 | 0.961 | 0.767 | $-4.04 | 25 |
 | Will Lebanon recognize Israel by December 31? | No | 20.8 | 0.960 | 0.977 | $+0.35 | 25 |
 | Will Syria join the Abraham Accords before 2027? | No | 20.8 | 0.961 | 0.966 | $+0.10 | 25 |
-| Will Samuel Alito announce his retirement by December 31, 2026? | No | 20.7 | 0.965 | 0.990 | $+0.51 | 25 |
-| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 16.2 | 0.960 | 0.971 | $+0.18 | 25 |
+| Will Samuel Alito announce his retirement by December 31, 2026? | No | 20.7 | 0.965 | 0.991 | $+0.53 | 25 |
+| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 16.2 | 0.960 | 0.980 | $+0.32 | 25 |
 | Milei out as President of Argentina before 2027? | No | 20.5 | 0.975 | 0.979 | $+0.08 | 25 |
 | Cuban regime falls in 2026? | No | 20.5 | 0.974 | 0.962 | $-0.25 | 25 |
-| Will Russia capture Orikhiv by December 31, 2026? | No | 20.9 | 0.955 | 0.925 | $-0.63 | 25 |
+| Will Russia capture Orikhiv by December 31, 2026? | No | 20.9 | 0.955 | 0.927 | $-0.59 | 25 |
 | US x Russia military clash by December 31, 2026? | No | 20.5 | 0.974 | 0.975 | $+0.02 | 25 |
 | Will Iran withdraw from the NPT before 2027? | No | 20.9 | 0.958 | 0.961 | $+0.06 | 25 |
 | U.S. agrees to a new trade deal with "Pakistan" before 2027? | No | 20.6 | 0.971 | 0.981 | $+0.20 | 25 |
@@ -99,4 +99,4 @@ As of 2026-12-06 21:34 UTC. Started 2026-11-10 07:37 UTC.
 
 ## Equity history
 
-88 cycles from 2026-11-10 07:37 UTC to 2026-12-06 21:34 UTC; equity $999.24 → $1,002.65. The longest gap between two cycles was 28.8 hours.
+89 cycles from 2026-11-10 07:37 UTC to 2026-12-07 02:52 UTC; equity $999.24 → $1,004.02. The longest gap between two cycles was 28.8 hours.
