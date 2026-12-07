@@ -1,6 +1,6 @@
 # UTR matches around their start
 
-*Written by `kht us-live` at the end of a run: 07 December 2026, 16:16 UTC. It lists what was read. The rule of test D1 (`docs/13_round_six.md`) is applied by `scripts/us_delay_score.py`, not here.*
+*Written by `kht us-live` at the end of a run: 07 December 2026, 21:15 UTC. It lists what was read. The rule of test D1 (`docs/13_round_six.md`) is applied by `scripts/us_delay_score.py`, not here.*
 
-- Run `20261207T111849Z`: 298 minutes, 9,229 readings of 24 matches, 596 readings of the listing, 20 of the reward schedule, 0 errors.
-- Readings of a match past its listed start and still listed as not started: 548. Readings of a match listed as being played: 3,082.
+- Run `20261207T161819Z`: 298 minutes, 6,837 readings of 27 matches, 596 readings of the listing, 20 of the reward schedule, 0 errors.
+- Readings of a match past its listed start and still listed as not started: 881. Readings of a match listed as being played: 3,984.
