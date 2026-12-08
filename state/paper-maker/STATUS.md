@@ -1,69 +1,64 @@
 # Account status (paper)
 
-As of 2026-12-07 12:48 UTC. Started 2026-11-10 07:39 UTC.
+As of 2026-12-08 02:41 UTC. Started 2026-11-10 07:39 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,018.46 |
+| Equity (positions marked at the bid) | $1,016.89 |
 | Starting bankroll | $1,000.00 |
-| Change | $+18.46 (+1.85%) |
-| Cash | $218.54 |
-| In positions (cost) | $779.80 |
+| Change | $+16.89 (+1.69%) |
+| Cash | $198.54 |
+| In positions (cost) | $799.79 |
 | Realised profit | $-1.67 |
 | Fees paid | $0.00 |
-| Open positions | 39 |
-| Fills | 57 |
+| Open positions | 40 |
+| Fills | 58 |
 | Settled positions | 16 |
 
 ## Open positions
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Iran full airspace closure by December 15, 2026? | No | 20.9 | 0.958 | 0.962 | $+0.08 | 9 |
-| Will Donald Trump be TIME Person of the Year 2026? | No | 21.5 | 0.930 | 0.938 | $+0.17 | 23 |
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 21.7 | 0.920 | 0.975 | $+1.20 | 24 |
-| Next US-Iran senior diplomatic meeting by December 31, 2026? | No | 22.2 | 0.900 | 0.920 | $+0.44 | 24 |
-| China x India military clash by December 31, 2026? | No | 21.3 | 0.940 | 0.977 | $+0.79 | 25 |
-| Will Zelenskyy talk to Putin by December 31? | No | 22.2 | 0.900 | 0.975 | $+1.67 | 25 |
-| Tesla and SpaceX merger officially announced by December 31? | No | 22.2 | 0.900 | 0.969 | $+1.53 | 25 |
-| Edi Rama out as Albania PM in 2026? | No | 22.0 | 0.910 | 0.951 | $+0.90 | 25 |
-| US strike on Colombia by December 31? | No | 21.7 | 0.920 | 0.950 | $+0.65 | 25 |
-| Saudi-Houthi ceasefire agreement announced by December 31? | No | 21.7 | 0.920 | 0.920 | $+0.00 | 25 |
-| Zhang Youxia sentenced to prison before 2027? | No | 21.5 | 0.930 | 0.962 | $+0.69 | 25 |
-| Will Russia enter Kramatorsk by December 31, 2026? | No | 21.3 | 0.940 | 0.972 | $+0.68 | 25 |
-| Will Russia capture all of Kostyantynivka by December 31, 2026? | No | 21.5 | 0.930 | 0.962 | $+0.69 | 25 |
-| Marco Rubio out as Secretary of State by December 31, 2026? | No | 22.2 | 0.900 | 0.945 | $+1.00 | 25 |
-| Will Trump meet with Flávio Bolsonaro in 2026? | No | 21.7 | 0.920 | 0.957 | $+0.80 | 25 |
-| US x Cuba military clash in 2026? | No | 21.5 | 0.930 | 0.935 | $+0.11 | 25 |
-| Will a new country join the Abraham Accords before 2027? | No | 22.2 | 0.902 | 0.929 | $+0.60 | 25 |
-| Pete Hegseth out as Secretary of Defense by December 31? | No | 21.7 | 0.920 | 0.880 | $-0.87 | 25 |
-| Will OpenAI announce another Millennium Prize solution by December 31, | No | 21.8 | 0.917 | 0.935 | $+0.39 | 25 |
-| Pedro Sánchez out as PM of Spain by December 31, 2026? | No | 22.2 | 0.900 | 0.930 | $+0.67 | 25 |
-| China x Philippines military clash before 2027? | No | 22.5 | 0.890 | 0.957 | $+1.51 | 25 |
-| US strike on Cuba by December 31? | No | 21.7 | 0.920 | 0.951 | $+0.67 | 25 |
-| Will Israel launch a major ground offensive in Gaza by December 31? | No | 21.7 | 0.920 | 0.979 | $+1.28 | 25 |
-| OpenAI announces it has achieved AGI before 2027? | No | 21.5 | 0.930 | 0.961 | $+0.67 | 25 |
-| Will Gavin Newsom announce a Presidential run before 2027? | No | 21.7 | 0.920 | 0.976 | $+1.22 | 25 |
-| Jerome Powell out from Fed Board by December 31? | No | 21.5 | 0.930 | 0.975 | $+0.97 | 25 |
-| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.9 | 0.956 | 0.840 | $-2.43 | 25 |
-| Insurrection Act invoked by December 31? | No | 21.3 | 0.940 | 0.965 | $+0.53 | 25 |
-| Will Half-Life 3 be announced before 2027? | No | 21.7 | 0.920 | 0.940 | $+0.43 | 25 |
-| Will Samuel Alito announce his retirement by December 31, 2026? | No | 20.9 | 0.958 | 0.991 | $+0.69 | 25 |
-| Will Russia capture Dobropillia by December 31, 2026? | No | 22.2 | 0.900 | 0.961 | $+1.36 | 25 |
-| Will FISA Section 702 reauthorization become law this year? | No | 22.2 | 0.900 | 0.900 | $-0.00 | 25 |
-| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 21.6 | 0.925 | 0.980 | $+1.19 | 25 |
-| NATO x Russia military clash by December 31, 2026? | No | 22.2 | 0.900 | 0.910 | $+0.22 | 25 |
-| Will Kash Patel leave the Trump administration before 2027? | No | 21.7 | 0.920 | 0.930 | $+0.22 | 25 |
-| Houthis capture Taiz city by December 31? | No | 22.2 | 0.900 | 0.890 | $-0.22 | 25 |
-| Kash Patel out by December 31? | No | 21.5 | 0.929 | 0.931 | $+0.04 | 25 |
-| Alexandre de Moraes out as Brazil Supreme Court Justice? | No | 21.2 | 0.943 | 0.975 | $+0.68 | 25 |
-| Venezuela election scheduled by December 31, 2026? | No | 21.7 | 0.920 | 0.870 | $-1.09 | 25 |
-
-## Resting orders
-
-| Market | Side | Price | Size | Filled |
-|---|---|---:|---:|---:|
-| Russia x Ukraine energy ceasefire agreement by December 31, 2026? | BUY No | 0.940 | 21.3 | 0.0 |
+| Iran full airspace closure by December 15, 2026? | No | 20.9 | 0.958 | 0.951 | $-0.15 | 8 |
+| Will Donald Trump be TIME Person of the Year 2026? | No | 21.5 | 0.930 | 0.943 | $+0.28 | 23 |
+| Russia x Ukraine energy ceasefire agreement by December 31, 2026? | No | 21.3 | 0.940 | 0.930 | $-0.21 | 24 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 21.7 | 0.920 | 0.970 | $+1.09 | 24 |
+| Next US-Iran senior diplomatic meeting by December 31, 2026? | No | 22.2 | 0.900 | 0.930 | $+0.67 | 24 |
+| China x India military clash by December 31, 2026? | No | 21.3 | 0.940 | 0.979 | $+0.83 | 24 |
+| Will Zelenskyy talk to Putin by December 31? | No | 22.2 | 0.900 | 0.972 | $+1.60 | 24 |
+| Tesla and SpaceX merger officially announced by December 31? | No | 22.2 | 0.900 | 0.900 | $-0.00 | 24 |
+| Edi Rama out as Albania PM in 2026? | No | 22.0 | 0.910 | 0.951 | $+0.90 | 24 |
+| US strike on Colombia by December 31? | No | 21.7 | 0.920 | 0.950 | $+0.65 | 24 |
+| Saudi-Houthi ceasefire agreement announced by December 31? | No | 21.7 | 0.920 | 0.940 | $+0.43 | 24 |
+| Zhang Youxia sentenced to prison before 2027? | No | 21.5 | 0.930 | 0.967 | $+0.80 | 24 |
+| Will Russia enter Kramatorsk by December 31, 2026? | No | 21.3 | 0.940 | 0.972 | $+0.68 | 24 |
+| Will Russia capture all of Kostyantynivka by December 31, 2026? | No | 21.5 | 0.930 | 0.975 | $+0.97 | 24 |
+| Marco Rubio out as Secretary of State by December 31, 2026? | No | 22.2 | 0.900 | 0.951 | $+1.13 | 24 |
+| Will Trump meet with Flávio Bolsonaro in 2026? | No | 21.7 | 0.920 | 0.951 | $+0.67 | 24 |
+| US x Cuba military clash in 2026? | No | 21.5 | 0.930 | 0.936 | $+0.13 | 24 |
+| Will a new country join the Abraham Accords before 2027? | No | 22.2 | 0.902 | 0.953 | $+1.13 | 24 |
+| Pete Hegseth out as Secretary of Defense by December 31? | No | 21.7 | 0.920 | 0.890 | $-0.65 | 24 |
+| Will OpenAI announce another Millennium Prize solution by December 31, | No | 21.8 | 0.917 | 0.924 | $+0.15 | 24 |
+| Pedro Sánchez out as PM of Spain by December 31, 2026? | No | 22.2 | 0.900 | 0.920 | $+0.44 | 24 |
+| China x Philippines military clash before 2027? | No | 22.5 | 0.890 | 0.952 | $+1.39 | 24 |
+| US strike on Cuba by December 31? | No | 21.7 | 0.920 | 0.960 | $+0.87 | 24 |
+| Will Israel launch a major ground offensive in Gaza by December 31? | No | 21.7 | 0.920 | 0.978 | $+1.26 | 24 |
+| OpenAI announces it has achieved AGI before 2027? | No | 21.5 | 0.930 | 0.958 | $+0.60 | 24 |
+| Will Gavin Newsom announce a Presidential run before 2027? | No | 21.7 | 0.920 | 0.964 | $+0.96 | 24 |
+| Jerome Powell out from Fed Board by December 31? | No | 21.5 | 0.930 | 0.976 | $+0.99 | 24 |
+| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.9 | 0.956 | 0.775 | $-3.79 | 24 |
+| Insurrection Act invoked by December 31? | No | 21.3 | 0.940 | 0.964 | $+0.51 | 24 |
+| Will Half-Life 3 be announced before 2027? | No | 21.7 | 0.920 | 0.940 | $+0.43 | 24 |
+| Will Samuel Alito announce his retirement by December 31, 2026? | No | 20.9 | 0.958 | 0.991 | $+0.69 | 24 |
+| Will Russia capture Dobropillia by December 31, 2026? | No | 22.2 | 0.900 | 0.966 | $+1.47 | 24 |
+| Will FISA Section 702 reauthorization become law this year? | No | 22.2 | 0.900 | 0.910 | $+0.22 | 24 |
+| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 21.6 | 0.925 | 0.980 | $+1.19 | 24 |
+| NATO x Russia military clash by December 31, 2026? | No | 22.2 | 0.900 | 0.920 | $+0.44 | 24 |
+| Will Kash Patel leave the Trump administration before 2027? | No | 21.7 | 0.920 | 0.937 | $+0.37 | 24 |
+| Houthis capture Taiz city by December 31? | No | 22.2 | 0.900 | 0.870 | $-0.67 | 24 |
+| Kash Patel out by December 31? | No | 21.5 | 0.929 | 0.930 | $+0.02 | 24 |
+| Alexandre de Moraes out as Brazil Supreme Court Justice? | No | 21.2 | 0.943 | 0.976 | $+0.70 | 24 |
+| Venezuela election scheduled by December 31, 2026? | No | 21.7 | 0.920 | 0.890 | $-0.65 | 24 |
 
 ## Settled
 
@@ -91,7 +86,6 @@ As of 2026-12-07 12:48 UTC. Started 2026-11-10 07:39 UTC.
 
 | When | Market | Side | Price | Size | Fee |
 |---|---|---|---:|---:|---:|
-| 2026-11-21 21:17 UTC | Will Trump meet with Flávio Bolsonaro in 2026? | BUY | 0.920 | 21.7 | 0.0000 |
 | 2026-11-23 11:21 UTC | Houthis capture Taiz city by November 30? | BUY | 0.953 | 21.0 | 0.0000 |
 | 2026-11-23 16:00 UTC | Edi Rama out as Albania PM in 2026? | BUY | 0.910 | 22.0 | 0.0000 |
 | 2026-11-24 01:55 UTC | Will Kash Patel leave the Trump administration before 2027? | BUY | 0.920 | 21.7 | 0.0000 |
@@ -106,7 +100,8 @@ As of 2026-12-07 12:48 UTC. Started 2026-11-10 07:39 UTC.
 | 2026-12-04 20:16 UTC | Houthis capture Taiz city by December 31? | BUY | 0.900 | 22.2 | 0.0000 |
 | 2026-12-05 23:45 UTC | Kash Patel out by December 31? | BUY | 0.929 | 21.5 | 0.0000 |
 | 2026-12-06 14:32 UTC | Saudi-Houthi ceasefire agreement announced by December 31? | BUY | 0.920 | 21.7 | 0.0000 |
+| 2026-12-07 13:27 UTC | Russia x Ukraine energy ceasefire agreement by December 31,  | BUY | 0.940 | 21.3 | 0.0000 |
 
 ## Equity history
 
-90 cycles from 2026-11-10 07:39 UTC to 2026-12-07 12:48 UTC; equity $1,000.00 → $1,018.46. The longest gap between two cycles was 28.8 hours.
+91 cycles from 2026-11-10 07:39 UTC to 2026-12-08 02:41 UTC; equity $1,000.00 → $1,016.89. The longest gap between two cycles was 28.8 hours.
