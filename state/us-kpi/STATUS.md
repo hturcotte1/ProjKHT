@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 08 December 2026, 07:15 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 08 December 2026, 12:15 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261208T021703Z`: 298 minutes, 81,604 readings of 143 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261208T071641Z`: 298 minutes, 85,228 readings of 143 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -31,18 +31,18 @@
 | `kpic-ant-q1rev-2027-05-13-above-25pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q1rev-2027-05-13-above-27pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q1rev-2027-05-13-above-29pt0b` | kpic_20261116 | $250 | 500 | 596 |
-| `kpic-ant-q4cust100k-2027-03-31-above-13950` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust100k-2027-03-31-above-14950` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust100k-2027-03-31-above-15950` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust100k-2027-03-31-above-16950` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust100k-2027-03-31-above-17950` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust100k-2027-03-31-above-18950` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust10m-2027-03-31-above-265` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust10m-2027-03-31-above-285` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust10m-2027-03-31-above-305` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust10m-2027-03-31-above-325` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust10m-2027-03-31-above-345` | kpic_20261116 | $250 | 500 | 294 |
-| `kpic-ant-q4cust10m-2027-03-31-above-365` | kpic_20261116 | $250 | 500 | 294 |
+| `kpic-ant-q4cust100k-2027-03-31-above-13950` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust100k-2027-03-31-above-14950` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust100k-2027-03-31-above-15950` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust100k-2027-03-31-above-16950` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust100k-2027-03-31-above-17950` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust100k-2027-03-31-above-18950` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust10m-2027-03-31-above-265` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust10m-2027-03-31-above-285` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust10m-2027-03-31-above-305` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust10m-2027-03-31-above-325` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust10m-2027-03-31-above-345` | kpic_20261116 | $250 | 500 | 596 |
+| `kpic-ant-q4cust10m-2027-03-31-above-365` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q4rev-2027-02-25-above-20pt5b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q4rev-2027-02-25-above-21pt0b` | kpic_20261116 | $250 | 500 | 596 |
 | `kpic-ant-q4rev-2027-02-25-above-21pt5b` | kpic_20261116 | $250 | 500 | 596 |
