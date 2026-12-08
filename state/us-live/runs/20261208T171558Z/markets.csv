@@ -1,0 +1,6 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20261208T171558Z,aec-utr-borvic-nizlea-2026-12-07,utr-borvic-nizlea-2026-12-07,Victoria Borodulina vs. Leandra Nizetic,1796750158.3,1796743200.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261208T171558Z,aec-utr-andpio-leshen-2026-12-07,utr-andpio-leshen-2026-12-07,Piotr Andrzejewski vs. Henry Lessard,1796750158.3,1796751000.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261208T171558Z,aec-utr-cauale-oyeluc-2026-12-07,utr-cauale-oyeluc-2026-12-07,Alessia Cau vs. Lucy Oyebog,1796750158.3,1796751000.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261208T171558Z,aec-utr-outnat-braama-2026-12-07,utr-outnat-braama-2026-12-07,Natalie Outcalt vs. Amara Brahmbhatt,1796750158.3,1796751000.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261208T171558Z,aec-utr-meynic-zinmik-2026-12-08,utr-meynic-zinmik-2026-12-08,Nicholas Meyers vs. Mikkel Zinder,1796750158.3,1796751000.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
