@@ -131,3 +131,4 @@
 {"action": "screened", "by_limit": {"event": 11, "theme 'ai'": 2, "theme 'business'": 3}, "count": 16, "ts": 1796737621.931678}
 {"action": "order", "dte": 96.59164430928175, "edge": 0.011071619893054607, "filled": 20.55, "kind": "TAKER", "market_id": 5686361, "order_id": "paper-100", "p_win": 0.9840716198930546, "price": 0.973, "reason": "Will \"Behemoth!\" be nominated for Best Original Score at the | buy 'No' at 0.973, est. 0.984, edge 1.11c, 97d", "side": "BUY", "size": 20.55, "status": "FILLED", "ts": 1796737621.931678}
 {"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 2, "theme 'business'": 1, "theme 'nvidia'": 2}, "count": 18, "ts": 1796775983.949807}
+{"action": "screened", "by_limit": {"event": 12, "theme 'ai'": 1, "theme 'tech'": 4}, "count": 17, "ts": 1796817553.6463518}

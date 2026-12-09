@@ -251,3 +251,4 @@
 {"action": "blocked", "market_id": 1450214, "reason": "Trump declares election interference national emergency by D | buy 'No' at 0.979, est. 0.988, edge 0.86c, 23d", "ts": 1796775935.6484535, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 1117275, "reason": "Insurrection Act invoked by December 31? | buy 'No' at 0.980, est. 0.988, edge 0.83c, 23d", "ts": 1796775935.6484535, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 4890803, "reason": "Will the 10-year Treasury yield hit 5.4% before 2027? | buy 'No' at 0.960, est. 0.968, edge 0.79c, 23d", "ts": 1796775935.6484535, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 2, "theme 'iran'": 7, "theme 'israel'": 3, "theme 'middle-east'": 4, "theme 'ukraine'": 5, "theme 'venezuela'": 3, "total": 37}, "count": 61, "ts": 1796817506.731322}
