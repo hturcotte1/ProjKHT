@@ -142,3 +142,16 @@ run,slug,program,pool,target,discount,max_spread,period,question,window_start,wi
 20261208T221535Z,kpic-ttwo-gta6units-2027-03-31-gte70m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796768147.8,,1795050777.0,
 20261208T221535Z,kpic-ttwo-gta6units-2027-03-31-gte80m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796768147.8,,1795050777.0,
 20261208T221535Z,kpic-ttwo-gta6units-2027-03-31-gte90m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796768147.8,,1795050777.0,
+20261208T221535Z,kpic-cost-q1eps-2026-12-10-above-5pt02,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Will Costco (COST) beat Q1 FY2027 quarterly earnings?,,,1798171200.0,,1796774525.5,,1796770046.0,after
+20261208T221535Z,kpic-cost-q1memfee-2026-12-10-above-1400m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Costco Q1 FY2027 Membership Fees?,,,1798171200.0,,1796774525.5,,1796770929.0,after
+20261208T221535Z,kpic-cost-q1memfee-2026-12-10-above-1405m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Costco Q1 FY2027 Membership Fees?,,,1798171200.0,,1796774525.5,,1796770929.0,after
+20261208T221535Z,kpic-cost-q1memfee-2026-12-10-above-1410m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Costco Q1 FY2027 Membership Fees?,,,1798171200.0,,1796774525.5,,1796770929.0,after
+20261208T221535Z,kpic-cost-q1memfee-2026-12-10-above-1415m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Costco Q1 FY2027 Membership Fees?,,,1798171200.0,,1796774525.5,,1796770929.0,after
+20261208T221535Z,kpic-cost-q1memfee-2026-12-10-above-1420m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Costco Q1 FY2027 Membership Fees?,,,1798171200.0,,1796774525.5,,1796770929.0,after
+20261208T221535Z,kpic-cost-q1memfee-2026-12-10-above-1425m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Costco Q1 FY2027 Membership Fees?,,,1798171200.0,,1796774525.5,,1796770930.0,after
+20261208T221535Z,kpic-orcl-q2eps-2026-12-14-above-1pt93,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Will Oracle (ORCL) beat Q2 FY2027 quarterly earnings?,,,1798516800.0,,1796774525.5,,1796770538.0,after
+20261208T221535Z,kpic-orcl-q2rpo-2026-12-14-above-667pt5b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Oracle Q2 FY2027 Remaining Performance Obligations (RPO)?,,,1798516800.0,,1796774525.5,,1796771051.0,after
+20261208T221535Z,kpic-orcl-q2rpo-2026-12-14-above-677pt5b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Oracle Q2 FY2027 Remaining Performance Obligations (RPO)?,,,1798516800.0,,1796774525.5,,1796771051.0,after
+20261208T221535Z,kpic-orcl-q2rpo-2026-12-14-above-687pt5b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Oracle Q2 FY2027 Remaining Performance Obligations (RPO)?,,,1798516800.0,,1796774525.5,,1796771051.0,after
+20261208T221535Z,kpic-orcl-q2rpo-2026-12-14-above-697pt5b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Oracle Q2 FY2027 Remaining Performance Obligations (RPO)?,,,1798516800.0,,1796774525.5,,1796771051.0,after
+20261208T221535Z,kpic-orcl-q2rpo-2026-12-14-above-717pt5b,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Oracle Q2 FY2027 Remaining Performance Obligations (RPO)?,,,1798516800.0,,1796774525.5,,1796771051.0,after
