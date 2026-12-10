@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 10 December 2026, 09:11 UTC. It lists what was read. The rule of test G1 (`docs/13_round_six.md`) is applied by `scripts/us_top_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 10 December 2026, 14:11 UTC. It lists what was read. The rule of test G1 (`docs/13_round_six.md`) is applied by `scripts/us_top_score.py`, not here.*
 
-- Run `20261210T041342Z`: 298 minutes, 3,576 readings of 6 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261210T091346Z`: 298 minutes, 3,576 readings of 6 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
