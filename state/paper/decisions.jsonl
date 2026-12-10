@@ -282,3 +282,4 @@
 {"action": "blocked", "market_id": 7277464, "reason": "Will the average Ornn B300 rental price in December 2026 be  | buy 'No' at 0.964, est. 0.972, edge 0.81c, 22d", "ts": 1796871416.4587088, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 637910, "reason": "Mitch McConnell steps down from Senate before his term ends? | buy 'No' at 0.977, est. 0.986, edge 0.92c, 25d", "ts": 1796871416.4587088, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 4890803, "reason": "Will the 10-year Treasury yield hit 5.4% before 2027? | buy 'No' at 0.960, est. 0.968, edge 0.79c, 22d", "ts": 1796871416.4587088, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 1, "theme 'israel'": 6, "theme 'middle-east'": 3, "theme 'ukraine'": 3, "theme 'venezuela'": 3, "total": 35}, "count": 51, "ts": 1796925626.086405}
