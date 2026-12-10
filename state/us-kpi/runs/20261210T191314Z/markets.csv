@@ -149,3 +149,20 @@ run,slug,program,pool,target,discount,max_spread,period,question,window_start,wi
 20261210T191314Z,kpic-ttwo-gta6units-2027-03-31-gte70m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796930010.6,,1795050777.0,
 20261210T191314Z,kpic-ttwo-gta6units-2027-03-31-gte80m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796930010.6,,1795050777.0,
 20261210T191314Z,kpic-ttwo-gta6units-2027-03-31-gte90m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796930010.6,,1795050777.0,
+20261210T191314Z,kpic-gis-q2eps-2026-12-17-above-0pt95,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Will General Mills (GIS) beat Q2 FY2027 quarterly earnings?,,,1798776000.0,,1796933693.2,,1796930216.0,before
+20261210T191314Z,kpic-ctas-q2eps-2026-12-17-above-1pt39,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Will Cintas (CTAS) beat Q2 FY2027 quarterly earnings?,,,1798776000.0,,1796934594.8,,1796931247.0,before
+20261210T191314Z,kpic-gis-q2orgsales-2026-12-17-0-1pt5pct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,General Mills Q2 FY2027 Total Organic Net Sales Growth?,,,1798776000.0,,1796934594.8,,1796931130.0,before
+20261210T191314Z,kpic-gis-q2orgsales-2026-12-17-gte1pt5pct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,General Mills Q2 FY2027 Total Organic Net Sales Growth?,,,1798776000.0,,1796934594.8,,1796931130.0,before
+20261210T191314Z,kpic-gis-q2orgsales-2026-12-17-ltneg4pt5pct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,General Mills Q2 FY2027 Total Organic Net Sales Growth?,,,1798776000.0,,1796934594.8,,1796931130.0,before
+20261210T191314Z,kpic-gis-q2orgsales-2026-12-17-neg1pt5-0pct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,General Mills Q2 FY2027 Total Organic Net Sales Growth?,,,1798776000.0,,1796934594.8,,1796931130.0,before
+20261210T191314Z,kpic-gis-q2orgsales-2026-12-17-neg3-neg1pt5pct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,General Mills Q2 FY2027 Total Organic Net Sales Growth?,,,1798776000.0,,1796934594.8,,1796931130.0,before
+20261210T191314Z,kpic-gis-q2orgsales-2026-12-17-neg4pt5-neg3pct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,General Mills Q2 FY2027 Total Organic Net Sales Growth?,,,1798776000.0,,1796934594.8,,1796931130.0,before
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-400k-425k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-425k-450k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-450k-475k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-475k-500k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-500k-525k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-525k-550k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-550k-575k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-gte575k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
+20261210T191314Z,kpic-tsla-q4deliv-2027-01-02-lt400k,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,Tesla Q4 2026 Total Deliveries?,,,1800158400.0,,1796935495.3,,1796932503.0,
