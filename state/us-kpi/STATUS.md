@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 09 December 2026, 23:12 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 10 December 2026, 04:11 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261209T181424Z`: 298 minutes, 91,669 readings of 156 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261209T231355Z`: 298 minutes, 89,250 readings of 150 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -49,12 +49,6 @@
 | `kpic-ant-q4rev-2027-02-25-above-22pt0b` | kpic_20261116 | $250 | 500 | 595 |
 | `kpic-ant-q4rev-2027-02-25-above-22pt5b` | kpic_20261116 | $250 | 500 | 595 |
 | `kpic-ant-q4rev-2027-02-25-above-23pt0b` | kpic_20261116 | $250 | 500 | 595 |
-| `kpic-avgo-q4airev-2026-12-09-above-20b` | kpic_20261116 | $250 | 500 | 403 |
-| `kpic-avgo-q4airev-2026-12-09-above-21b` | kpic_20261116 | $250 | 500 | 403 |
-| `kpic-avgo-q4airev-2026-12-09-above-22b` | kpic_20261116 | $250 | 500 | 404 |
-| `kpic-avgo-q4airev-2026-12-09-above-23b` | kpic_20261116 | $250 | 500 | 403 |
-| `kpic-avgo-q4airev-2026-12-09-above-24b` | kpic_20261116 | $250 | 500 | 403 |
-| `kpic-avgo-q4eps-2026-12-09-above-3pt89` | kpic_20261116 | $250 | 500 | 403 |
 | `kpic-cost-q1eps-2026-12-10-above-5pt02` | kpic_20261116 | $250 | 500 | 595 |
 | `kpic-cost-q1memfee-2026-12-10-above-1400m` | kpic_20261116 | $250 | 500 | 595 |
 | `kpic-cost-q1memfee-2026-12-10-above-1405m` | kpic_20261116 | $250 | 500 | 595 |
