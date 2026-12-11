@@ -724,6 +724,14 @@ when it is and $125 at the very worst. Left in place until the match
 really starts, the same order would also show which pool pays for the
 wait, which is all that test D1 turns on.
 
+*Added on 11 December:* from 5 December the pool of a UTR match is $6
+and not $10 (section 6, under that date). By the formula the same order
+now earns about $1.70 a match, and a tenth of that falls in matches that
+come to less than the $1 minimum and so pay nothing, where it was 3%.
+The order is traded against in five or six matches of ten, at about $3
+when it is. One match by hand may therefore show nothing on an earnings
+record. Three or four on one day would.
+
 The order of section 4b looked like a second way: on an afternoon when
 the gold market shows no bid, a buy order for 5,000 contracts at 1¢,
 earning about $22 an hour by the formula. *Corrected the same day,
