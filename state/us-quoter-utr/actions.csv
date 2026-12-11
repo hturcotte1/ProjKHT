@@ -293880,3 +293880,12 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1797016320,place,aec-utr-calnic-ungnil-2026-12-10,ask,ORDER_INTENT_BUY_SHORT,0.55,250.0,1797016500,paper-451986,
 1797016350,cancel,aec-utr-calnic-ungnil-2026-12-10,bid,ORDER_INTENT_BUY_LONG,0.5,250.0,1797016500,paper-451985,
 1797016350,cancel,aec-utr-calnic-ungnil-2026-12-10,ask,ORDER_INTENT_BUY_SHORT,0.55,250.0,1797016500,paper-451986,
+1797016620,cancel,aec-utr-bencod-quetom-2026-12-11,ask,ORDER_INTENT_BUY_SHORT,0.44,250.0,1797016710,paper-452020,
+1797016620,cancel,aec-utr-chupra-bedaar-2026-12-11,bid,ORDER_INTENT_BUY_LONG,0.56,250.0,1797016710,paper-452022,
+1797016620,place,aec-utr-bencod-quetom-2026-12-11,ask,ORDER_INTENT_BUY_SHORT,0.42,250.0,1797016800,paper-452034,
+1797016620,place,aec-utr-chupra-bedaar-2026-12-11,bid,ORDER_INTENT_BUY_LONG,0.59,250.0,1797016800,paper-452036,
+1797018420,cancel,aec-utr-bencod-quetom-2026-12-11,ask,ORDER_INTENT_BUY_SHORT,0.42,250.0,1797018510,paper-452300,
+1797018420,place,aec-utr-bencod-quetom-2026-12-11,ask,ORDER_INTENT_BUY_SHORT,0.44,250.0,1797018600,paper-452314,
+1797018450,cancel,aec-utr-bencod-quetom-2026-12-11,ask,ORDER_INTENT_BUY_SHORT,0.44,250.0,1797018600,paper-452314,
+1797018450,place,aec-utr-bencod-quetom-2026-12-11,ask,ORDER_INTENT_BUY_SHORT,0.42,250.0,1797018630,paper-452320,
+1797019830,stop,,,,,,,,the run ended
