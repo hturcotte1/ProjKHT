@@ -2015,6 +2015,17 @@ not in the test. That closes the "third thing to look at" of
 18 November, at the end of this section. The recording job now stops
 by itself on 1 March 2027 and not on 25 January.
 
+*Added at 11:26 UTC, the same day: the changed job file, checked.* The
+run that began at 10:11 UTC is the first with it. The scheduled run
+that still carried the old file was cancelled, and nothing failed. On
+nine requests a second the earnings recorder reads each of its 177
+markets every 30.0 seconds at the median and 31.8 at the longest. In
+the run before, on six, the longest was 43.1 seconds and 3% of the
+gaps were over 35. The recorder of the gold, silver and coin markets
+reads its six markets every 30.0 seconds on one request a second, as
+it did on two. The ladder recorder is running and has nothing to read
+before 16:30 UTC. Nothing was scored.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
