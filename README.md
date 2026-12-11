@@ -92,6 +92,9 @@ since the cut, and both resting entirely on the exchange paying
 what its formula says. No reward has ever been paid to anyone here, and
 that is now the one thing a real account would tell that more paper
 would not. Whether to place a real order is the owner's decision.
+The earnings markets are the other lead, and the only programme whose
+pool was not cut: K1 is read on 19 December, and K2 asks the same of a
+larger order on events that were not listed when it was fixed.
 
 - **The exchange changed its fees on 26 November.** A small account
   trading in the app now pays more (a coefficient of 0.11, from 0.095). A
