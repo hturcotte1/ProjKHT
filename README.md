@@ -3,14 +3,15 @@
 Trading how the crowd *perceives* an outcome on Polymarket, rather than the
 outcome itself: research, a tested rule, and a trading system running on paper.
 
-## Where this stands (18 November 2026, with the sixth round's results of 2 December)
+## Where this stands (18 November 2026, with the sixth round's results of 2 and 11 December)
 
 **The one rule that passed its tests lives on polymarket.com, which a US
 resident cannot use. On Polymarket US, the exchange the account will be on,
 nothing is confirmed. The two leads found there in November were each
 tested on paper for a week, with the rules fixed first, and neither
 passed. A sixth round then tested six ways of being paid for resting
-orders: four have been read, and none passes outright.** No real order was
+orders: four have been read, and none passes outright. The ladder test
+was run again and read on 11 December: it does not pass either.** No real order was
 ever placed, no key was ever used, and nothing was lost. Polymarket US is a separate exchange with its own markets,
 crowd, fees and data.
 
@@ -71,12 +72,22 @@ bar written down before its data existed. None passes outright**
 | G1 | Behind on all 16 market-days in gold and silver: $346 of reward against $3,195 lost on the orders traded against | **Does not pass** |
 | Q1 | Its fills cost $332 against $153 of reward. One paper bid at 1¢ was a lottery ticket that paid $4,950 on 25 November, and without it the account is $229 behind | **Does not pass** |
 | D1 | 838 UTR matches on 14 dates. Level (−$17) if the wait before a late match is paid like the six hours before it. +$2,202, or +$2.63 a match with z 3.6, if it is paid as play | **Passes only on the second reading.** Which one the exchange uses is not published |
-| K1 | Six earnings events of the twelve asked for: +$29 at 100 contracts a side. Two lost to price jumps before the report | Read when twelve are in |
-| L4 | The ladder test again, from 27 November: $5 an evening over its first five where $50 is asked. The large bids went away again on 25 November | Read on 11 December |
-| **R2c**, new | R2-utr's orders on the UTR matches from 3 December, forty dates of them | Read about 13 January |
+| L4 | The ladder test again, on the fourteen evenings from 27 November: $1.81 an evening where $50 was asked, nothing lost. The large bids on the far brackets have not been posted since 24 November | **Does not pass** (read on 11 December) |
+| K1 | Nine earnings events of the twelve asked for, on 11 December: +$64 at 100 contracts a side, $7 an event, with a t of 1.0 where 3 is asked | Read on 19 December, if the next four are recorded whole |
+| **R2c** | R2-utr's orders on the UTR matches from 3 December, forty dates of them. Eight dates in: 733 matches, +$0.50 a match, z 0.8 | Read about 13 January |
 
-What that leaves: two reward ideas in UTR tennis that are ahead on paper
-and unproven (R2 and D1), both resting entirely on the exchange paying
+**11 December: the exchange now pays less for the lead that is still
+being tested.** New versions of 84 sports reward programmes came into
+force on 5 December. UTR's pool went from $10 a match to $6 (and from
+$50 to $30 during play), the other tennis, e-sports, table tennis and
+hockey pools down by about a fifth. In test R2c the reward fell from
+$2.95 a match to $1.51, which is about what the orders lose when they
+are traded against. The test runs on as fixed. The earnings programme
+(K1) was not cut (`docs/13_round_six.md`, section 6, under that date).
+
+What that leaves: two reward ideas in UTR tennis that were ahead on paper
+and unproven on 2 December (R2 and D1), both worth about two fifths less
+since the cut, and both resting entirely on the exchange paying
 what its formula says. No reward has ever been paid to anyone here, and
 that is now the one thing a real account would tell that more paper
 would not. Whether to place a real order is the owner's decision.
@@ -92,7 +103,7 @@ would not. Whether to place a real order is the owner's decision.
   were too few for an account that swings as this one does. Test R2c
   (`docs/13_round_six.md`, section 7) is the same account on the UTR
   matches from 3 December, read once at forty dates, about 11 January.
-- **The recording job runs to 25 January 2027** for R2c, K1 and L4 (it
+- **The recording job runs to 25 January 2027** for R2c and K1 (it
   was to stop on 3 December). To stop it sooner: an empty file
   `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
   *us-rewards-watchdog* in the Actions tab.

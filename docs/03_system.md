@@ -595,7 +595,8 @@ also scores test L4 (same document, section 14): the same rule on the
 evenings from that date, at the fee of an order placed through the API,
 with a third account that sells only to bids that still stood at the
 bracket's next reading. It prints both, each with its own verdict, and
-writes `lh4_by_evening.csv` beside the `lh_` tables.
+writes `lh4_by_evening.csv` beside the `lh_` tables. Test L4 was read on
+11 December 2026 and did not pass.
 
 ### Keeping the recordings
 
@@ -695,8 +696,12 @@ two reward periods, the six hours before the start and play.
 All of these run in the *us-rewards* job, which was started again on 18 November
 at 15:28 UTC and stops by itself on 25 January 2027 (it was to stop on 3 December; moved on 27 November for tests K1 and L4, and on 2 December for test R2c). The last-minutes
 recorder of test L1 is no longer run. The ladder recorder is: the large
-far bids returned, and since 27 November it is the recorder of test L4
-(`docs/11_crypto_us.md`, section 14). The order system rehearses on paper on
+far bids returned, and from 27 November to 10 December it was the recorder
+of test L4 (`docs/11_crypto_us.md`, section 14), which did not pass. Since
+11 December it and the recorder of the gold, silver and coin up-or-down
+markets, whose tests are over as well, run on one request a second each
+(the command above shows the three it had), as a watch, and the earnings
+recorder of test K1 has nine. The order system rehearses on paper on
 UTR matches only (`config/us_quoter_utr.json`, `state/us-quoter-utr/`).
 
 ## Reproducing the research

@@ -1786,3 +1786,65 @@ the owner's decision and not mine.
 
 It was to stop on 3 December. It is kept running for this test and for
 test K1 of round six, which is a change to the job and to no rule.
+
+### The verdict
+
+**11 December, 09:27 UTC. The test is over. L4 does not pass. Nothing was
+lost, and there was almost nothing to sell to.** Fourteen evenings count,
+27 November to 10 December, all recorded whole.
+
+| Evening | Sales the rule found | Contracts | Made by the account that is judged | Lost |
+|---|---:|---:|---:|---:|
+| 27 November | 0 | | | |
+| 28 November | 2 | 1,673 | $15.58 | 0 |
+| 29 November | 2 | 1,876 | $9.63 | 0 |
+| 30 November to 3 December | 0 | | | |
+| 4 December | 4 | 22 | $0.09 | 0 |
+| 5 December | 2 | 0.2 | $0.00 | 0 |
+| 6 December | 3 | 0.3 | $0.00 | 0 |
+| 7 December | 2 | 0.2 | $0.00 | 0 |
+| 8 December | 0 | | | |
+| 9 December | 1 | 6 | $0.05 | 0 |
+| 10 December | 0 | | | |
+
+| Account | Sales | Contracts | Made | An evening | Lost |
+|---|---:|---:|---:|---:|---:|
+| L4-all, every sale | 16 | 3,577 | $33.31 | $2.38 | 0 |
+| L4-10k, $10,000 | 16 | 3,577 | $33.31 | $2.38 | 0 |
+| **L4-standing**, only bids that stood | 14 | 2,724 | $25.37 | **$1.81** | 0 |
+
+By the bar:
+
+- fourteen evenings recorded whole: yes;
+- the standing account collected at least $50 an evening: no, $1.81;
+- no bracket the rule sold paid: none did.
+
+**Why.** The 1¢ bids on the far brackets were not posted. On every one of
+the fourteen evenings between 63 and 243 brackets were far enough by the
+yardstick and had nobody bidding. There were sales of any size on two
+evenings: two XRP brackets on 28 November, 1,673 contracts, and two
+Bitcoin brackets on 29 November, 1,876 contracts, the bid on one of them
+gone two minutes later. Everything else was dust, a tenth of a contract
+at a time. Large low bids do still exist: on each evening 10 to 27
+brackets across the four coins had a best bid of 5¢ or less for 500
+contracts or more at some reading. But they sit a few brackets from the
+price, where the yardstick does not let the rule sell, and it left them
+alone. On 3 December the brake stopped the rule on 67 brackets while the
+index was moving fast.
+
+**The four weeks together.** The far bids were posted on most evenings
+from 12 to 24 November and have not been posted since. Over the 28
+evenings from 13 November, a $10,000 account selling by this rule would
+have collected about $90 on seven, $47 on one, and $24 or less on the
+other twenty, and no bracket it sold paid. Whoever posts those bids can
+stop, as section 13 said when the lead was found, and has. There is
+nothing here to build on.
+
+**What paper cannot show** matters little after that. The yardstick was
+not tested: sixteen sales, none paid, proves nothing about a figure built
+to fail once in 500 starts. The gold sale of 25 November
+(`docs/13_round_six.md`, section 6) is still the picture of how this
+kind of sale loses.
+
+The ladder recorder stays in the job on a smaller budget, as a watch and
+nothing more. No test is attached to it.

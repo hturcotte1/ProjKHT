@@ -1846,6 +1846,152 @@ exchange where prices are still being found by hand, and they are too
 thin to carry a strategy of their own: tens of dollars at a time. K1
 goes on as fixed.
 
+**11 December, 09:36 UTC. Fifth check-in. L4 is read and does not pass.
+K1 and R2c have not reached their counts and are described. And the
+exchange has cut what it pays on nearly every sports programme from
+5 December: UTR's pool is down by two fifths.**
+
+*Health.* 43 finished runs of the job since 2 December, no error in any
+recorder's log and no machine lost. The longest gap between two runs was
+2.6 minutes. The watchdog is active. The paper trader's schedule had not
+fired for fifteen hours and was started by hand. The session that does
+these check-ins was moved to a new machine. The project was installed
+again and the repository is untouched; the scratch files and the
+downloaded history that lived outside it are gone, and no test needs
+them.
+
+*The job file, changed today.* The earnings recorder followed 177
+markets on its last run. At six requests a second a round of readings
+took 30.0 seconds at the median and 30.5 at the longest, which is its
+limit of 180 books a half minute, where it stood at three requests on
+27 November. It now has nine. The two recorders whose tests are over,
+of the gold, silver and coin up-or-down markets and of the ladders, have
+one each and are kept as a watch: the first follows six to twelve
+markets and needs no more, and a round of the ladders now takes up to
+160 seconds where it took 120. The five recorders may still ask nineteen
+a second between them. No rule of any test is touched (commit f84aba8).
+
+*The reward schedule, read at 09:33 UTC: the pools were cut.* It lists
+40,689 markets in 212 programmes. Between 18:18 and 19:38 UTC on
+2 December the exchange made a new version of 84 of them, all of them
+sports programmes, in force from 00:00 UTC on 5 December, and the
+versions they replace are no longer listed.
+
+| Programme | Pool before | Pool from 5 December |
+|---|---:|---:|
+| UTR, the day of the match | $10 | $6 |
+| UTR, during play | $50 | $30 |
+| ATP and WTA, the day of the match | $40 | $32 |
+| ITF, the day of the match | $12 | $10 |
+| Doubles, the day of the match | $10 | $8 |
+| E-sports, before the game | $10 | $8 |
+| Table tennis, the day of the match | $5 | $4 |
+| NHL, the day of the game | $33 | $25 |
+
+The target sizes, maximum spreads and discounts of the UTR programmes
+are what they were. The earnings programme is unchanged at $250 a day
+for a target of 500, and so are gold's $1,000 and silver's $750. Each
+period now carries an `end` field beside the ten it had; only four
+programmes have one set, and two culture programmes with 1,042 markets
+between them end on 12 December. There is still no cap and no minimum
+volume. The up-or-down programmes over fifteen minutes and one hour that
+show in today's reading are not new: they were made on 10 November with
+the daily ones, at $8 to $60 against targets of 1,000 to 5,000
+contracts, and nothing here follows them.
+
+The new versions were made nine hours after the verdicts of 2 December
+were pushed to this repository, which is public. All 84 were made within
+eighty minutes, in every sport, and the cuts run from a fifth to two
+fifths, so it reads as a budget being set and not as an answer to
+anything written here. I cannot tell more than that.
+
+*The fee page* reads as on 2 December: 0.0695 for orders sent through
+the API, and 70% of it returned through 31 December, now on combination
+trades as well. Nothing says the return goes on into January. One line
+of mine was wrong: I wrote on 2 December that a deposit in dollar coins
+costs 0.05%. The page says card, PayPal and Cash App cost 2%, the first
+deposit free, and bank transfer, Venmo, USDC and wire cost nothing.
+
+### L4: does not pass
+
+Fourteen evenings, 27 November to 10 December. The account that is
+judged collected $25.37 in all, $1.81 an evening where $50 is asked, and
+lost nothing. The 1¢ bids on the far brackets that made the lead in
+November have not been posted since 24 November. The table and the
+reading are in `docs/11_crypto_us.md`, section 14.
+
+### R2c: eight US dates of forty, described
+
+| US date | Games | Reward | Traded against in | Contracts | Fills at the result | Net | A game |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 3 December | 105 | $264.47 | 56 games | 2,793 | −$400.94 | −$136.48 | −$1.30 |
+| 4 December | 91 | $313.21 | 45 | 3,140 | −$448.86 | −$135.65 | −$1.49 |
+| 5 December | 87 | $136.88 | 48 | 3,877 | +$113.09 | +$249.97 | +$2.87 |
+| 6 December | 55 | $48.53 | 32 | 3,387 | −$202.08 | −$153.55 | −$2.79 |
+| 7 December | 110 | $147.22 | 81 | 4,672 | −$8.04 | +$139.18 | +$1.27 |
+| 8 December | 105 | $155.70 | 83 | 8,494 | +$80.72 | +$236.41 | +$2.25 |
+| 9 December | 106 | $209.74 | 72 | 4,465 | −$129.20 | +$80.54 | +$0.76 |
+| 10 December | 74 | $113.68 | 46 | 4,352 | −$27.18 | +$86.50 | +$1.17 |
+| **All eight** | **733** | **$1,389.42** | **463** | **35,180** | **−$1,022.50** | **+$366.92** | **+$0.50** |
+
+By date the z is 0.79. Nothing is judged before forty dates and 2,000
+games (section 7). The fortieth date is 11 January if every date has
+matches, and the check-in is on 13 January.
+
+Two things are not as they were when the test was fixed.
+
+The reward. It was $2.95 a game on 3 and 4 December and is $1.51 a game
+on the six dates since. The pool is $6 where it was $10, and the
+account's part of the score is about what it was, 53% against 57%.
+
+The fills. The orders were traded against in 63% of the games and for
+48 contracts a game. Over the fourteen dates before 3 December it was
+44% and 24. Held to the result, the fills have cost $1.40 a game since
+3 December and cost $1.73 a game before it.
+
+So a game now pays about what a game's fills cost. Since the cut the
+account is in fact ahead, by $1.19 a game, and that is the results
+falling its way on six dates: those fills cost 32¢ a game at the result
+and $1.94 at the last middle price. The test runs on exactly as fixed
+and will be read once. The arithmetic R2 ended with, $2.67 of reward a
+game against $1.47 of fills, is no longer the arithmetic of the
+programme.
+
+The same cut reaches D1's better reading. If the wait before a late
+match is paid as play, it paid $3.24 a match at $50 and would pay about
+$1.95 at $30, against 62¢ of fills. D1 was read on 2 December and this
+changes nothing in it.
+
+### K1: nine events on five report dates; twelve are asked for
+
+| Event | Hours recorded | Book qualified | Share | Reward | Traded against | Fills and closing, fee included | Net |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| The six of 2 December | | | | $241.54 | | −$212.62 | +$28.92 |
+| Zscaler, 2 Dec | 278.1 | 72% | 1.1% | $20.82 | 16 times | −$2.21 | +$18.61 |
+| Broadcom, 9 Dec | 351.4 | 86% | 2.3% | $70.25 | 37 times | −$67.52 | +$2.73 |
+| Costco, 10 Dec | 43.7 | 41% | 7.4% | $13.97 | 4 times | $0.00 | +$13.97 |
+| **All nine** | | | | **$346.58** | | **−$282.35** | **+$64.23** |
+
+$7.14 an event where $5 is asked, and a t of 0.98 where 3 is asked.
+Broadcom is the pattern again: a reward of $70 over two weeks and nearly
+all of it given back in the fills of the last day. Described, and not
+judged: at 500 contracts a side the nine events made +$471, $52 an
+event, with a t of 3.62 and no event behind. That size was not the one
+fixed, and it was looked at after the fact.
+
+Oracle's cut-off is on 14 December and those of Cintas, General Mills
+and Micron on 17 December. If they are recorded whole that is thirteen
+events on seven report dates, and K1 is read at the check-in of
+19 December.
+
+### What stands on 11 December
+
+Nothing tested on Polymarket US has passed. Two tests are still running,
+both of them on rewards that no one here has ever been paid. The UTR
+lead is thinner than it was a week ago, because the exchange pays less
+for it. The earnings markets are the only programme left untouched, and
+their test is read in eight days.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
