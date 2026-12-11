@@ -2000,6 +2000,21 @@ lead is thinner than it was a week ago, because the exchange pays less
 for it. The earnings markets are the only programme left untouched, and
 their test is read in eight days.
 
+*Added at 09:55 UTC, the same day: a third test, K2.* K1's scorer has
+described other order sizes at every check-in, and at 500 contracts a
+side, the programme's whole target, the nine events made +$471 where
+the judged 100 made +$64. That is a size picked after the fact. Test K2
+(section 8) asks it of events that are not listed yet: K1's rule with
+that one number changed, on one-market events listed from 12:00 UTC
+today, read once on the first 24 of them, with a bar of $25 an event
+and t of 3. It was fixed at 09:54 UTC and committed at 09:55:38 UTC
+(7172cb1), and it changes nothing in K1. Before fixing it I tried one
+variation on the same nine events, orders that also rest while the book
+is paying nobody: more reward and exactly as much more lost, so it is
+not in the test. That closes the "third thing to look at" of
+18 November, at the end of this section. The recording job now stops
+by itself on 1 March 2027 and not on 25 January.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
