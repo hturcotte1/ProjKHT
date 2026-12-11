@@ -744,3 +744,4 @@
 {"action": "blocked", "market_id": 694939, "reason": "Will Ubisoft be acquired before 2027? | buy 'No' at 0.978, est. 0.984, edge 0.65c, 21d", "ts": 1796925637.8060086, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 6884119, "reason": "Jensen Huang divorce by December 31, 2026? | buy 'No' at 0.979, est. 0.985, edge 0.63c, 21d", "ts": 1796925637.8060086, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 2299953, "reason": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31? | buy 'No' at 0.978, est. 0.984, edge 0.65c, 25d", "ts": 1796925637.8060086, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 6, "theme 'iran'": 13, "theme 'middle-east'": 2, "theme 'ukraine'": 5, "theme 'venezuela'": 2, "total": 37}, "count": 65, "ts": 1796979779.7811418}

@@ -281,3 +281,4 @@
 {"action": "blocked", "market_id": 4178734, "reason": "Will the 30-year Treasury yield dip below 4.90% before 2027? | buy 'No' at 0.972, est. 0.979, edge 0.70c, 20d", "ts": 1796925652.4269369, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 3565799, "reason": "Will S&P 500 (SPX) hit $6,000 (LOW) in December? | buy 'No' at 0.959, est. 0.967, edge 0.64c, 21d", "ts": 1796925652.4269369, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7029324, "reason": "Strait of Hormuz traffic returns to normal by January 31, 20 | buy 'No' at 0.969, est. 0.981, edge 1.21c, 52d", "ts": 1796925652.4269369, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 8, "theme 'big-tech'": 3, "theme 'israel'": 1, "theme 'middle-east'": 3, "theme 'tech'": 16, "theme 'trump'": 13, "theme 'ukraine'": 2, "theme 'ukraine-map'": 4, "total": 22}, "count": 72, "ts": 1796979785.545617}
