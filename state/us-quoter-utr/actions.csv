@@ -283301,3 +283301,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1796946974,cancel,aec-utr-kupana-salami-2026-12-07,ask,ORDER_INTENT_BUY_SHORT,0.4,212.0,1796947094,paper-429128,
 1796946974,place,aec-utr-kupana-salami-2026-12-07,ask,ORDER_INTENT_SELL_LONG,0.42,38.0,1796947154,paper-429153,
 1796946974,place,aec-utr-kupana-salami-2026-12-07,ask,ORDER_INTENT_BUY_SHORT,0.42,212.0,1796947154,paper-429155,
+1796947874,stop,,,,,,,,the run ended
