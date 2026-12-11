@@ -159,3 +159,20 @@ run,slug,program,pool,target,discount,max_spread,period,question,window_start,wi
 20261211T001303Z,kpic-ttwo-gta6units-2027-03-31-gte70m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796948002.4,,1795050777.0,
 20261211T001303Z,kpic-ttwo-gta6units-2027-03-31-gte80m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796948002.4,,1795050777.0,
 20261211T001303Z,kpic-ttwo-gta6units-2027-03-31-gte90m,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,"How many GTA VI units sold reported by March 31, 2027?",,,1807758000.0,,1796948002.4,,1795050777.0,
+20261211T001303Z,kpic-aal-fy27dbprodg-2027-02-04-above-20mct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers 2027 Rough Diamond Production Guidance?,,,1803009600.0,,1796953533.3,,1796950625.0,
+20261211T001303Z,kpic-aal-fy27dbprodg-2027-02-04-above-22mct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers 2027 Rough Diamond Production Guidance?,,,1803009600.0,,1796953533.3,,1796950625.0,
+20261211T001303Z,kpic-aal-fy27dbprodg-2027-02-04-above-24mct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers 2027 Rough Diamond Production Guidance?,,,1803009600.0,,1796953533.3,,1796950625.0,
+20261211T001303Z,kpic-aal-fy27dbprodg-2027-02-04-above-26mct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers 2027 Rough Diamond Production Guidance?,,,1803009600.0,,1796953533.3,,1796950625.0,
+20261211T001303Z,kpic-aal-fy27dbprodg-2027-02-04-above-28mct,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers 2027 Rough Diamond Production Guidance?,,,1803009600.0,,1796953533.3,,1796950626.0,
+20261211T001303Z,kpic-aal-q4dbindex-2027-02-04-above-61,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price Index?,,,1803009600.0,,1796953533.3,,1796950636.0,before
+20261211T001303Z,kpic-aal-q4dbindex-2027-02-04-above-62,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price Index?,,,1803009600.0,,1796953533.3,,1796950636.0,before
+20261211T001303Z,kpic-aal-q4dbindex-2027-02-04-above-63,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price Index?,,,1803009600.0,,1796953533.3,,1796950636.0,before
+20261211T001303Z,kpic-aal-q4dbindex-2027-02-04-above-64,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price Index?,,,1803009600.0,,1796953533.3,,1796950635.0,before
+20261211T001303Z,kpic-aal-q4dbindex-2027-02-04-above-65,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price Index?,,,1803009600.0,,1796953533.3,,1796950636.0,before
+20261211T001303Z,kpic-aal-q4dbindex-2027-02-04-above-66,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price Index?,,,1803009600.0,,1796953533.3,,1796950636.0,before
+20261211T001303Z,kpic-aal-q4dbprice-2027-02-04-above-100,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price per Carat?,,,1803009600.0,,1796953533.3,,1796950632.0,before
+20261211T001303Z,kpic-aal-q4dbprice-2027-02-04-above-105,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price per Carat?,,,1803009600.0,,1796953533.3,,1796950632.0,before
+20261211T001303Z,kpic-aal-q4dbprice-2027-02-04-above-80,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price per Carat?,,,1803009600.0,,1796953533.3,,1796950632.0,before
+20261211T001303Z,kpic-aal-q4dbprice-2027-02-04-above-85,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price per Carat?,,,1803009600.0,,1796953533.3,,1796950632.0,before
+20261211T001303Z,kpic-aal-q4dbprice-2027-02-04-above-90,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price per Carat?,,,1803009600.0,,1796953533.3,,1796950632.0,before
+20261211T001303Z,kpic-aal-q4dbprice-2027-02-04-above-95,kpic_20261116,250.0,500.0,0.5,0.06,daily_event,De Beers Q4 2026 Rough Diamond Price per Carat?,,,1803009600.0,,1796953533.3,,1796950632.0,before
