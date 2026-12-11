@@ -22,6 +22,11 @@ in advance:
 One account is judged: the events that are one market, 100 contracts a side,
 and only events listed from 18:00 UTC on 18 November 2026.
 
+Test K2 (docs/13_round_six.md, section 8), fixed on 11 December 2026, is the
+same rule at 500 contracts a side, the programme's target size, on the events
+of one market listed from 12:00 UTC on that day. It is printed after K1, with
+its own verdict, and changes nothing in K1.
+
 Writes reports/research/kp_*.csv and kp_summary.txt.
 """
 
@@ -61,6 +66,10 @@ WHOLE_START = 6 * 3600.0          # an event is recorded whole if its first read
 WHOLE_COVER = 0.85                # readings cover this share of the half minutes from there to the cut-off,
 WHOLE_END = 600.0                 # and there is a reading within this long after the cut-off, to close what is held
 CAPS = (100, 50, 10)
+# Test K2 (docs/13_round_six.md, section 8): the same rule at the target size, on events listed after it was fixed.
+K2_FROM = 1_796_990_400.0         # 11 December 2026, 12:00 UTC: only events listed from here on count for K2
+K2_SIZE = 500                     # contracts a side: the target size of the programme
+K2_EVENTS, K2_DATES, K2_NET, K2_T = 24, 8, 25.0, 3.0
 pd.set_option("display.width", 250)
 pd.set_option("display.max_rows", 400)
 
@@ -168,7 +177,7 @@ def event_rows(slug: str, rows: list[dict], terms: dict, settle: float | None, i
         else:
             pnl = s["cash"] - s["fees"]
         row = {"slug": slug, "event": event, "report_date": date, "reports": terms.get("reports") if isinstance(terms.get("reports"), str) else "", "in_event": in_event,
-               "size": size, "whole": whole, "first": first, "cut": cut, "hours": s["seen_s"] / 3600.0, "cover": cover, "qualifies": s["qualify_s"] / max(s["seen_s"], 1.0),
+               "size": size, "whole": whole, "listed": listed if listed is not None else np.nan, "first": first, "cut": cut, "hours": s["seen_s"] / 3600.0, "cover": cover, "qualifies": s["qualify_s"] / max(s["seen_s"], 1.0),
                "resting": s["rest_s"] / max(s["seen_s"], 1.0), "share": sum(s["credit"].values()) / s["rest_s"] if s["rest_s"] > 0 else 0.0,
                "reward_formula": reward, "reward_paid": paid, "fills": s["fills"], "bought": s["bought"], "sold": s["sold"], "notional": s["notional"], "fees": s["fees"],
                "held_after_cut": held, "settle": settle if settle is not None else np.nan, "pnl_fills": pnl, "net": paid + pnl if not pd.isna(pnl) else np.nan, "pool": pool}
@@ -192,6 +201,48 @@ def verdict(events: pd.DataFrame) -> str:
     ok = mean >= BAR_NET and t >= BAR_T
     return (f"{'PASSES' if ok else 'DOES NOT PASS'}: {n} events on {dates} report dates, net ${mean:,.2f} an event on average "
             f"(at least ${BAR_NET:g} asked), t {t:.2f} (at least {BAR_T:g} asked)")
+
+
+def second(events: pd.DataFrame, since: float = K2_FROM, size: int = K2_SIZE) -> pd.DataFrame:
+    """Every market that could count for test K2, finished or not: an event of one market, listed from ``since`` on, at ``size`` contracts a side."""
+    if not len(events) or "listed" not in events:
+        return events.iloc[0:0]
+    return events[(events["in_event"] == 1) & (events["size"] == size) & (events["listed"] >= since)].sort_values(["report_date", "event"])
+
+
+def judged_second(k2: pd.DataFrame, now: float) -> tuple[pd.DataFrame | None, str]:
+    """The events test K2 is read on, or None and the reason it cannot be read yet.
+
+    Report dates are taken in order, and the test is read on the dates up to
+    and including the first at which the count is reached. It waits while an
+    event of those dates has no result yet: its cut-off still to come, or
+    contracts held that have not settled.
+    """
+    done = k2[k2["whole"] & k2["net"].notna()]
+    n, dates = len(done), done["report_date"].nunique() if len(done) else 0
+    short = f"{n} events recorded whole and finished on {dates} report dates; {K2_EVENTS} on {K2_DATES} are asked for"
+    count = 0
+    for i, date in enumerate(sorted(done["report_date"].unique()), start=1):
+        count += int((done["report_date"] == date).sum())
+        if count >= K2_EVENTS and i >= K2_DATES:
+            open_ = k2[(k2["report_date"] <= date) & k2["net"].isna() & (k2["whole"] | (k2["cut"] > now - WHOLE_END))]
+            if len(open_):
+                return None, f"{short}; the count is reached on {date}, and {len(open_)} events of the dates up to it have no result yet"
+            return done[done["report_date"] <= date], ""
+    return None, short
+
+
+def verdict_second(events: pd.DataFrame, now: float) -> str:
+    """The bar of docs/13, section 8: at least $25 an event with t of 3, on the first 24 events on 8 report dates."""
+    j, why = judged_second(second(events), now)
+    if j is None:
+        return "NOT YET JUDGED: " + why
+    n, dates = len(j), j["report_date"].nunique()
+    mean, sd = j["net"].mean(), j["net"].std(ddof=1)
+    t = mean / (sd / np.sqrt(n)) if sd > 0 else float("inf") if mean > 0 else float("-inf")
+    ok = mean >= K2_NET and t >= K2_T
+    return (f"{'PASSES' if ok else 'DOES NOT PASS'}: {n} events on {dates} report dates, net ${mean:,.2f} an event on average "
+            f"(at least ${K2_NET:g} asked), t {t:.2f} (at least {K2_T:g} asked)")
 
 
 def main() -> int:
@@ -267,6 +318,22 @@ def main() -> int:
         say(g.round(2).to_string(index=False))
     say()
     say("Verdict by the bar fixed in advance (events that are one market, 100 contracts a side): " + verdict(events))
+    k2 = second(events)
+    say()
+    say(f"===== Test K2 (docs/13, section 8): the same rule at {K2_SIZE} contracts a side, on events of one market listed from "
+        f"{pd.Timestamp(K2_FROM, unit='s'):%d %B %Y, %H:%M} UTC =====")
+    if len(k2):
+        k2.round(4).to_csv(out / "kp_k2_events.csv", index=False)
+        say(k2[show].round(3).to_string(index=False))
+        done = k2[k2["whole"] & k2["net"].notna()]
+        if len(done):
+            sd = done["net"].std(ddof=1) if len(done) > 1 else 0.0
+            t = done["net"].mean() / (sd / np.sqrt(len(done))) if sd > 0 else float("nan")
+            say(f"so far: {len(done)} events recorded whole and finished on {done['report_date'].nunique()} report dates; reward after the $1 minimum "
+                f"${done['reward_paid'].sum():,.2f}; fills and closing ${done['pnl_fills'].sum():,.2f}; net ${done['net'].sum():,.2f}; an event ${done['net'].mean():,.2f}; t {t:.2f}")
+    else:
+        say("   no such event listed yet")
+    say("Verdict by the bar fixed in advance, K2: " + verdict_second(events, now))
     (out / "kp_summary.txt").write_text("\n".join(lines) + "\n")
     return 0
 

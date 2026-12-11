@@ -75,6 +75,7 @@ bar written down before its data existed. None passes outright**
 | L4 | The ladder test again, on the fourteen evenings from 27 November: $1.81 an evening where $50 was asked, nothing lost. The large bids on the far brackets have not been posted since 24 November | **Does not pass** (read on 11 December) |
 | K1 | Nine earnings events of the twelve asked for, on 11 December: +$64 at 100 contracts a side, $7 an event, with a t of 1.0 where 3 is asked | Read on 19 December, if the next four are recorded whole |
 | **R2c** | R2-utr's orders on the UTR matches from 3 December, forty dates of them. Eight dates in: 733 matches, +$0.50 a match, z 0.8 | Read about 13 January |
+| **K2**, new on 11 December | K1's rule at 500 contracts a side, the programme's whole target size, on earnings events listed from that day. On K1's nine events that size made +$471, $52 an event, but it was picked after the fact, so it is asked again of new events: $25 an event with t of 3, on 24 events | Read in February, when 24 are in |
 
 **11 December: the exchange now pays less for the lead that is still
 being tested.** New versions of 84 sports reward programmes came into
@@ -103,8 +104,8 @@ would not. Whether to place a real order is the owner's decision.
   were too few for an account that swings as this one does. Test R2c
   (`docs/13_round_six.md`, section 7) is the same account on the UTR
   matches from 3 December, read once at forty dates, about 11 January.
-- **The recording job runs to 25 January 2027** for R2c and K1 (it
-  was to stop on 3 December). To stop it sooner: an empty file
+- **The recording job runs to 1 March 2027** for R2c, K1 and K2 (it
+  was to stop on 3 December, then on 25 January). To stop it sooner: an empty file
   `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
   *us-rewards-watchdog* in the Actions tab.
 
@@ -398,7 +399,7 @@ tests that ended that day, and was started again the same evening for the
 two tests of round six (`docs/13_round_six.md`): the paper orders before
 games now keep a second account beside the first, and a new recorder,
 `kht us-top`, reads the gold, silver and coin up-or-down markets every
-half minute (`state/us-top/`). It stops by itself on 25 January 2027 (it was to stop on 3 December; it was moved for the earnings test, the second ladder test and, on 2 December, the second UTR test).
+half minute (`state/us-top/`). It stops by itself on 1 March 2027 (it was to stop on 3 December; it was moved for the earnings test, the second ladder test, on 2 December for the second UTR test and on 11 December for the second earnings test).
 What it ran in its first week, in the words written then:
 the **paper orders before games**
 (`kht us-rewards`, `state/us-rewards/`). It follows every game in the
@@ -453,7 +454,7 @@ python scripts/us_top_score.py --settle       # tests G1 and Q1 (gold and silver
 ```
 
 ```bash
-python scripts/us_kpi_score.py --settle       # test K1 (markets on company earnings)
+python scripts/us_kpi_score.py --settle       # tests K1 and K2 (markets on company earnings)
 ```
 
 ```bash

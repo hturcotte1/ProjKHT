@@ -144,6 +144,63 @@ def test_the_verdict_waits_for_twelve_events_on_five_dates_and_asks_for_five_dol
     assert score.verdict(events(12, 6, [60.0, -40.0, 10.0])).startswith("DOES NOT PASS")      # enough on average, and not beyond doubt
 
 
+def k2_events(n, dates, nets, listed=score.K2_FROM + 3600.0, size=score.K2_SIZE, whole=True):
+    return pd.DataFrame([{"in_event": 1, "size": size, "whole": whole, "listed": listed, "event": f"e{i:02d}", "cut": 0.0,
+                          "report_date": f"2027-01-{1 + i % dates:02d}", "net": nets[i % len(nets)]} for i in range(n)])
+
+
+def one_more(**kw):
+    row = {"in_event": 1, "size": score.K2_SIZE, "whole": True, "listed": score.K2_FROM + 1.0, "event": "one-more", "cut": 0.0, "report_date": "2027-01-03", "net": float("nan")}
+    return pd.DataFrame([{**row, **kw}])
+
+
+def test_k2_was_fixed_at_noon_on_11_december_2026_and_k1_is_as_it_was():
+    assert datetime.fromtimestamp(score.K2_FROM, timezone.utc) == datetime(2026, 12, 11, 12, 0, tzinfo=timezone.utc)
+    assert (score.K2_SIZE, score.K2_EVENTS, score.K2_DATES, score.K2_NET, score.K2_T) == (500, 24, 8, 25.0, 3.0)
+    assert (rule.JUDGED, score.MIN_EVENTS, score.MIN_DATES, score.BAR_NET, score.BAR_T) == (100, 12, 5, 5.0, 3.0)
+    assert score.K2_SIZE in rule.SIZES
+
+
+def test_k2_counts_events_of_one_market_listed_after_it_was_fixed_at_five_hundred_a_side():
+    assert len(score.second(k2_events(30, 10, [40.0]))) == 30
+    assert len(score.second(k2_events(30, 10, [40.0], listed=score.K2_FROM - 1.0))) == 0       # listed before: K1's, not K2's
+    assert len(score.second(k2_events(30, 10, [40.0], size=100))) == 0                         # another size
+    assert len(score.second(k2_events(30, 10, [40.0]).assign(in_event=5))) == 0                # an event of several markets
+
+
+def test_an_event_row_carries_its_listing_time_for_k2():
+    rows = score.event_rows(EPS_MARKET, quiet(LISTED + 600.0, CUT_AFTER + 60.0), TERMS, 1.0, 1, CUT_AFTER + 3600.0)
+    assert {r["listed"] for r in rows} == {LISTED} and {r["size"] for r in rows} == set(rule.SIZES)
+
+
+def test_k2_waits_for_twenty_four_events_on_eight_dates_and_asks_for_twenty_five_dollars_beyond_doubt():
+    now = 2e9
+    assert score.verdict_second(k2_events(23, 8, [40.0, 60.0]), now).startswith("NOT YET JUDGED")
+    assert score.verdict_second(k2_events(24, 7, [40.0, 60.0]), now).startswith("NOT YET JUDGED")
+    assert score.verdict_second(k2_events(24, 8, [40.0, 60.0, 50.0]), now).startswith("PASSES")
+    assert score.verdict_second(k2_events(24, 8, [20.0, 22.0, 24.0]), now).startswith("DOES NOT PASS")       # beyond doubt, and too little
+    assert score.verdict_second(k2_events(24, 8, [300.0, -200.0, 50.0]), now).startswith("DOES NOT PASS")    # enough on average, and not beyond doubt
+    assert score.verdict_second(k2_events(24, 8, [40.0, 60.0], whole=False), now).startswith("NOT YET JUDGED")
+
+
+def test_k2_is_read_on_the_dates_up_to_the_one_that_completes_the_count_and_no_further():
+    later = pd.concat([one_more(event=f"late{i}", report_date="2027-02-20", net=-500.0) for i in range(5)], ignore_index=True)
+    v = score.verdict_second(pd.concat([k2_events(24, 8, [40.0, 60.0, 50.0]), later], ignore_index=True), 2e9)
+    assert v.startswith("PASSES") and "24 events on 8 report dates" in v
+
+
+def test_k2_waits_while_an_event_of_its_dates_has_no_result_yet():
+    good, now = k2_events(24, 8, [40.0, 60.0, 50.0]), 2e9
+    held = one_more()                                                    # recorded whole, contracts held, not settled yet
+    assert score.verdict_second(pd.concat([good, held], ignore_index=True), now).startswith("NOT YET JUDGED")
+    coming = one_more(whole=False, cut=now + 3600.0)                     # its cut-off is still to come
+    assert score.verdict_second(pd.concat([good, coming], ignore_index=True), now).startswith("NOT YET JUDGED")
+    lost = one_more(whole=False, cut=now - 86_400.0)                     # not recorded whole, and over: left out for good
+    assert score.verdict_second(pd.concat([good, lost], ignore_index=True), now).startswith("PASSES")
+    after = one_more(report_date="2027-03-01")                           # no result yet, but on a later date than the count needs
+    assert score.verdict_second(pd.concat([good, after], ignore_index=True), now).startswith("PASSES")
+
+
 def entry(slug, program="kpic_20261116", state="INSTRUMENT_STATE_OPEN"):
     return {"marketSlug": slug, "instrumentState": state,
             "timePeriods": [{"programId": program, "status": "active", "rewardPool": 250, "targetSize": 500, "discountFactor": 0.5, "maxSpread": 0.06, "period": "daily_event"}]}

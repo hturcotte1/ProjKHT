@@ -672,8 +672,11 @@ listed and whether its own text says the company reports before the
 market opens or after it closes, which is what the cut-off of test K1 is
 taken from. Those markets have no window and no price to beat, so each is
 described once. `scripts/us_kpi_score.py --settle` applies the rule of
-test K1 (`docs/13_round_six.md`, section 4c). The recordings of test G1
-in `state/us-top` are not touched by it.
+test K1 (`docs/13_round_six.md`, section 4c). From 11 December 2026 it
+also prints test K2 (section 8 there): the same rule at 500 contracts a
+side, on the events of one market listed from 12:00 UTC that day, with
+its own verdict, and writes `kp_k2_events.csv` once there is one. The
+recordings of test G1 in `state/us-top` are not touched by it.
 
 `kht us-live` (`src/kht/trading/us_live.py`) follows every UTR match
 from a quarter of an hour before its listed start until its market
@@ -694,7 +697,7 @@ two reward periods, the six hours before the start and play.
 (`docs/13_round_six.md`, section 4d).
 
 All of these run in the *us-rewards* job, which was started again on 18 November
-at 15:28 UTC and stops by itself on 25 January 2027 (it was to stop on 3 December; moved on 27 November for tests K1 and L4, and on 2 December for test R2c). The last-minutes
+at 15:28 UTC and stops by itself on 1 March 2027 (it was to stop on 3 December; moved on 27 November for tests K1 and L4, on 2 December for test R2c, and on 11 December for test K2). The last-minutes
 recorder of test L1 is no longer run. The ladder recorder is: the large
 far bids returned, and from 27 November to 10 December it was the recorder
 of test L4 (`docs/11_crypto_us.md`, section 14), which did not pass. Since

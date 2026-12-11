@@ -2109,3 +2109,124 @@ the holidays. Checks are set for 11 December (L4), 19 December (K1) and
 13 January (R2c). To stop the job sooner: an empty file
 `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
 *us-rewards-watchdog* in the Actions tab.
+
+## 8. Test K2: K1's rule at the target size, on events not yet listed, fixed at 09:54 UTC on 11 December
+
+**Fixed before K1 is read. It changes nothing in K1, whose rule, size and
+bar are as section 4c wrote them on 18 November.**
+
+### Why another test
+
+K1 rests 100 contracts a side. That size was chosen on 18 November for a
+small account, before anything was recorded. Its scorer has also
+described four other sizes at every check-in, and on the nine events
+finished so far the result grows with the size faster than the cost
+does:
+
+| A side | Reward | Fills and closing | Net | An event | Worst event | t |
+|---:|---:|---:|---:|---:|---:|---:|
+| 25 | $85.46 | −$72.88 | +$12.58 | $1.40 | −$6.62 | 0.76 |
+| 50 | $175.82 | −$146.52 | +$29.30 | $3.26 | −$12.35 | 0.93 |
+| 100, which K1 judges | $346.58 | −$282.35 | +$64.23 | $7.14 | −$32.43 | 0.98 |
+| 250 | $775.00 | −$578.49 | +$196.51 | $21.83 | −$25.10 | 1.90 |
+| 500 | $1,392.70 | −$921.53 | +$471.17 | $52.35 | +$10.81 | 3.62 |
+
+The reason was in section 4c from the start. The programme's target is
+only 500 contracts, so 500 a side is a whole target and holds 4% to 26%
+of the score, where 100 holds 1% to 7%. And almost nothing trades there:
+an order five times the size was traded against for three and a half
+times the contracts.
+
+It proves nothing. It is the best of five sizes, picked after the fact,
+on nine events. K2 asks the same of events that are not listed yet.
+
+### What was looked at before this was fixed
+
+- The table above, and the nine events one by one at 250 and 500 a
+  side. At 500 all nine are ahead, by $11 to $130. Marvell's fills cost
+  $323 there and its reward was $345.
+- One variation, tried today on the same nine events: letting the orders
+  rest also while the book does not qualify without them, which 500 a
+  side would make it do. There were few such moments, 51 hours of 1,671,
+  taking those with the best prices at most three ticks apart. At 500 a
+  side they paid $262 more reward and cost $262 more in fills. The firms
+  are away when it is dangerous to be there. The rule stays as it is.
+
+### The test
+
+K1's rule in every point (section 4c: rules 1 to 4 of test G1, the
+cut-off before the report, the closing with its fee of 0.095, the
+reward by the filed formula with its $1 minimum), and one number
+changed: **500 contracts a side**. The account never holds more than 500
+either way.
+
+An event counts if it is one market, was **listed at or after 12:00 UTC
+on 11 December 2026**, and was recorded whole as section 4c defines it.
+An event listed before that counts for nothing here, whenever its
+company reports. That leaves out Oracle, Cintas, General Mills, Micron,
+AMD, Nvidia, CoreWeave and Take-Two's record, all of which I have
+watched part of.
+
+Report dates are taken in order. The test is read on the dates up to and
+including the first at which **24 events on at least 8 report dates**
+are finished, once every event of those dates has its result.
+
+> K2 passes if the net result (reward after the $1 minimum, plus what
+> the fills and the closing made) averages **at least $25 an event, with
+> t ≥ 3**, each event counting as one observation.
+
+One look, at the first check-in after that. `scripts/us_kpi_score.py`
+prints it after K1 under its own heading, and the constants are in the
+script.
+
+### Why $25
+
+500 contracts a side ties up $500 at most in one event, for days or
+weeks, and a dozen events can be open at once. $25 is five times K1's
+bar for five times its size. Below it this is not worth a program and a
+key.
+
+### What it can show, worked out now
+
+- If the truth is what the nine events showed, $52 an event with a
+  spread of $43 between events, 24 events give a t near 6 and the test
+  passes nearly always.
+- If it is $35 an event, it passes four times in five. If it is $25, two
+  times in five.
+- If there is nothing, it passes about once in 500.
+- If one event in twenty loses $300, which is 500 contracts caught by a
+  jump of 60¢, the true figure is $35 an event and the test passes one
+  time in three. One such loss among the 24 leaves a mean near $38 and a
+  t near 2.2: no pass.
+
+So a pass would mean something, and one bad jump is enough to deny it,
+which is right for a position that can lose five times its average
+gain in an afternoon.
+
+### What is known against it
+
+- **The size was chosen after the fact.** That is what the test is for.
+- **All of it is reward.** At 500 a side the nine events collected
+  $1,393 by the formula and lost $922 on the orders traded against. No
+  reward has ever been paid to anyone here.
+- **A real order for 500 at the best price is seen by everyone.** A
+  paper one is not. The firms can step in front of it, and somebody who
+  would not bother to take 30 contracts may take 500.
+- **A jump before the report costs five times what it cost K1.**
+  CrowdStrike's 58¢ in three hours, eight days before its report, would
+  be $290 on a full position.
+- **The pool can be cut**, as every sports pool was on 5 December.
+- **A cap.** Under a cap at a tenth of what the account itself trades,
+  the nine events' reward at 500 a side falls from $1,393 to $1,153,
+  because at this size the account does trade. Under a cap at half of
+  it, nothing changes. Described, as before.
+
+### What runs, and until when
+
+The same recorder as K1, on nine requests a second from today. The
+recording job was to stop on 25 January 2027. It now stops by itself on
+1 March 2027, because the events K2 needs will mostly be listed for the
+reports of late January and February. Checks are set for 19 December
+(K1) and 13 January (R2c), and K2 is described at each. To stop the job
+sooner: an empty file `state/us-rewards/STOP`, or "Disable workflow"
+for *us-rewards* and *us-rewards-watchdog* in the Actions tab.
