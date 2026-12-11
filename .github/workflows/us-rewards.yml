@@ -114,28 +114,34 @@ jobs:
           # The recorder of test G1 (docs/13_round_six.md, section 4): the
           # whole book of the gold, silver and coin up-or-down markets every
           # half minute. Read-only as well.
-          (timeout $((mins + 2))m kht us-top --state state/us-top --budget 2 --minutes $((mins - 2)) > us-top.log 2>&1 || true) &
+          (timeout $((mins + 2))m kht us-top --state state/us-top --budget 1 --minutes $((mins - 2)) > us-top.log 2>&1 || true) &
           # The exchange allows twenty requests a second from one address.
           # The recorders of this job may ask nineteen between them:
-          # us-rewards 5, us-top 2, the earnings markets 6, the matches 3,
-          # the ladders 3. In practice they ask about half of that. The
-          # rehearsal above reads a few books a minute beside them.
+          # us-rewards 5, us-top 1, the earnings markets 9, the matches 3,
+          # the ladders 1. In practice they ask about half of that. The
+          # rehearsal above reads a few books a minute beside them. Tests G1,
+          # Q1 and L4 are over (docs/13 and docs/11, section 14), so from
+          # 11 December 2026 their two recorders run on one request a second
+          # each, as a watch, and the earnings markets have what they gave up.
           # The recorder of test K1 (docs/13_round_six.md, section 4c): the
-          # same program on the earnings markets, into its own folder. Six a
-          # second reads 180 books in a half minute. It was three until
+          # same program on the earnings markets, into its own folder. Nine a
+          # second reads 270 books in a half minute. It was three until
           # 27 November 2026: from 26 November there were 108 markets, a
           # round of readings took 37 seconds, and a market was read four
-          # times in five half minutes (docs/13, section 6, that date).
-          (timeout $((mins + 2))m kht us-top --state state/us-kpi --programmes kpic --budget 6 --minutes $((mins - 2)) > us-kpi.log 2>&1 || true) &
+          # times in five half minutes (docs/13, section 6, that date). It
+          # was six until 11 December 2026, when there were 177 markets and
+          # a round took the whole half minute.
+          (timeout $((mins + 2))m kht us-top --state state/us-kpi --programmes kpic --budget 9 --minutes $((mins - 2)) > us-kpi.log 2>&1 || true) &
           # The recorder of test D1 (docs/13_round_six.md, section 4d): each
           # UTR match from a quarter of an hour before its listed start until
           # its market closes, with what the public listing says of the match.
           (timeout $((mins + 2))m kht us-live --state state/us-live --budget 3 --minutes $((mins - 2)) > us-live.log 2>&1 || true) &
           # The recorder of the crypto ladders (docs/11_crypto_us.md, section
           # 12): the brackets, from five and a half hours before they settle,
-          # every two minutes. From 27 November 2026 it is the recorder of
-          # test L4 (docs/11, section 14).
-          (timeout $((mins + 2))m kht us-lasttick --state state/us-ladder --kinds range --follow 19800 --sweep 120 --budget 3 --minutes $((mins - 2)) > us-ladder.log 2>&1 || true) &
+          # every two minutes. From 27 November to 10 December 2026 it was
+          # the recorder of test L4 (docs/11, section 14), which did not
+          # pass. It stays as a watch, on one request a second.
+          (timeout $((mins + 2))m kht us-lasttick --state state/us-ladder --kinds range --follow 19800 --sweep 120 --budget 1 --minutes $((mins - 2)) > us-ladder.log 2>&1 || true) &
           # Their output is only shown when the run ends. Say now whether
           # each is up, so that a fault shows in the log the same evening.
           sleep 15
