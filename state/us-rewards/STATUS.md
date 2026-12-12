@@ -1,23 +1,23 @@
-# Paper orders before games on Polymarket US: run ended 2026-12-12 01:14 UTC
+# Paper orders before games on Polymarket US: run ended 2026-12-12 06:13 UTC
 
 A simulation. No orders are placed and no key is used. What this is for, and the rules: docs/09_sports_rewards.md.
 
-- ran for 298 minutes; 150 rounds of readings; 16,859 order books read; 0 errors
-- games followed in their six hours before the start: 212; with a price to rest at: 173
-- times a resting order would have been traded against: 833
+- ran for 298 minutes; 150 rounds of readings; 21,285 order books read; 0 errors
+- games followed in their six hours before the start: 260; with a price to rest at: 234
+- times a resting order would have been traded against: 516
 
 By reward programme, for orders of 100 contracts on each side. The reward is what the published formula gives, before the $1 minimum; it is not money anyone has been paid.
 
 | Programme | Games | Pool a game | Hours watched | Of them quoted | Share of the score | Reward by formula | Times traded against |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| table_tennis_moneyline_day_of_20261205 | 109 | $1.33 | 258 | 56% | 60% | $19.25 | 76 |
-| utr_moneyline_day_of_20261205 | 47 | $6.00 | 140 | 59% | 34% | $28.40 | 58 |
-| itf_moneyline_dayof_20261205 | 15 | $10.00 | 39 | 100% | 26% | $16.73 | 79 |
-| esports_moneyline_pre_game_20261205 | 12 | $8.00 | 24 | 96% | 14% | $4.30 | 214 |
-| darts_moneyline_day_of_20260924 | 12 | $5.00 | 33 | 94% | 34% | $8.63 | 49 |
-| wcbb_moneyline_day_of_20261206 | 9 | $3.00 | 35 | 88% | 10% | $1.49 | 45 |
-| nhl_regular_moneyline_day_of_20261205 | 4 | $25.00 | 15 | 100% | 0% | $0.10 | 294 |
-| doubles_moneyline_day_of_20261205 | 2 | $8.00 | 2 | 100% | 42% | $1.18 | 4 |
-| atp_wta_moneyline_day_of_20261205 | 2 | $32.00 | 6 | 100% | 1% | $0.51 | 14 |
+| table_tennis_moneyline_day_of_20261205 | 144 | $1.33 | 407 | 69% | 61% | $39.84 | 129 |
+| utr_moneyline_day_of_20261205 | 73 | $6.00 | 187 | 68% | 35% | $44.93 | 125 |
+| itf_moneyline_dayof_20261205 | 20 | $10.00 | 60 | 100% | 26% | $26.63 | 94 |
+| esports_moneyline_pre_game_20261205 | 9 | $8.00 | 17 | 100% | 8% | $1.87 | 84 |
+| atp_wta_moneyline_day_of_20261205 | 7 | $32.00 | 12 | 100% | 2% | $1.18 | 36 |
+| wcbb_moneyline_day_of_20261206 | 4 | $3.00 | 3 | 52% | 9% | $0.08 | 2 |
+| doubles_moneyline_day_of_20261205 | 1 | $8.00 | 4 | 100% | 46% | $2.49 | 2 |
+| nhl_regular_moneyline_day_of_20261205 | 1 | $25.00 | 2 | 100% | 0% | $0.01 | 42 |
+| cricket_moneyline_dayof_20260924 | 1 | $15.00 | 5 | 97% | 7% | $0.79 | 2 |
 
 The judged totals over all runs are in reports/research/usr_summary.txt (scripts/us_rewards_score.py).
