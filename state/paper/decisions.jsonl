@@ -285,3 +285,4 @@
 {"action": "screened", "by_limit": {"event": 1, "theme 'israel'": 6, "theme 'middle-east'": 3, "theme 'ukraine'": 3, "theme 'venezuela'": 3, "total": 35}, "count": 51, "ts": 1796925626.086405}
 {"action": "screened", "by_limit": {"event": 2, "theme 'foreign-policy'": 1, "theme 'israel'": 4, "theme 'middle-east'": 1, "theme 'ukraine'": 4, "theme 'venezuela'": 2, "total": 33}, "count": 47, "ts": 1796979765.0043006}
 {"action": "screened", "by_limit": {"theme 'foreign-policy'": 1, "theme 'israel'": 2, "theme 'middle-east'": 5, "theme 'ukraine'": 2, "theme 'venezuela'": 2, "total": 40}, "count": 52, "ts": 1797043258.718324}
+{"action": "screened", "by_limit": {"event": 1, "theme 'israel'": 3, "theme 'middle-east'": 4, "theme 'ukraine'": 3, "theme 'venezuela'": 2, "total": 39}, "count": 52, "ts": 1797096620.6585143}

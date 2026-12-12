@@ -776,3 +776,4 @@
 {"action": "blocked", "market_id": 694938, "reason": "Will Viking Therapeutics be acquired before 2027? | buy 'No' at 0.975, est. 0.982, edge 0.69c, 20d", "ts": 1797043270.7652447, "why": "theme 'tech' exposure 99.98 above cap 80.00"}
 {"action": "blocked", "market_id": 6072056, "reason": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31? | buy 'No' at 0.964, est. 0.972, edge 0.81c, 24d", "ts": 1797043270.7652447, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 694939, "reason": "Will Ubisoft be acquired before 2027? | buy 'No' at 0.978, est. 0.984, edge 0.65c, 20d", "ts": 1797043270.7652447, "why": "theme 'tech' exposure 99.98 above cap 80.00"}
+{"action": "screened", "by_limit": {"event": 3, "theme 'iran'": 16, "theme 'middle-east'": 2, "theme 'tech'": 18, "theme 'venezuela'": 3, "total": 21}, "count": 63, "ts": 1797096639.5911665}

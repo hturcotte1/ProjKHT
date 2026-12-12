@@ -283,3 +283,4 @@
 {"action": "blocked", "market_id": 7029324, "reason": "Strait of Hormuz traffic returns to normal by January 31, 20 | buy 'No' at 0.969, est. 0.981, edge 1.21c, 52d", "ts": 1796925652.4269369, "why": "total exposure cap"}
 {"action": "screened", "by_limit": {"event": 8, "theme 'big-tech'": 3, "theme 'israel'": 1, "theme 'middle-east'": 3, "theme 'tech'": 16, "theme 'trump'": 13, "theme 'ukraine'": 2, "theme 'ukraine-map'": 4, "total": 22}, "count": 72, "ts": 1796979785.545617}
 {"action": "screened", "by_limit": {"event": 7, "theme 'big-tech'": 2, "theme 'israel'": 2, "theme 'tech'": 15, "theme 'trump'": 12, "theme 'ukraine'": 1, "theme 'ukraine-map'": 3, "total": 24}, "count": 66, "ts": 1797043282.9989}
+{"action": "screened", "by_limit": {"event": 8, "theme 'israel'": 1, "theme 'middle-east'": 1, "theme 'russia'": 3, "theme 'tech'": 14, "theme 'trump'": 9, "theme 'ukraine-map'": 3, "total": 27}, "count": 66, "ts": 1797096643.2147472}
