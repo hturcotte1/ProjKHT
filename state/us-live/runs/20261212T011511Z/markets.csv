@@ -1,0 +1,6 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20261212T011511Z,aec-utr-newrhi-moremi-2026-12-08,utr-newrhi-moremi-2026-12-08,Rhiann Newborn vs. Emily Morgan,1797038111.2,1797033600.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261212T011511Z,aec-utr-jirtom-chodyl-2026-12-11,utr-jirtom-chodyl-2026-12-11,Tomas Jirousek vs. Dylan Chou,1797038111.2,1797027900.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261212T011511Z,aec-utr-bencod-quetom-2026-12-11,utr-bencod-quetom-2026-12-11,Cody Benton vs. Tomas Quesada Perez,1797038111.2,1797036600.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261212T011511Z,aec-utr-chupra-bedaar-2026-12-11,utr-chupra-bedaar-2026-12-11,Prathinav Chunduru vs. Aaron Beduhn,1797038111.2,1797034800.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261212T011511Z,aec-utr-antose-weavin-2026-12-11,utr-antose-weavin-2026-12-11,Samuel Agbesi Osei Antwi vs. Vincent Weaver,1797038111.2,1797036300.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
