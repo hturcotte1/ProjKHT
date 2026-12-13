@@ -808,3 +808,4 @@
 {"action": "blocked", "market_id": 7277632, "reason": "Will the average Ornn B200 rental price in December 2026 be  | buy 'No' at 0.962, est. 0.970, edge 0.82c, 19d", "ts": 1797145521.5282521, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7362304, "reason": "Will the average Ornn H200 rental price in December 2026 be  | buy 'No' at 0.964, est. 0.972, edge 0.81c, 19d", "ts": 1797145521.5282521, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 670058, "reason": "NYSE marketwide circuit breaker before 2027? | buy 'No' at 0.970, est. 0.978, edge 0.75c, 19d", "ts": 1797145521.5282521, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 5, "theme 'iran'": 15, "theme 'middle-east'": 3, "theme 'ukraine-map'": 2, "theme 'venezuela'": 3, "total": 33}, "count": 61, "ts": 1797202196.7639177}
