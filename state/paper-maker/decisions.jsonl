@@ -840,3 +840,4 @@
 {"action": "blocked", "market_id": 670058, "reason": "NYSE marketwide circuit breaker before 2027? | buy 'No' at 0.979, est. 0.985, edge 0.63c, 17d", "ts": 1797321179.014047, "why": "total exposure cap"}
 {"action": "screened", "by_limit": {"event": 6, "theme 'iran'": 13, "theme 'middle-east'": 1, "theme 'ukraine-map'": 1, "theme 'venezuela'": 3, "total": 30}, "count": 54, "ts": 1797391792.6535616}
 {"action": "screened", "by_limit": {"event": 6, "theme 'iran'": 14, "theme 'middle-east'": 2, "theme 'ukraine-map'": 1, "theme 'venezuela'": 3, "total": 31}, "count": 57, "ts": 1797432738.720361}
+{"action": "screened", "by_limit": {"event": 7, "theme 'iran'": 12, "theme 'middle-east'": 7, "theme 'ukraine-map'": 2, "theme 'venezuela'": 3, "total": 27}, "count": 58, "ts": 1797460226.9879546}
