@@ -348,3 +348,4 @@
 {"action": "blocked", "market_id": 2873443, "reason": "Will a Chinese company have one of the top 3 AI models by De | buy 'No' at 0.978, est. 0.987, edge 0.75c, 15d", "ts": 1797475818.2102184, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 6884119, "reason": "Jensen Huang divorce by December 31, 2026? | buy 'No' at 0.975, est. 0.982, edge 0.67c, 15d", "ts": 1797475818.2102184, "why": "total exposure cap"}
 {"action": "screened", "by_limit": {"event": 5, "theme 'israel'": 2, "theme 'middle-east'": 4, "theme 'ukraine'": 1, "theme 'venezuela'": 4, "total": 36}, "count": 52, "ts": 1797498081.7582452}
+{"action": "screened", "by_limit": {"event": 5, "theme 'israel'": 3, "theme 'middle-east'": 3, "theme 'ukraine'": 1, "theme 'venezuela'": 4, "total": 34}, "count": 50, "ts": 1797522455.5516407}
