@@ -872,3 +872,4 @@
 {"action": "blocked", "market_id": 7362306, "reason": "Will the average Ornn H200 rental price in December 2026 be  | buy 'No' at 0.960, est. 0.968, edge 0.83c, 15d", "ts": 1797475830.3280125, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7277466, "reason": "Will the average Ornn B300 rental price in December 2026 be  | buy 'No' at 0.924, est. 0.932, edge 0.77c, 15d", "ts": 1797475830.3280125, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7276617, "reason": "Will the average Ornn H100 rental price in December 2026 be  | buy 'No' at 0.967, est. 0.975, edge 0.78c, 15d", "ts": 1797475830.3280125, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 6, "theme 'iran'": 16, "theme 'middle-east'": 2, "theme 'ukraine-map'": 2, "theme 'venezuela'": 3, "total": 34}, "count": 63, "ts": 1797498090.546343}
