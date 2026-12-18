@@ -157,3 +157,4 @@
 {"action": "screened", "by_limit": {"event": 14, "theme 'ai'": 12}, "count": 26, "ts": 1797550790.006502}
 {"action": "order", "dte": 104.17997677659822, "edge": 0.019037074480956484, "filled": 0.0, "kind": "MAKER", "market_id": 7708962, "order_id": "paper-120", "p_win": 0.9400370744809565, "price": 0.91, "reason": "Trump impeached and removed by March 31, 2027? | buy 'No' at 0.921, est. 0.940, edge 1.90c, 104d", "side": "BUY", "size": 21.97, "status": "OPEN", "ts": 1797550790.006502}
 {"action": "screened", "by_limit": {"event": 14, "theme 'ai'": 3, "theme 'tech'": 10}, "count": 27, "ts": 1797562013.6756454}
+{"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 3, "theme 'nvidia'": 10, "theme 'tech'": 1}, "count": 29, "ts": 1797584445.5382001}
