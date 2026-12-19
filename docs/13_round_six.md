@@ -2382,6 +2382,41 @@ recorder's books in `state/us-kpi`, with a book called tight when the
 best prices are at most three ticks apart and 100 contracts stand
 within three ticks of the best on each side.
 
+*Added at 11:22 UTC, the same day: the two exchanges side by side. No
+rule comes out of it.* Exploration again. After 23 November the obvious
+question was whether Polymarket US follows polymarket.com in general,
+so that the larger crowd's price could be used as a signal. For the
+thirteen single-question earnings markets with a twin there I set
+polymarket.com's quoted price, every five minutes, beside the US book.
+
+- **They are two separate crowds.** Over 23,464 five-minute readings
+  polymarket.com stood 8¢ above the US middle price on average, and the
+  two were 10¢ or more apart 41% of the time, for days on end, with
+  thousands of contracts on the US side. Nobody can trade on both.
+- **The US price does not follow within a day.** Where 100 "yes" could
+  be bought on Polymarket US for 10¢ less than polymarket.com's quote
+  after the fee (30 market-days), the US price a day later was 3.5¢
+  higher, and two events with news are all of that. General Mills stood
+  at 59¢ against 73¢ to 81¢ for four days and did not move. Held to the
+  result those purchases made 17¢, which is the same good season again.
+  Where the US bid stood 10¢ above (10 market-days), selling made
+  nothing in a day and lost 10¢ at the results.
+- **Results that come off schedule are rare.** 26 of polymarket.com's
+  1,664 markets, 1.6%, closed three days or more before their own end
+  date. On Polymarket US that is one or two events a season.
+
+So what happened on 23 November stays a fact and not a rule: a result
+arrives early perhaps once or twice a season, and when it does the US
+book may stand still for hours. It cannot be tested on paper in any
+useful time. It would take a live account and a program that watches for
+it, and both are the user's decision.
+
+How it was done: polymarket.com's public price history in five-minute
+steps for each twin, carried forward for at most an hour; the US side
+from `state/us-kpi`, the price of 100 contracts within three ticks of
+the best; a stretch counts if it lasted ten minutes or more, and the
+first of each market, side and day is taken.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
