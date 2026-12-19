@@ -2397,7 +2397,7 @@ polymarket.com's quoted price, every five minutes, beside the US book.
   be bought on Polymarket US for 10¢ less than polymarket.com's quote
   after the fee (30 market-days), the US price a day later was 3.5¢
   higher, and two events with news are all of that. General Mills stood
-  at 59¢ against 73¢ to 81¢ for four days and did not move. Held to the
+  at 59¢ against 71¢ to 84¢ for most of six days and did not move. Held to the
   result those purchases made 17¢, which is the same good season again.
   Where the US bid stood 10¢ above (10 market-days), selling made
   nothing in a day and lost 10¢ at the results.
