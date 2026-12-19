@@ -291,3 +291,58 @@ reported as a surprise that needs explaining, not as a confirmation.
 
 The gaps seen live in section 2 are real quotes. What this test says is
 that taking them is not known to pay.
+
+## 5. F1, read on 19 December: it clears its bar, on quotes of a contract or two
+
+*Scored at about 10:30 UTC on 19 December 2026 and written at 11:07 UTC.
+F1 was last scored on 18 November, when no purchase was seven days old.
+It was not looked at in between. A paper account: no order was placed.*
+
+`python scripts/us_forward.py --settle`, on 109 cycles of the recorder
+from 11 November to 19 December (a cycle every 7.6 hours, no errors):
+
+| | Purchases | A contract | t, by event |
+|---|---:|---:|---:|
+| Sold on Polymarket US after 1 day | 223 | −3.5¢ | −2.0 |
+| after 3 days | 201 | −1.0¢ | −0.6 |
+| **after 7 days, the score that is judged** | **180** | **+14.3¢** | **6.0** |
+| At the middle of polymarket.com's book after 7 days | 181 | +18.7¢ | 9.2 |
+
+The bar was a positive mean with t ≥ 2.58 on at least 100 purchases.
+**By the letter F1 is confirmed.** Section 4 said that if it passed it
+would be "a surprise that needs explaining, not a confirmation". The
+explanation is short: the bar counts a purchase of one contract like a
+purchase of a hundred, and most of these are one or two contracts.
+
+- **In dollars: $155 in 38 days.** The 180 purchases cost $1,228 and
+  were $155 ahead after a week, 86¢ a purchase. That too is not luck
+  (t of 3.2 with each of the 81 events counting once). It is $4 a day
+  with every gap taken.
+- **Half of them are seed quotes.** 91 of the 180 are markets on who
+  wins a state in the 2028 presidential election, quoted near 50¢ with a
+  median of 1.7 contracts on offer while polymarket.com stood 31¢ away.
+  They made 24¢ a contract and $33 in all. The other 89 made 4¢ a
+  contract (t of 1.3 by event) and $122.
+- **The more there was to buy, the less it made.**
+
+| Paid for the purchase | Purchases | A contract | Made, on what was paid |
+|---|---:|---:|---:|
+| Under $1 | 91 | +15¢ | $38 on $31 |
+| $1 to $5 | 47 | +21¢ | $26 on $80 |
+| $5 to $20 | 20 | +7¢ | $48 on $209 |
+| $20 to $50 | 11 | +4¢ | $29 on $358 |
+| $50, the cap | 11 | +2¢ | $14 on $550 |
+
+- **A day later it is behind.** Sold on Polymarket US after one day or
+  three, the purchase had lost the spread and the fee. The gain comes
+  between the third day and the seventh, as books fill in.
+- **At settlement**: 75 purchases have settled and 65 won, $39 on $552,
+  with a z of 2.0.
+- **How much there is**: 283 new gaps in 38 days, seven a day, worth $8
+  a day at the paper size if every one closed in full.
+
+So the gaps are real and they close towards polymarket.com's price,
+which section 4 could not show from the price history. And they are
+dust. Where $20 or more could be bought the gain was 3¢ a contract on
+22 purchases, $43 on $908, with a t of 1.5. Nothing here is worth a
+program and a key. F1 keeps being scored as description.

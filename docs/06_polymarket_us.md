@@ -486,6 +486,18 @@ the best price up to $50, pay the fee, hold to settlement. It is confirmed
 if its mean return is positive with z ≥ 2.58, each event one bet, on at
 least 300 purchases. At the pace of section 7 that is most of a year away.
 
+*F2, read on 19 December 2026 (scored at about 10:30 UTC, written at
+11:07 UTC): not confirmed.* The recorder made 834 such purchases in 221
+events over 38 days. 325 have settled and 9 of them lost. The mean
+return is +1.16%, with a z of 1.04 by event. They cost 96¢ on average
+with the fee, so a "No" had to win 96 times in 100, and these won 97. In
+dollars the 325 lost $20 on $8,722, because the nine that lost were
+larger than most. That is the count the rule asked for, read once, and
+it is not enough; the 509 purchases still open are scored as description
+from here on
+(`python scripts/us_forward.py --settle`,
+`reports/research/us_forward_output.txt`).
+
 The same recorder also captures something that could be judged much sooner,
 which is the subject of `docs/07_two_venues.md`.
 

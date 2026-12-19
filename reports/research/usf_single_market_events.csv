@@ -1,269 +1,635 @@
 slug,program,pool,snapshots,thin_side_first,thin_side_last,thin_side_max,generous_first,generous_last,market
 cpausp-gold-updown-1d-2026-11-12-2315z,metals_gold_updown_1d_20261110,1000.0,4,40.68,900.43,961.13,386.13,0.0,Gold Up or Down Daily: Gold Up or Down Daily
-cpausp-gold-updown-1d-2026-11-17-2315z,metals_gold_updown_1d_20261110,1000.0,1,149.12,149.12,149.12,203.63,203.63,Gold Up or Down Daily: Gold Up or Down Daily
-cpagsp-silver-updown-1d-2026-11-17-2315z,metals_silver_updown_1d_20261110,750.0,1,120.21,120.21,120.21,173.99,173.99,Silver Up or Down Daily: Silver Up or Down Daily
+cpausp-gold-updown-1d-2026-11-23-2315z,metals_gold_updown_1d_20261110,1000.0,2,120.33,5291.24,5291.24,231.12,11.91,Gold Up or Down Daily: Gold Up or Down Daily
+cpausp-gold-updown-1d-2026-11-17-2315z,metals_gold_updown_1d_20261110,1000.0,4,149.12,0.0,4798.31,203.63,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+cpagsp-silver-updown-1d-2026-11-30-2315z,metals_silver_updown_1d_20261110,750.0,1,100.61,100.61,100.61,197.41,197.41,Silver Up or Down Daily: Silver Up or Down Daily
+cpagsp-silver-updown-1d-2026-11-17-2315z,metals_silver_updown_1d_20261110,750.0,4,120.21,0.0,3765.0,173.99,0.0,Silver Up or Down Daily: Silver Up or Down Daily
 cpagsp-silver-updown-1d-2026-11-12-2315z,metals_silver_updown_1d_20261110,750.0,4,176.54,0.0,630.35,171.06,0.0,Silver Up or Down Daily: Silver Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-15-2315z,metals_silver_updown_1d_20261110,750.0,2,124.72,4503.66,4503.66,169.23,12.18,Silver Up or Down Daily: Silver Up or Down Daily
 cpagsp-silver-updown-1d-2026-11-11-2315z,metals_silver_updown_1d_20261110,750.0,2,270.94,1.0,270.94,138.08,0.0,Silver Up or Down Daily: Silver Up or Down Daily
-kpic-wsm-q3eps-2026-11-19-above-2pt20,kpic_20261116,250.0,4,213.31,1405.7,1405.7,66.22,10.38,Will Williams-Sonoma (WSM) beat Q3 FY2026 quarterly earnings?: GAAP EPS Above $2.20
-kpic-tgt-q3eps-2026-11-18-above-2pt08,kpic_20261116,250.0,4,267.67,541.18,541.18,65.7,33.48,Will Target (TGT) beat Q3 FY2026 quarterly earnings?: Non-GAAP EPS Above $2.08
+cpwtif-wti-updown-1d-2026-12-03-2315z,energy_wti_up_down_1d_20261121,500.0,2,258.96,12764.0,12764.0,71.42,3.86,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-16-2315z,energy_wti_up_down_1d_20261121,500.0,3,294.96,0.0,643.3,66.46,0.0,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpngf-natgas-updown-1d-2026-11-22-2315z,energy_natgas_up_down_1d_20261121,250.0,2,117.26,1340.99,1340.99,66.46,11.44,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+kpic-wsm-q3eps-2026-11-19-above-2pt20,kpic_20261116,250.0,8,213.31,1742.75,1742.75,66.22,11.73,Will Williams-Sonoma (WSM) beat Q3 FY2026 quarterly earnings?: GAAP EPS Above $2.20
+kpic-tgt-q3eps-2026-11-18-above-2pt08,kpic_20261116,250.0,5,267.67,3.0,541.18,65.7,0.0,Will Target (TGT) beat Q3 FY2026 quarterly earnings?: Non-GAAP EPS Above $2.08
+kpic-crwd-q3eps-2026-12-01-above-0pt32,kpic_20261116,250.0,31,283.8,3442.94,24162.61,62.8,3.64,Will CrowdStrike (CRWD) beat Q3 FY2027 quarterly earnings?: Non-GAAP EPS Above $0.32
 kpic-wmt-q3uscomp-2026-11-19-2pt5-4pct,kpic_20261116,250.0,2,316.7,491.23,491.23,60.0,40.29,Walmart Q3 FY2027 U.S. Comparable Sales Growth (Ex-Fuel)?: 2.5%-4%
 kpic-tgt-q3comp-2026-11-18-3-5pct,kpic_20261116,250.0,2,316.7,183.34,316.7,60.0,71.38,Target Q3 FY2026 Comparable Sales Growth?: 3%-5%
+cpagsp-silver-updown-1d-2026-11-19-2315z,metals_silver_updown_1d_20261110,750.0,3,710.09,273.93,800.41,58.32,106.42,Silver Up or Down Daily: Silver Up or Down Daily
+cpwtif-wti-updown-1d-2026-11-22-2315z,energy_wti_up_down_1d_20261121,500.0,2,780.23,2403.0,2403.0,56.8,13.9,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpausp-gold-updown-1d-2026-11-22-2315z,metals_gold_updown_1d_20261110,1000.0,2,945.52,4303.04,4303.04,52.32,15.47,Gold Up or Down Daily: Gold Up or Down Daily
 kpic-wmt-q3usecom-2026-11-19-21-25pct,kpic_20261116,250.0,2,306.96,0.01,306.96,47.14,0.0,Walmart Q3 FY2027 U.S. eCommerce Sales Growth?: 21%-25%
-kpic-intu-q1oerev-2026-11-19-above-2pt50b,kpic_20261116,250.0,1,424.92,424.92,424.92,42.58,42.58,Intuit Q1 FY2027 Online Ecosystem Revenue? (Excluding Mailchimp): Above $2.50 Billion
-kpic-wmt-q3eps-2026-11-19-above-0pt64,kpic_20261116,250.0,4,342.44,196.47,587.74,40.46,0.0,Will Walmart (WMT) beat Q3 FY2027 quarterly earnings?: Non-GAAP EPS Above $0.64
-kpic-wsm-q3comp-2026-11-19-5pt75-6pt25pct,kpic_20261116,250.0,3,479.95,462.0,631.13,38.64,32.07,Williams-Sonoma Q3 FY2026 Comparable Brand Revenue Growth?: 5.75%-6.25%
+kpic-nvda-q4eps-2027-02-24-above-2pt94,kpic_20261215,100.0,57,269.81,4884.13,18715.51,44.94,1.12,Will NVIDIA (NVDA) beat Q4 FY2027 quarterly earnings?: Non-GAAP EPS Above $2.94
+cpausp-gold-updown-1d-2026-12-08-2315z,metals_gold_updown_1d_20261110,1000.0,2,1125.9,5786.55,5786.55,43.51,14.29,Gold Up or Down Daily: Gold Up or Down Daily
+kpic-intu-q1oerev-2026-11-19-above-2pt50b,kpic_20261116,250.0,4,424.92,1.16,500.0,42.58,0.0,Intuit Q1 FY2027 Online Ecosystem Revenue? (Excluding Mailchimp): Above $2.50 Billion
+kpic-wmt-q3eps-2026-11-19-above-0pt64,kpic_20261116,250.0,8,342.44,1764.66,1764.66,40.46,12.87,Will Walmart (WMT) beat Q3 FY2027 quarterly earnings?: Non-GAAP EPS Above $0.64
+cpagsp-silver-updown-1d-2026-11-18-2315z,metals_silver_updown_1d_20261110,750.0,3,1254.07,0.0,1821.81,39.79,0.0,Silver Up or Down Daily: Silver Up or Down Daily
+cpwtif-wti-updown-1d-2026-11-23-2315z,energy_wti_up_down_1d_20261121,500.0,2,911.0,1111.15,1111.15,38.76,24.58,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+kpic-wsm-q3comp-2026-11-19-5pt75-6pt25pct,kpic_20261116,250.0,5,479.95,1150.61,1150.61,38.64,18.81,Williams-Sonoma Q3 FY2026 Comparable Brand Revenue Growth?: 5.75%-6.25%
+cpausp-gold-updown-1d-2026-12-10-2315z,metals_gold_updown_1d_20261110,1000.0,1,1319.47,1319.47,1319.47,36.99,36.99,Gold Up or Down Daily: Gold Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-10-2315z,metals_silver_updown_1d_20261110,750.0,1,1085.48,1085.48,1085.48,33.96,33.96,Silver Up or Down Daily: Silver Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-02-2315z,energy_wti_up_down_1d_20261121,500.0,1,976.4,976.4,976.4,31.29,31.29,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpausp-gold-updown-1d-2026-12-09-2315z,metals_gold_updown_1d_20261110,1000.0,2,1651.62,10769.27,10769.27,30.55,6.55,Gold Up or Down Daily: Gold Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-10-2315z,energy_wti_up_down_1d_20261121,500.0,1,838.73,838.73,838.73,30.13,30.13,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpwtif-wti-updown-1d-2026-11-29-2315z,energy_wti_up_down_1d_20261121,500.0,2,1063.3,514.92,1063.3,29.56,44.54,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpausp-gold-updown-1d-2026-11-29-2315z,metals_gold_updown_1d_20261110,1000.0,2,2101.34,1339.5,2101.34,29.2,51.26,Gold Up or Down Daily: Gold Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-13-2315z,energy_natgas_up_down_1d_20261121,250.0,1,401.31,401.31,401.31,28.26,28.26,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-09-2315z,energy_wti_up_down_1d_20261121,500.0,2,948.08,2295.7,2295.7,27.78,17.4,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-02-2315z,metals_silver_updown_1d_20261110,750.0,1,1757.09,1757.09,1757.09,27.5,27.5,Silver Up or Down Daily: Silver Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-17-2315z,metals_silver_updown_1d_20261110,750.0,4,1418.71,3296.58,5310.9,27.15,13.42,Silver Up or Down Daily: Silver Up or Down Daily
+cpausp-gold-updown-1d-2026-12-03-2315z,metals_gold_updown_1d_20261110,1000.0,2,2074.03,4386.11,4386.11,27.1,13.4,Gold Up or Down Daily: Gold Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-14-2315z,metals_silver_updown_1d_20261110,750.0,1,1418.54,1418.54,1418.54,26.98,26.98,Silver Up or Down Daily: Silver Up or Down Daily
 cpagsp-silver-updown-1d-2026-11-16-2315z,metals_silver_updown_1d_20261110,750.0,3,1751.46,0.0,3001.0,25.67,0.0,Silver Up or Down Daily: Silver Up or Down Daily
-bpchc-congress-impchrmv-hegseth-2027-03-31,politics_mid_20261109,75.0,26,151.84,211.33,387.98,24.56,13.2,"Pete Hegseth Impeached and Convicted?: By March 31, 2027"
+kpic-dks-q3comp-2026-11-24-2-3pct,kpic_20261116,250.0,1,755.78,755.78,755.78,24.56,24.56,DICK'S Sporting Goods Q3 FY2026 DICK'S Business Comparable Sales Growth?: 2%-3%
+bpchc-congress-impchrmv-hegseth-2027-03-31,politics_10_20261208-1,10.0,108,151.84,0.01,4672.17,24.56,0.0,"Pete Hegseth Impeached and Convicted?: By March 31, 2027"
+cpausp-gold-updown-1d-2026-11-19-2315z,metals_gold_updown_1d_20261110,1000.0,3,2603.0,0.0,2603.0,24.41,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+cpausp-gold-updown-1d-2026-11-24-2315z,metals_gold_updown_1d_20261110,1000.0,3,2997.54,139.11,2997.54,24.34,218.91,Gold Up or Down Daily: Gold Up or Down Daily
 cpausp-gold-updown-1d-2026-11-16-2315z,metals_gold_updown_1d_20261110,1000.0,3,3022.12,1.0,5001.0,24.21,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-13-2315z,energy_wti_up_down_1d_20261121,500.0,1,1145.77,1145.77,1145.77,23.41,23.41,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
 cpausp-gold-updown-1d-2026-11-15-2315z,metals_gold_updown_1d_20261110,1000.0,3,3014.6,0.0,4003.3,22.69,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+kpic-adi-q4eps-2026-11-24-above-3pt92,kpic_20261116,250.0,10,646.88,6757.0,6757.0,22.62,2.29,Will Analog Devices (ADI) beat Q4 FY2026 quarterly earnings?: Non-GAAP EPS Above $3.92
 apdc-jenhua-nvda-ceo-2026-12-31,finance_20261109,50.0,3,56.64,23.71,56.64,22.09,21.77,"Jensen Huang Announced Out as NVIDIA CEO?: By December 31, 2026"
+kpic-dks-q3eps-2026-11-24-above-1pt42,kpic_20261116,250.0,11,853.14,612.58,4450.04,22.03,18.09,Will DICK'S Sporting Goods (DKS) beat Q3 FY2026 quarterly earnings?: Non-GAAP EPS Above $1.42
+spotrc-spotify-1songus-2026-12-11-rocaro,culture_low_20260924_v2,40.0,5,6.99,0.19,6.99,19.86,0.0,Spotify #1 Song (US) Week of December 11?: Rockin' Around The Christmas Tree - Brenda Lee
+kpic-mrvl-q3eps-2026-12-01-above-1pt11,kpic_20261116,250.0,31,764.05,5.04,5137.58,19.81,0.0,Will Marvell (MRVL) beat Q3 FY2027 quarterly earnings?: Non-GAAP EPS Above $1.11
 cpagsp-silver-updown-1d-2026-11-15-2315z,metals_silver_updown_1d_20261110,750.0,3,3009.61,0.0,3009.61,19.29,0.0,Silver Up or Down Daily: Silver Up or Down Daily
-apdc-petehegseth-2026-12-31,politics_mid_20261109,75.0,26,112.43,762.98,4289.32,18.13,4.51,"Pete Hegseth Announced Out as Secretary of War?: By December 31, 2026"
-kpic-intu-q1eps-2026-11-19-above-2pt46,kpic_20261116,250.0,4,1085.21,4504.44,4504.44,15.22,4.0,Will Intuit (INTU) beat Q1 FY2027 quarterly earnings?: Non-GAAP EPS Above $2.46
+cpagsp-silver-updown-1d-2026-11-22-2315z,metals_silver_updown_1d_20261110,750.0,2,2619.63,3428.45,3428.45,19.15,12.73,Silver Up or Down Daily: Silver Up or Down Daily
+cpausp-gold-updown-1d-2026-11-18-2315z,metals_gold_updown_1d_20261110,1000.0,3,3756.41,0.0,3756.41,19.12,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+cpagsp-silver-updown-1d-2026-11-23-2315z,metals_silver_updown_1d_20261110,750.0,2,2283.0,0.0,2283.0,19.05,0.0,Silver Up or Down Daily: Silver Up or Down Daily
+kpic-dell-q3eps-2026-11-24-above-6pt71,kpic_20261116,250.0,11,1144.47,647.22,2138.09,18.74,22.11,Will Dell Technologies (DELL) beat Q3 FY2027 quarterly earnings?: Non-GAAP EPS Above $6.71
+cpagsp-silver-updown-1d-2026-11-29-2315z,metals_silver_updown_1d_20261110,750.0,2,2935.07,5725.06,5725.06,18.58,9.78,Silver Up or Down Daily: Silver Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-06-2315z,metals_silver_updown_1d_20261110,750.0,2,2303.58,3938.99,3938.99,18.19,14.11,Silver Up or Down Daily: Silver Up or Down Daily
+cpwtif-wti-updown-1d-2026-11-24-2315z,energy_wti_up_down_1d_20261121,500.0,3,1650.02,0.0,2413.0,18.17,0.0,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+apdc-petehegseth-2026-12-31,politics_600_20261207,600.0,98,112.43,34891.26,46073.43,18.13,1.45,"Pete Hegseth Announced Out as Secretary of War?: By December 31, 2026"
+cpwtif-wti-updown-1d-2026-12-06-2315z,energy_wti_up_down_1d_20261121,500.0,2,2303.09,1582.8,2303.09,17.98,22.55,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-01-2315z,energy_wti_up_down_1d_20261121,500.0,1,2510.1,2510.1,2510.1,17.41,17.41,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+kpic-okta-q3eps-2026-12-01-above-0pt95,kpic_20261116,250.0,31,982.99,1173.51,16653.48,16.99,16.54,Will Okta (OKTA) beat Q3 FY2027 quarterly earnings?: Non-GAAP EPS Above $0.95
+cpausp-gold-updown-1d-2026-12-01-2315z,metals_gold_updown_1d_20261110,1000.0,1,3773.18,3773.18,3773.18,16.89,16.89,Gold Up or Down Daily: Gold Up or Down Daily
+cpwtif-wti-updown-1d-2026-11-30-2315z,energy_wti_up_down_1d_20261121,500.0,1,3000.0,3000.0,3000.0,16.13,16.13,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-08-2315z,energy_natgas_up_down_1d_20261121,250.0,2,1506.29,496.81,1506.29,15.52,23.1,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+kpic-intu-q1eps-2026-11-19-above-2pt46,kpic_20261116,250.0,10,1085.21,716.48,4611.58,15.22,28.82,Will Intuit (INTU) beat Q1 FY2027 quarterly earnings?: Non-GAAP EPS Above $2.46
+cpwtif-wti-updown-1d-2026-12-17-2315z,energy_wti_up_down_1d_20261121,500.0,4,2039.79,1034.0,3068.0,15.03,26.5,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+kpic-orcl-q2eps-2026-12-14-above-1pt93,kpic_20261116,250.0,8,1466.86,2323.47,2542.48,14.88,9.76,Will Oracle (ORCL) beat Q2 FY2027 quarterly earnings?: Non-GAAP EPS Above $1.93
+cpwtif-wti-updown-1d-2026-12-08-2315z,energy_wti_up_down_1d_20261121,500.0,2,2099.87,6559.1,6559.1,14.47,7.48,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-07-2315z,metals_silver_updown_1d_20261110,750.0,2,3698.03,3915.0,3915.0,14.01,16.06,Silver Up or Down Daily: Silver Up or Down Daily
+cpngf-natgas-updown-1d-2026-11-23-2315z,energy_natgas_up_down_1d_20261121,250.0,2,1155.32,1306.27,1306.27,13.83,10.55,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-07-2315z,energy_wti_up_down_1d_20261121,500.0,2,2796.99,3625.0,3625.0,13.82,11.6,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+parc-trmpapprv-wk-2026-12-04-gt38pt4,politics_trump_approval_weekly_20261019,30.0,1,0.11,0.11,0.11,13.21,13.21,Trump's Approval Rating on Dec 4?: Above 38.4
+cpagsp-silver-updown-1d-2026-12-13-2315z,metals_silver_updown_1d_20261110,750.0,1,5953.61,5953.61,5953.61,12.2,12.2,Silver Up or Down Daily: Silver Up or Down Daily
 cpausp-gold-updown-1d-2026-11-11-2315z,metals_gold_updown_1d_20261110,1000.0,1,6503.0,6503.0,6503.0,12.13,12.13,Gold Up or Down Daily: Gold Up or Down Daily
-pic-congress-impeach-hegseth-2026-12-31,politics_mid_20261109,75.0,26,438.5,9957.12,9965.37,10.82,0.46,"Pete Hegseth Impeached?: By December 31, 2026"
-pvwc-usse-ks-lea-2026-11-03-rep,politics_low_20261031,20.0,22,5.5,7.52,7.52,9.3,8.86,Kansas Senate Election: Leavenworth County Winner: Roger Marshall (R)
-pvwc-usse-mi-mac-2026-11-03-dem,politics_low_20261031,20.0,3,9.31,11.62,11.62,9.15,8.96,Michigan Senate Election: Macomb County Winner: Abdul El-Sayed (D)
+cpngf-natgas-updown-1d-2026-12-01-2315z,energy_natgas_up_down_1d_20261121,250.0,1,1185.34,1185.34,1185.34,12.01,12.01,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-14-2315z,energy_natgas_up_down_1d_20261121,250.0,1,1282.16,1282.16,1282.16,11.91,11.91,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpausp-gold-updown-1d-2026-12-06-2315z,metals_gold_updown_1d_20261110,1000.0,2,6027.13,5449.7,6027.13,11.89,17.07,Gold Up or Down Daily: Gold Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-08-2315z,metals_silver_updown_1d_20261110,750.0,2,3636.0,1086.83,3636.0,11.72,34.14,Silver Up or Down Daily: Silver Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-17-2315z,energy_natgas_up_down_1d_20261121,250.0,4,1353.61,0.0,2852.11,11.56,0.0,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpausp-gold-updown-1d-2026-12-15-2315z,metals_gold_updown_1d_20261110,1000.0,2,5548.37,6359.39,6359.39,11.45,12.91,Gold Up or Down Daily: Gold Up or Down Daily
+cpausp-gold-updown-1d-2026-12-02-2315z,metals_gold_updown_1d_20261110,1000.0,1,7128.49,7128.49,7128.49,10.99,10.99,Gold Up or Down Daily: Gold Up or Down Daily
+kpic-gis-q2eps-2026-12-17-above-0pt95,kpic_20261116,250.0,12,1990.65,675.39,5705.06,10.89,22.96,Will General Mills (GIS) beat Q2 FY2027 quarterly earnings?: Non-GAAP EPS Above $0.95
+cpausp-gold-updown-1d-2026-12-07-2315z,metals_gold_updown_1d_20261110,1000.0,2,6202.0,438.07,6202.0,10.86,100.8,Gold Up or Down Daily: Gold Up or Down Daily
+pic-congress-impeach-hegseth-2026-12-31,politics_60_20261207,60.0,95,438.5,52864.54,60919.94,10.82,0.07,"Pete Hegseth Impeached?: By December 31, 2026"
+cpngf-natgas-updown-1d-2026-12-09-2315z,energy_natgas_up_down_1d_20261121,250.0,2,1395.9,0.0,1395.9,10.7,0.0,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-03-2315z,metals_silver_updown_1d_20261110,750.0,2,4500.4,2548.86,4500.4,10.63,15.96,Silver Up or Down Daily: Silver Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-15-2315z,energy_natgas_up_down_1d_20261121,250.0,2,1758.0,0.05,1758.0,10.6,0.0,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpagsp-silver-updown-1d-2026-11-26-2315z,metals_silver_updown_1d_20261110,750.0,3,4850.45,100.82,4850.45,10.53,0.0,Silver Up or Down Daily: Silver Up or Down Daily
+cpausp-gold-updown-1d-2026-11-26-2315z,metals_gold_updown_1d_20261110,1000.0,3,7400.78,2765.82,7400.78,10.17,28.74,Gold Up or Down Daily: Gold Up or Down Daily
+kpic-ctas-q2eps-2026-12-17-above-1pt39,kpic_20261116,250.0,12,1997.93,0.0,4127.05,9.92,0.0,Will Cintas (CTAS) beat Q2 FY2027 quarterly earnings?: GAAP EPS Above $1.39
+cpagsp-silver-updown-1d-2026-12-09-2315z,metals_silver_updown_1d_20261110,750.0,2,5951.86,7093.1,7093.1,9.82,7.0,Silver Up or Down Daily: Silver Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-02-2315z,energy_natgas_up_down_1d_20261121,250.0,1,2500.0,2500.0,2500.0,9.61,9.61,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+pvwc-usp-nd-2028-11-07-dem,presidential_2028_state_winners_20261028,25.0,1,33.68,33.68,33.68,9.47,9.47,2028 Presidential Election: North Dakota Winner: Democratic Party
+cpngf-natgas-updown-1d-2026-11-24-2315z,energy_natgas_up_down_1d_20261121,250.0,3,1773.71,381.17,1773.71,9.46,34.36,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-01-2315z,metals_silver_updown_1d_20261110,750.0,1,7193.22,7193.22,7193.22,9.37,9.37,Silver Up or Down Daily: Silver Up or Down Daily
+pvwc-usse-ks-lea-2026-11-03-rep,politics_low_20261031,20.0,26,5.5,0.01,7.52,9.3,0.0,Kansas Senate Election: Leavenworth County Winner: Roger Marshall (R)
+cpngf-natgas-updown-1d-2026-11-30-2315z,energy_natgas_up_down_1d_20261121,250.0,1,2600.0,2600.0,2600.0,9.23,9.23,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+pvwc-usse-mi-mac-2026-11-03-dem,politics_low_20261031,20.0,12,9.31,5.0,11.62,9.15,0.0,Michigan Senate Election: Macomb County Winner: Abdul El-Sayed (D)
+cpausp-gold-updown-1d-2026-12-17-2315z,metals_gold_updown_1d_20261110,1000.0,4,7424.29,0.0,9600.0,9.12,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-14-2315z,energy_wti_up_down_1d_20261121,500.0,1,4690.0,4690.0,4690.0,9.12,9.12,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
 kpic-nvda-q3eps-2026-11-17-above-2pt53,kpic_20261116,250.0,11,2437.5,535.02,2437.5,9.05,30.92,Will NVIDIA (NVDA) beat Q3 FY2027 quarterly earnings?: Non-GAAP EPS Above $2.53
+cpngf-natgas-updown-1d-2026-12-16-2315z,energy_natgas_up_down_1d_20261121,250.0,2,2073.0,4413.42,4413.42,9.01,5.51,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpwtif-wti-updown-1d-2026-12-15-2315z,energy_wti_up_down_1d_20261121,500.0,2,4007.0,3699.9,4007.0,8.84,12.98,WTI Crude Up or Down Daily: WTI Crude Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-10-2315z,energy_natgas_up_down_1d_20261121,250.0,1,1873.36,1873.36,1873.36,8.79,8.79,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-06-2315z,energy_natgas_up_down_1d_20261121,250.0,2,1988.0,843.0,1988.0,8.58,16.73,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpngf-natgas-updown-1d-2026-11-29-2315z,energy_natgas_up_down_1d_20261121,250.0,2,2600.0,1758.0,2600.0,8.5,10.47,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+kpic-mu-q1eps-2026-12-17-above-39pt37,kpic_20261116,250.0,50,2491.01,0.2,11621.2,8.41,0.0,Will Micron (MU) beat Q1 FY2027 quarterly earnings?: Non-GAAP EPS Above $39.37
+cpausp-gold-updown-1d-2026-12-16-2315z,metals_gold_updown_1d_20261110,1000.0,3,8487.55,0.0,8487.55,7.73,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+cpagsp-silver-updown-1d-2026-11-24-2315z,metals_silver_updown_1d_20261110,750.0,3,8992.93,157.1,8992.93,7.71,177.83,Silver Up or Down Daily: Silver Up or Down Daily
 cpoc-ussec-la-ms-fl-2026-11-03-rla-dms-rfl,politics_low_20261031,20.0,3,2.1,1.1,2.1,7.6,9.38,"Senate Combo: Louisiana, Mississippi, Florida: Reps LA & FL, Dems MS"
-rxcpc-usrxcpi-fall-2027-yes,macro_strategic_20261012,50.0,26,441.63,5287.06,5287.06,6.51,0.84,Will Prescription Drug Prices Fall in 2027?: Yes
-apdc-kashpatel-2026-12-31,politics_low_20261031,20.0,26,239.47,587.62,888.07,5.31,2.71,"Kash Patel Announced Out as FBI Director?: By December 31, 2026"
-aaagaspc-usdsl-highc-20261029-20261231-gt7pt4000,diesel_day_week_month_20261110,15.0,1,265.25,265.25,265.25,3.81,3.81,: Above $7.4000
-aaagaspc-usdsl-datec-20261029-20261231-gt7pt2000,diesel_day_week_month_20261110,15.0,1,275.37,275.37,275.37,3.57,3.57,: Above $7.2000
-snapc-ussnap-40m-2027-12-31-gte40m,macro_strategic_20261012,50.0,26,1117.93,849.59,2900.41,2.98,4.94,Will SNAP Participation Reach 40M Before 2028?: 40M
-stsc-bab-el-mandeb-clsd-2026-12-31,geopolitics_20260924,15.0,26,273.8,147.64,1001.09,2.82,3.11,"Bab el-Mandeb Strait Effectively Closed?: By December 31, 2026"
-rahec-usrealwage-v-infl-2026-yes,macro_strategic_20261012,50.0,26,1624.24,11041.2,13930.51,2.64,0.35,Will Wages Beat Inflation in 2026?: Yes
-stsc-hormuz-zero-2026-12-31-eq0,hormuz_zero_20261116,3.26,15,22.54,18.9,26.63,2.33,2.61,Strait of Hormuz Traffic Hits Zero By Dec. 31?: 0 Ship Transits on Any Day
-stsc-bab-el-mandeb-zero-2026-12-31-eq0,mandeb_zero_20261116,3.26,15,14.65,29.7,31.19,2.09,1.68,Bab el-Mandeb Strait Traffic Hits Zero By Dec. 31?: 0 Ship Transits on Any Day
-aaagaspc-usdsl-datec-20261029-20261231-gt4pt4000,diesel_day_week_month_20261110,15.0,3,506.86,502.52,1009.62,1.92,1.93,: Above $4.4000
-cbpac-usfed-hike2-2026-12-31-hike,macro_high_20260924,75.0,26,3332.89,9472.39,9472.39,1.8,0.55,Another Fed Rate Hike in 2026?: Hike
-unmbc-usunion-rise-2027-yes,macro_strategic_20261012,50.0,26,1819.52,2027.98,2027.98,1.72,1.54,Will Union Membership Rise in 2027?: Yes
-iarc-netanyahu-2026-12-31,politics_low_20261031,20.0,26,872.22,458.68,2085.4,1.52,1.82,"Netanyahu Arrested?: By December 31, 2026"
-apdc-alito-2026-12-31,politics_mid_20261109,75.0,26,3522.39,14753.77,20923.16,1.18,0.36,"Samuel Alito Announced Out as SCOTUS Justice?: By December 31, 2026"
-aaagaspc-usdsl-datec-20261029-20261231-gt4pt6000,diesel_day_week_month_20261110,15.0,2,1052.08,502.52,1052.08,1.18,1.93,: Above $4.6000
-aaagaspc-usdsl-datec-20261029-20261231-gt4pt0000,diesel_day_week_month_20261110,15.0,5,1013.21,1004.74,1013.21,1.14,1.16,: Above $4.0000
-aaagaspc-usdsl-datec-20261029-20261231-gt4pt2000,diesel_day_week_month_20261110,15.0,3,1013.21,502.44,1013.21,1.08,2.06,: Above $4.2000
+stsc-bab-el-mandeb-week-2026-11-29-ge165,mandeb_weekly_20261116,17.43,3,0.14,0.13,0.14,7.45,6.9,Traffic through the Bab el-Mandeb Strait next week?: 165+ Ships
+cpausp-gold-updown-1d-2026-12-14-2315z,metals_gold_updown_1d_20261110,1000.0,1,11907.97,11907.97,11907.97,7.38,7.38,Gold Up or Down Daily: Gold Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-03-2315z,energy_natgas_up_down_1d_20261121,250.0,2,3019.52,5647.68,5647.68,7.14,4.14,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+cpngf-natgas-updown-1d-2026-12-07-2315z,energy_natgas_up_down_1d_20261121,250.0,2,2430.0,2501.0,2501.0,7.03,9.53,Natural Gas Up or Down Daily: Natural Gas Up or Down Daily
+aaagaspc-usgas-highw-2026-11-22-gt3pt9800,macro_low_20260924,15.0,2,10.44,5.0,10.44,6.79,0.0,How High Will US Gas Prices Get This Week?: Above $3.9800
+rxcpc-usrxcpi-fall-2027-yes,macro_10_20261215,10.0,108,441.63,900.02,5287.06,6.51,0.87,Will Prescription Drug Prices Fall in 2027?: Yes
+cpausp-gold-updown-1d-2026-12-13-2315z,metals_gold_updown_1d_20261110,1000.0,1,14108.1,14108.1,14108.1,6.06,6.06,Gold Up or Down Daily: Gold Up or Down Daily
+cpagsp-silver-updown-1d-2026-12-16-2315z,metals_silver_updown_1d_20261110,750.0,3,10073.34,0.0,10073.34,5.78,0.0,Silver Up or Down Daily: Silver Up or Down Daily
+urc-mxunemp-november-2026-12-24-gt3pt2pct,macro_series_international_20261215,10.0,7,17.24,166.05,166.05,5.66,2.94,Mexico November Unemployment Rate: Above 3.2%
+apdc-kashpatel-2026-12-31,politics_20_20261207,20.0,108,239.47,1067.92,3606.24,5.31,0.93,"Kash Patel Announced Out as FBI Director?: By December 31, 2026"
+nocc-navsec-huncao-2026-12-31,politics_20_20261207,20.0,43,300.56,11136.78,11936.58,4.79,0.13,"Hung Cao Confirmed as Secretary of the Navy?: By December 31, 2026"
+apdc-kimpow-nvda-vp-2026-12-31,finance_200_20261215,200.0,41,1736.96,13242.96,13242.96,4.2,1.15,"Kimberly Powell Announced Out as NVIDIA VP of Healthcare?: By December 31, 2026"
+aaagaspc-usdsl-highc-20261029-20261231-gt7pt4000,diesel_day_week_month_20261110,15.0,75,265.25,1013.22,1394.22,3.81,1.01,: Above $7.4000
+aaagaspc-usdsl-datec-20261029-20261231-gt7pt2000,diesel_day_week_month_20261110,15.0,75,275.37,604.27,1024.28,3.57,1.43,: Above $7.2000
+stsc-suez-week-2026-11-22-ge280,suez_weekly_20261116,7.62,2,0.0,0.0,0.0,3.16,2.51,Traffic through the Suez Canal next week?: 280+ Ships
+paccc-usho-general-2028-11-07-dem,politics_10_20261208-1,10.0,5,91.26,43.5,201.1,3.02,0.0,2028 U.S. House Election Winner: Democratic Party
+aaagaspc-usdsl-highc-20261029-20261231-gt7pt8000,diesel_day_week_month_20261110,15.0,73,326.0,1012.37,1393.96,3.01,1.04,: Above $7.8000
+snapc-ussnap-40m-2027-12-31-gte40m,macro_10_20261215,10.0,108,1117.93,0.74,6682.97,2.98,0.0,Will SNAP Participation Reach 40M Before 2028?: 40M
+stsc-bab-el-mandeb-clsd-2026-12-31,geopolitics_20260924,15.0,34,273.8,50.13,1001.09,2.82,5.08,"Bab el-Mandeb Strait Effectively Closed?: By December 31, 2026"
+aaagaspc-usdsl-highc-20261029-20261231-gt7pt2000,diesel_day_week_month_20261110,15.0,75,393.18,1013.44,1013.44,2.77,1.01,: Above $7.2000
+rahec-usrealwage-v-infl-2026-yes,macro_10_20261215,10.0,108,1624.24,1476.4,25523.84,2.64,0.51,Will Wages Beat Inflation in 2026?: Yes
+iarc-jenhua-arrested-2026-12-31,finance_nvda_jenhua_20261112,200.0,26,4506.3,18550.43,21137.52,2.41,0.98,"Jensen Huang Arrested?: By December 31, 2026"
+aaagaspc-usdsl-lowc-20261029-20261231-lt4pt3000,diesel_day_week_month_20261110,15.0,75,500.0,717.94,1271.49,2.38,1.13,: Below $4.3000
+pvwc-usse-mi-sag-2026-11-03-rep,politics_low_20261031,20.0,2,18.81,18.81,18.81,2.35,2.35,Michigan Senate Election: Saginaw County Winner: Mike Rogers (R)
+stsc-hormuz-zero-2026-12-31-eq0,hormuz_zero_20261116,3.26,56,22.54,5.37,33.97,2.33,3.01,Strait of Hormuz Traffic Hits Zero By Dec. 31?: 0 Ship Transits on Any Day
+aaagaspc-usdsl-lowc-20261029-20261231-lt4pt1000,diesel_day_week_month_20261110,15.0,75,486.0,764.41,1106.94,2.24,1.13,: Below $4.1000
+aaagaspc-usdsl-highc-20261029-20261231-gt7pt0000,diesel_day_week_month_20261110,15.0,74,477.0,1013.44,1013.44,2.24,1.01,: Above $7.0000
+aaagaspc-usdsl-datec-20261029-20261231-gt7pt0000,diesel_day_week_month_20261110,15.0,75,500.0,607.15,1026.04,2.19,1.4,: Above $7.0000
+aaagaspc-usdsl-lowc-20261029-20261231-lt4pt7000,diesel_day_week_month_20261110,15.0,74,530.0,62.83,636.59,2.18,5.13,: Below $4.7000
+aaagaspc-usdsl-lowc-20261029-20261231-lt4pt5000,diesel_day_week_month_20261110,15.0,73,603.0,306.52,1008.62,2.09,2.92,: Below $4.5000
+stsc-bab-el-mandeb-zero-2026-12-31-eq0,mandeb_zero_20261116,3.26,97,14.65,234.76,280.64,2.09,0.53,Bab el-Mandeb Strait Traffic Hits Zero By Dec. 31?: 0 Ship Transits on Any Day
+ewc-ussupct-wi-2027-04-06-lynbru,politics_5_20261208,5.0,1,61.12,61.12,61.12,2.04,2.04,2027 Wisconsin Supreme Court Election Winner: Lyndsey Brunette
+aaagaspc-usdsl-datec-20261029-20261231-gt6pt8000,diesel_day_week_month_20261110,15.0,75,644.0,605.42,1024.29,1.96,1.4,: Above $6.8000
+aaagaspc-usdsl-highc-20261029-20261231-gt9pt0000,diesel_day_week_month_20261110,15.0,75,500.0,0.0,1033.8,1.93,0.0,: Above $9.0000
+aaagaspc-usdsl-highc-20261029-20261231-gt8pt6000,diesel_day_week_month_20261110,15.0,75,500.0,1013.22,1394.22,1.93,1.01,: Above $8.6000
+aaagaspc-usdsl-highc-20261029-20261231-gt8pt4000,diesel_day_week_month_20261110,15.0,74,500.0,0.0,1265.24,1.93,0.0,: Above $8.4000
+aaagaspc-usdsl-highc-20261029-20261231-gt8pt2000,diesel_day_week_month_20261110,15.0,74,500.0,1013.61,1394.56,1.93,1.01,: Above $8.2000
+aaagaspc-usdsl-datec-20261029-20261231-gt4pt4000,diesel_day_week_month_20261110,15.0,80,506.86,1209.82,1209.82,1.92,0.88,: Above $4.4000
+cbpac-usfed-hike2-2026-12-31-hike,macro_high_20260924,75.0,85,3332.89,6867.87,41370.62,1.8,0.75,Another Fed Rate Hike in 2026?: Hike
+unmbc-usunion-rise-2027-yes,macro_5_20261215,5.0,108,1819.52,1626.19,4608.78,1.72,0.27,Will Union Membership Rise in 2027?: Yes
+aaagaspc-usdsl-highc-20261029-20261231-gt8pt8000,diesel_day_week_month_20261110,15.0,75,624.0,0.0,1033.79,1.72,0.0,: Above $8.8000
+iarc-netanyahu-2026-12-31,politics_10_20261208-1,10.0,108,872.22,526.35,3380.63,1.52,1.11,"Netanyahu Arrested?: By December 31, 2026"
+aaagaspc-usdsl-lowc-20261029-20261231-lt3pt9000,diesel_day_week_month_20261110,15.0,74,800.0,762.88,1175.13,1.52,1.23,: Below $3.9000
+aaagaspc-usdsl-lowc-20261029-20261231-lt3pt7000,diesel_day_week_month_20261110,15.0,74,836.0,763.06,1200.52,1.48,1.23,: Below $3.7000
+aaagaspc-usdsl-datec-20261029-20261231-gt7pt4000,diesel_day_week_month_20261110,15.0,75,1000.0,604.29,1039.97,1.36,1.43,: Above $7.4000
+apdc-alito-2026-12-31,politics_40_20261207,40.0,108,3522.39,0.0,86667.45,1.18,0.0,"Samuel Alito Announced Out as SCOTUS Justice?: By December 31, 2026"
+aaagaspc-usdsl-datec-20261029-20261231-gt4pt6000,diesel_day_week_month_20261110,15.0,76,1052.08,657.82,1052.08,1.18,1.22,: Above $4.6000
+aaagaspc-usdsl-datec-20261029-20261231-gt4pt0000,diesel_day_week_month_20261110,15.0,81,1013.21,608.08,1024.32,1.14,1.43,: Above $4.0000
+apdc-seaduf-sectrans-2026-12-31,politics_5_20261208,5.0,22,213.71,236.68,363.93,1.09,0.82,"Sean Duffy Announced Out as Secretary of Transportation?: By December 31, 2026"
+aaagaspc-usdsl-datec-20261029-20261231-gt4pt2000,diesel_day_week_month_20261110,15.0,78,1013.21,1207.66,1207.66,1.08,0.94,: Above $4.2000
+pvwc-usp-ca-2028-11-07-rep,politics_5_20261208,5.0,1,400.0,400.0,400.0,0.9,0.9,2028 Presidential Election: California Winner: Republican Party
+aaagaspc-usgas-loww-2026-11-22-lt3pt6800,macro_low_20260924,15.0,2,755.94,152.89,755.94,0.88,0.88,How Low Will US Gas Prices Get This Week?: Below $3.6800
 stsc-hormuz-normal-2026-12-31,politics_high_20261031,225.0,18,14110.22,110339.95,111623.55,0.87,0.19,"Strait of Hormuz Traffic Returns to Normal?: By December 31, 2026"
 scc-senate-demst-2026-11-03-gte55,politics_low_20261031,20.0,6,57.7,0.12,57.7,0.8,8.05,2026 Midterms: Democratic Senate Seats?: 55+
-lawec-cryptoleg-2026-12-31,politics_low_20261031,20.0,26,2810.01,5311.32,15844.92,0.48,0.24,"Crypto Market Structure Legislation Becomes Law?: By December 31, 2026"
-apdc-jerpowgov-2026-12-31,politics_mid_20261109,75.0,26,12095.37,13404.65,13404.65,0.42,0.35,"Jerome Powell Announced Out as Fed Governor?: By December 31, 2026"
-apdc-elonmusk-tsla-ceo-2026-12-31,finance_20261112,50.0,26,11166.83,15769.15,19788.68,0.35,0.22,"Elon Musk Announced Out As Tesla CEO?: By December 31, 2026"
-opdc-liscook-fedgov-2026-12-31,politics_low_20261031,20.0,26,4207.54,6667.82,6820.89,0.29,0.24,"Lisa Cook Officially Out as Fed Governor?: By December 31, 2026"
-pic-congress-trump-2026-12-31,politics_low_20261031,20.0,26,4130.83,9632.1,27351.03,0.26,0.13,"Trump Impeached?: By December 31, 2026"
-cbpac-usfed-2026-cut,macro_high_20260924,75.0,26,15606.1,29869.31,41161.84,0.25,0.14,Fed Rate Cut in 2026?: Cut
-mowc-nato-us-12-31-2026,politics_mid_20261109,75.0,26,18053.55,11278.9,31907.28,0.23,0.37,"US Withdraws From NATO?: By December 31, 2026"
-apdc-andburpm-2026-12-31,politics_low_20261031,20.0,26,6241.27,8531.32,8531.32,0.21,0.18,"Andy Burnham Announced Out as UK PM?: By December 31, 2026"
-aimrc-chinese-arena-ovrall-1-2026-12-31,technology_20260924,50.0,26,14524.85,14537.22,34544.88,0.21,0.34,"Chinese AI Model Ranked #1?: By December 31, 2026"
-apdc-altman-openai-ceo-2026-12-31,finance_20261112,50.0,26,33281.15,19646.56,33690.45,0.13,0.18,"Sam Altman Announced Out As OpenAI CEO?: By December 31, 2026"
-pintc-meet-put-zel-2026-12-31,politics_low_20261031,20.0,26,12909.0,9333.0,18600.0,0.11,0.12,"Putin Meets With Zelenskyy?: By December 31, 2026"
-apdc-daramo-anthceo-2026-12-31,finance_20261112,50.0,26,44028.37,299.04,49093.12,0.1,6.36,"Dario Amodei Announced Out as Anthropic CEO?: By December 31, 2026"
-cbpac-fed-gt25bps-2026-12-31,macro_low_20260924,15.0,26,10732.69,0.0,10732.69,0.1,0.01,"Fed Rate Cut Greater Than 25bps?: By December 31, 2026"
-usgcc-aliens-12-31-2026,culture_high_20260924,75.0,26,70843.0,12318.0,70843.0,0.06,0.34,"US Confirms That Aliens Exist?: December 31, 2026"
-lawec-saveact-2026-12-31,politics_mid_20261109,75.0,26,140840.45,8215.13,145820.64,0.05,0.49,"Save Act Becomes Law?: By December 31, 2026"
-vmc-ushrmov-fl-17-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,FL-17 House Election Margin of Victory: Republican 20-25%
-ushsscc-ushrsc-mn-2026-11-03-4,politics_t4_coverage_20261103,2.0,2,0.01,0.01,0.01,0.0,0.0,How Many House Seats Will The Democrats Win In Minnesota?: 4
-ushsscc-ushrsc-sc-2026-11-03-gte3,politics_t4_coverage_20261103,2.0,2,0.0,1.0,1.0,0.0,0.0,How Many House Seats Will The Democrats Win In South Carolina?: 3+
-ushsscc-ushrsc-co-2026-11-03-gte7,politics_t4_coverage_20261103,2.0,12,13.0,0.0,13.0,0.0,0.0,How Many House Seats Will The Democrats Win In Colorado?: 7+
+dccc-measles-us-2026-12-31-gt7500,science_20260924,10.0,52,17.54,168.15,993.34,0.56,1.8,US Measles Cases in 2026?: Above 7500
+lawec-cryptoleg-2026-12-31,politics_10_20261208-1,10.0,108,2810.01,4886.34,63548.92,0.48,0.13,"Crypto Market Structure Legislation Becomes Law?: By December 31, 2026"
+apdc-jerpowgov-2026-12-31,politics_60_20261207,60.0,108,12095.37,13364.2,37914.43,0.42,0.23,"Jerome Powell Announced Out as Fed Governor?: By December 31, 2026"
+apdc-elonmusk-tsla-ceo-2026-12-31,finance_20261112,50.0,69,11166.83,25673.25,46795.48,0.35,0.17,"Elon Musk Announced Out As Tesla CEO?: By December 31, 2026"
+opdc-liscook-fedgov-2026-12-31,politics_10_20261208-1,10.0,108,4207.54,0.0,27037.79,0.29,0.0,"Lisa Cook Officially Out as Fed Governor?: By December 31, 2026"
+pic-congress-trump-2026-12-31,politics_60_20261207,60.0,94,4130.83,0.0,27351.03,0.26,0.0,"Trump Impeached?: By December 31, 2026"
+cbpac-usfed-2026-cut,macro_5_20261215,5.0,108,15606.1,0.0,166711.27,0.25,0.0,Fed Rate Cut in 2026?: Cut
+mowc-nato-us-12-31-2026,politics_10_20261208-1,10.0,108,18053.55,0.0,40218.57,0.23,0.0,"US Withdraws From NATO?: By December 31, 2026"
+apdc-andburpm-2026-12-31,politics_5_20261208,5.0,108,6241.27,5995.71,10545.28,0.21,0.06,"Andy Burnham Announced Out as UK PM?: By December 31, 2026"
+aimrc-chinese-arena-ovrall-1-2026-12-31,tech_5_20261215,5.0,108,14524.85,0.0,53015.11,0.21,0.0,"Chinese AI Model Ranked #1?: By December 31, 2026"
+apdc-altman-openai-ceo-2026-12-31,finance_20261112,50.0,87,33281.15,0.05,56462.16,0.13,49.98,"Sam Altman Announced Out As OpenAI CEO?: By December 31, 2026"
+pintc-meet-put-zel-2026-12-31,politics_10_20261208-1,10.0,108,12909.0,0.0,18600.0,0.11,0.0,"Putin Meets With Zelenskyy?: By December 31, 2026"
+apdc-daramo-anthceo-2026-12-31,finance_5_20261215,5.0,108,44028.37,0.0,61661.6,0.1,0.0,"Dario Amodei Announced Out as Anthropic CEO?: By December 31, 2026"
+cbpac-fed-gt25bps-2026-12-31,macro_5_20261215,5.0,108,10732.69,0.0,10732.69,0.1,0.0,"Fed Rate Cut Greater Than 25bps?: By December 31, 2026"
+usgcc-aliens-12-31-2026,culture_high_20260924,75.0,72,70843.0,0.0,185334.0,0.06,0.1,"US Confirms That Aliens Exist?: December 31, 2026"
+lawec-saveact-2026-12-31,politics_10_20261208-1,10.0,108,140840.45,0.0,145820.64,0.05,0.0,"Save Act Becomes Law?: By December 31, 2026"
+tc-temp-mdwhigh-2026-11-28-gte49lt50f,climate_20260924,185.0,1,0.0,0.0,0.0,0.02,0.02,Highest temperature in Chicago on November 28?: 49 to 50
+tc-temp-sfohigh-2026-11-30-gte60lt61f,climate_20260924,185.0,3,4.0,2.0,4.0,0.0,0.0,Highest temperature in San Francisco on November 30?: 60 to 61
+tc-temp-sfohigh-2026-11-28-gte62lt63f,climate_20260924,185.0,1,16.0,16.0,16.0,0.0,0.0,Highest temperature in San Francisco on November 28?: 62 to 63
+tc-temp-sfohigh-2026-11-24-gte59lt60f,climate_20260924,185.0,1,13.0,13.0,13.0,0.0,0.0,Highest temperature in San Francisco on November 24?: 59 to 60
+tc-temp-sfohigh-2026-11-23-gte55lt56f,climate_20260924,185.0,4,13.0,13.0,13.0,0.0,0.0,Highest temperature in San Francisco on November 23?: 55 to 56
+tc-temp-sfohigh-2026-12-11-gte51lt52f,climate_20260924,185.0,1,1.0,1.0,1.0,0.0,0.0,Highest temperature in San Francisco on December 11?: 51 to 52
+tc-temp-sfohigh-2026-12-18-gte60lt61f,climate_20260924,185.0,2,8.0,6.0,8.0,0.0,0.0,Highest temperature in San Francisco on December 18?: 60 to 61
+tenyc-10yr-day-12-18-2026-gte4pt95,macro_series_treasury_yields_20261215,20.0,1,0.01,0.01,0.01,0.0,0.0,10-YR Treasury Yield on December 18?: 4.95% or Higher
+twoyc-2yr-hi-mth-12-2026-gte4pt95,macro_series_treasury_yields_20261215,20.0,2,0.02,0.01,0.02,0.0,0.0,How High Will 2-YR Treasury Yield Go in December?: 4.95% or Higher
+urc-jpunemp-november-2026-12-25-gt2pt3pct,macro_series_international_20261215,10.0,4,0.21,0.21,0.21,0.0,0.0,Japan November Unemployment Rate: Above 2.3%
+usbmpcst-usbm-ak-rcv-2026-11-03-pass,politics_t4_coverage_20261103,2.0,4,0.62,0.62,0.62,0.0,0.0,Alaska Ranked Choice Voting Repeal Referendum: Passes?
+usgcc-encryptionhearing-01-31-2027,politics_5_20261208,5.0,2,0.01,0.01,0.01,0.0,0.0,"Congress Holds AI or Quantum Encryption Hearing?: By January 31, 2027"
+usgcc-encryptionhearing-02-28-2027,politics_5_20261208,5.0,2,0.01,0.01,0.01,0.0,0.0,"Congress Holds AI or Quantum Encryption Hearing?: By February 28, 2027"
+usgcc-encryptionhearing-03-31-2027,politics_5_20261208,5.0,1,0.01,0.01,0.01,0.0,0.0,"Congress Holds AI or Quantum Encryption Hearing?: By March 31, 2027"
 usgovcc-26mid-rep-2026-11-03-20-21,politics_mid_20261109,75.0,11,5.0,5.0,10.0,0.0,0.0,How Many Republican Governors After the Midterms?: 20-21
-vmc-ushrmov-ia-04-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,2,1.4,1.0,1.4,0.0,0.0,IA-04 House Election Margin of Victory: Republican 15-20%
-vmc-ushrmov-fl-18-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,1,0.31,0.31,0.31,0.0,0.0,FL-18 House Election Margin of Victory: Republican 15-20%
-vmc-ushrmov-fl-22-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,1,0.81,0.81,0.81,0.0,0.0,FL-22 House Election Margin of Victory: Democrat 12%+
-vmc-ushrmov-fl-23-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,23,0.01,0.01,0.01,0.0,0.0,FL-23 House Election Margin of Victory: Democrat 35%+
+ushsscc-ushrsc-co-2026-11-03-gte7,politics_t4_coverage_20261103,2.0,12,13.0,0.0,13.0,0.0,0.0,How Many House Seats Will The Democrats Win In Colorado?: 7+
+ushsscc-ushrsc-mn-2026-11-03-4,politics_t4_coverage_20261103,2.0,16,0.01,0.0,0.01,0.0,0.0,How Many House Seats Will The Democrats Win In Minnesota?: 4
+ushsscc-ushrsc-mn-2026-11-03-5,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,How Many House Seats Will The Democrats Win In Minnesota?: 5
+tc-temp-sfohigh-2026-12-20-gte60lt61f,climate_20260924,185.0,3,6.0,6.0,6.0,0.0,0.0,Highest temperature in San Francisco on December 20?: 60 to 61
+tc-temp-miahigh-2026-11-30-gte81lt82f,climate_20260924,185.0,1,8.0,8.0,8.0,0.0,0.0,Highest temperature in Miami on November 30?: 81 to 82
+tc-temp-miahigh-2026-12-17-gte74lt75f,climate_20260924,185.0,1,10.0,10.0,10.0,0.0,0.0,Highest temperature in Miami on December 17?: 74 to 75
+tc-temp-miahigh-2026-12-18-gte76lt77f,climate_20260924,185.0,2,4.0,4.0,4.0,0.0,0.0,Highest temperature in Miami on December 18?: 76 to 77
+tc-temp-miahigh-2026-12-20-gte75lt76f,climate_20260924,185.0,2,6.0,6.0,6.0,0.0,0.0,Highest temperature in Miami on December 20?: 75 to 76
+tc-temp-nychigh-2026-11-14-gte44lt45f,climate_20260924,185.0,1,0.5,0.5,0.5,0.0,0.0,Highest temperature in NYC on November 14?: 44 to 45
+tc-temp-nychigh-2026-11-15-gte49lt50f,climate_20260924,185.0,3,2.07,0.45,2.07,0.0,0.0,Highest temperature in NYC on November 15?: 49 to 50
+tc-temp-nychigh-2026-11-16-gte51lt52f,climate_20260924,185.0,3,5.0,5.0,5.52,0.0,0.0,Highest temperature in NYC on November 16?: 51 to 52
+tc-temp-nychigh-2026-11-17-gte56lt57f,climate_20260924,185.0,3,5.41,148.0,148.0,0.0,0.0,Highest temperature in NYC on November 17?: 56 to 57
+tc-temp-nychigh-2026-11-18-gte60lt61f,climate_20260924,185.0,2,5.4,5.4,5.4,0.0,0.0,Highest temperature in NYC on November 18?: 60 to 61
+tc-temp-nychigh-2026-11-19-gte63lt64f,climate_20260924,185.0,3,5.43,5.43,5.43,0.0,0.0,Highest temperature in NYC on November 19?: 63 to 64
+tc-temp-nychigh-2026-11-20-gte64lt65f,climate_20260924,185.0,1,5.43,5.43,5.43,0.0,0.0,Highest temperature in NYC on November 20?: 64 to 65
+tc-temp-nychigh-2026-11-20-gte66lt67f,climate_20260924,185.0,1,5.43,5.43,5.43,0.0,0.0,Highest temperature in NYC on November 20?: 66 to 67
+tc-temp-nychigh-2026-11-23-gte64lt65f,climate_20260924,185.0,3,5.52,5.0,5.52,0.0,0.0,Highest temperature in NYC on November 23?: 64 to 65
+tc-temp-nychigh-2026-12-20-gte42lt43f,climate_20260924,185.0,4,0.5,5.47,5.47,0.0,0.0,Highest temperature in NYC on December 20?: 42 to 43
+tc-temp-nychigh-2026-11-26-gte55lt56f,climate_20260924,185.0,1,5.43,5.43,5.43,0.0,0.0,Highest temperature in NYC on November 26?: 55 to 56
+tc-temp-nychigh-2026-11-27-gte59lt60f,climate_20260924,185.0,3,0.43,1.43,1.43,0.0,0.0,Highest temperature in NYC on November 27?: 59 to 60
+tc-temp-nychigh-2026-11-28-lt52f,climate_20260924,185.0,3,0.47,0.47,0.47,0.0,0.0,Highest temperature in NYC on November 28?: 51 or below
+tc-temp-nychigh-2026-11-29-gte52lt53f,climate_20260924,185.0,1,0.41,0.41,0.41,0.0,0.0,Highest temperature in NYC on November 29?: 52 to 53
+tc-temp-nychigh-2026-11-29-gte54lt55f,climate_20260924,185.0,1,2.47,2.47,2.47,0.0,0.0,Highest temperature in NYC on November 29?: 54 to 55
+tc-temp-nychigh-2026-11-30-gte58lt59f,climate_20260924,185.0,3,2.43,1.3,2.43,0.0,0.0,Highest temperature in NYC on November 30?: 58 to 59
+tc-temp-nychigh-2026-12-11-gte49lt50f,climate_20260924,185.0,2,0.5,0.5,0.5,0.0,0.0,Highest temperature in NYC on December 11?: 49 to 50
+tc-temp-nychigh-2026-12-14-gte63lt64f,climate_20260924,185.0,2,0.41,0.41,0.41,0.0,0.0,Highest temperature in NYC on December 14?: 63 to 64
+tc-temp-nychigh-2026-12-15-gte65lt66f,climate_20260924,185.0,1,0.41,0.41,0.41,0.0,0.0,Highest temperature in NYC on December 15?: 65 to 66
+tc-temp-nychigh-2026-12-18-gte46lt47f,climate_20260924,185.0,2,0.52,6.5,6.5,0.0,0.0,Highest temperature in NYC on December 18?: 46 to 47
+ushsscc-ushrsc-sc-2026-11-03-gte3,politics_t4_coverage_20261103,2.0,2,0.0,1.0,1.0,0.0,0.0,How Many House Seats Will The Democrats Win In South Carolina?: 3+
+tc-temp-sfohigh-2026-11-12-gte71lt72f,climate_20260924,185.0,1,11.0,11.0,11.0,0.0,0.0,Highest temperature in San Francisco on November 12?: 71 to 72
+tc-temp-sfohigh-2026-11-20-gte56lt57f,climate_20260924,185.0,1,13.0,13.0,13.0,0.0,0.0,Highest temperature in San Francisco on November 20?: 56 to 57
+tc-temp-sfohigh-2026-11-21-gte54lt55f,climate_20260924,185.0,1,0.0,0.0,0.0,0.0,0.0,Highest temperature in San Francisco on November 21?: 54 to 55
+tc-temp-nychigh-2026-11-24-gte48lt49f,climate_20260924,185.0,3,5.47,9.43,9.43,0.0,0.0,Highest temperature in NYC on November 24?: 48 to 49
+vmc-ushrmov-ca-21-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,CA-21 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-ca-22-2026-11-03-d12-15,politics_t4_coverage_20261103,2.0,1,0.05,0.05,0.05,0.0,0.0,CA-22 House Election Margin of Victory: Democrat 12-15%
+vmc-ushrmov-ca-23-2026-11-03-dwin,politics_t4_coverage_20261103,2.0,3,1.0,1.0,1.0,0.0,0.0,CA-23 House Election Margin of Victory: Democrat Wins
+vmc-ushrmov-ca-24-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,9,0.81,0.81,0.81,0.0,0.0,CA-24 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-fl-06-2026-11-03-rgte35,politics_t4_coverage_20261103,2.0,24,0.01,0.01,0.01,0.0,0.0,FL-06 House Election Margin of Victory: Republican 35%+
+vmc-ushrmov-de-al-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,3,0.01,0.01,0.01,0.0,0.0,DE-AL House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-ct-05-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,3,0.0,1.4,1.4,0.0,0.0,CT-05 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-ct-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,CT-04 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-ct-01-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,30,0.01,0.01,0.01,0.0,0.0,CT-01 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-co-04-2026-11-03-d3-6,politics_t4_coverage_20261103,2.0,23,0.01,0.01,0.01,0.0,0.0,CO-04 House Election Margin of Victory: Democrat 3-6%
+vmc-ushrmov-co-04-2026-11-03-d0-3,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,CO-04 House Election Margin of Victory: Democrat 0-3%
+vmc-ushrmov-co-03-2026-11-03-rgte12,politics_t4_coverage_20261103,2.0,4,1.32,0.94,1.32,0.0,0.0,CO-03 House Election Margin of Victory: Republican 12%+
+vmc-ushrmov-az-09-2026-11-03-r10-15,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,AZ-09 House Election Margin of Victory: Republican 10-15%
+vmc-ushrmov-ca-52-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,31,0.01,0.01,1.01,0.0,0.0,CA-52 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-ca-26-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,4,0.06,0.06,0.06,0.0,0.0,CA-26 House Election Margin of Victory: Democrat 30-35%
+vmc-ushrmov-ca-52-2026-11-03-d15-20,politics_t4_coverage_20261103,2.0,1,0.08,0.08,0.08,0.0,0.0,CA-52 House Election Margin of Victory: Democrat 15-20%
+vmc-ushrmov-ca-48-2026-11-03-dgte21,politics_t4_coverage_20261103,2.0,1,1.2,1.2,1.2,0.0,0.0,CA-48 House Election Margin of Victory: Democrat 21%+
+vmc-ushrmov-ca-47-2026-11-03-rwin,politics_t4_coverage_20261103,2.0,4,0.0,0.0,0.0,0.0,0.0,CA-47 House Election Margin of Victory: Republican Wins
+vmc-ushrmov-ca-26-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,1,0.11,0.11,0.11,0.0,0.0,CA-26 House Election Margin of Victory: Democrat 35%+
+vmc-ushrmov-ca-28-2026-11-03-d15-20,politics_t4_coverage_20261103,2.0,1,0.49,0.49,0.49,0.0,0.0,CA-28 House Election Margin of Victory: Democrat 15-20%
+vmc-ushrmov-ca-45-2026-11-03-dgte25,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,CA-45 House Election Margin of Victory: Democrat 25%+
+vmc-ushrmov-ca-35-2026-11-03-d0-5,politics_t4_coverage_20261103,2.0,6,0.06,0.06,0.06,0.0,0.0,CA-35 House Election Margin of Victory: Democrat 0-5%
+vmc-ushrmov-ca-36-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,CA-36 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-ca-45-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,2,0.06,0.06,0.06,0.0,0.0,CA-45 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-ca-45-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,4,0.06,0.06,0.06,0.0,0.0,CA-45 House Election Margin of Victory: Democrat 5-10%
+vmc-ushrmov-co-02-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,1,1.16,1.16,1.16,0.0,0.0,CO-02 House Election Margin of Victory: Democrat 55-60%
+ushsscc-ushrsc-tn-2026-11-03-0,politics_t4_coverage_20261103,2.0,4,0.0,0.0,0.0,0.0,0.0,How Many House Seats Will The Democrats Win In Tennessee?: 0
+ushsscc-ushrsc-tn-2026-11-03-1,politics_t4_coverage_20261103,2.0,7,78.72,0.0,78.72,0.0,0.0,How Many House Seats Will The Democrats Win In Tennessee?: 1
+vmc-ushrmov-al-02-2026-11-03-dgte5,politics_t4_coverage_20261103,2.0,2,1.0,0.0,1.0,0.0,0.0,AL-02 House Election Margin of Victory: Democrat 5%+
+vmc-ushrmov-al-03-2026-11-03-r45-50,politics_t4_coverage_20261103,2.0,14,0.12,0.12,0.12,0.0,0.0,AL-03 House Election Margin of Victory: Republican 45-50%
+vmc-ushrmov-az-04-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,AZ-04 House Election Margin of Victory: Democrat 10-15%
+vmc-ushrmov-az-04-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,AZ-04 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-az-07-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,AZ-07 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-az-08-2026-11-03-r6-9,politics_t4_coverage_20261103,2.0,31,0.01,0.01,0.01,0.0,0.0,AZ-08 House Election Margin of Victory: Republican 6-9%
 vmc-ushrmov-ga-03-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,GA-03 House Election Margin of Victory (First Round): Republican 15-20%
+vmc-ushrmov-fl-23-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,23,0.01,0.01,0.01,0.0,0.0,FL-23 House Election Margin of Victory: Democrat 35%+
+vmc-ushrmov-fl-22-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,1,0.81,0.81,0.81,0.0,0.0,FL-22 House Election Margin of Victory: Democrat 12%+
+vmc-ushrmov-fl-18-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,1,0.31,0.31,0.31,0.0,0.0,FL-18 House Election Margin of Victory: Republican 15-20%
+vmc-ushrmov-ca-18-2026-11-03-dgte45,politics_t4_coverage_20261103,2.0,3,1.0,0.0,1.0,0.0,0.0,CA-18 House Election Margin of Victory: Democrat 45%+
+vmc-ushrmov-fl-14-2026-11-03-d6-9,politics_t4_coverage_20261103,2.0,1,0.9,0.9,0.9,0.0,0.0,FL-14 House Election Margin of Victory: Democrat 6-9%
+vmc-ushrmov-fl-12-2026-11-03-rgte25,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,FL-12 House Election Margin of Victory: Republican 25%+
+vmc-ushrmov-fl-08-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,FL-08 House Election Margin of Victory: Republican 30%+
+vmc-ushrmov-ca-06-2026-11-03-rgte5,politics_t4_coverage_20261103,2.0,1,0.06,0.06,0.06,0.0,0.0,CA-06 House Election Margin of Victory: Republican 5%+
+vmc-ushrmov-ca-08-2026-11-03-d15-25,politics_t4_coverage_20261103,2.0,2,1.0,0.83,1.0,0.0,0.0,CA-08 House Election Margin of Victory: Democrat 15-25%
+vmc-ushrmov-ca-10-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,CA-10 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-ca-15-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,1,0.01,0.01,0.01,0.0,0.0,CA-15 House Election Margin of Victory: Democrat 55-60%
+vmc-ushrmov-ca-16-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,8,0.3,0.3,0.3,0.0,0.0,CA-16 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-ca-16-2026-11-03-dgte65,politics_t4_coverage_20261103,2.0,1,0.83,0.83,0.83,0.0,0.0,CA-16 House Election Margin of Victory: Democrat 65%+
+vmc-ushrmov-ca-17-2026-11-03-d0-20,politics_t4_coverage_20261103,2.0,8,0.07,0.07,0.07,0.0,0.0,CA-17 House Election Margin of Victory: Democrat 0-20%
+vmc-ushrmov-ca-17-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,1,0.07,0.07,0.07,0.0,0.0,CA-17 House Election Margin of Victory: Democrat 30-35%
+vmc-ushrmov-ca-17-2026-11-03-dgte60,politics_t4_coverage_20261103,2.0,58,2.67,2.67,2.67,0.0,0.0,CA-17 House Election Margin of Victory: Democrat 60%+
+vmc-ushrmov-fl-17-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,FL-17 House Election Margin of Victory: Republican 20-25%
+vmc-ushrmov-oh-07-2026-11-03-d0-3,politics_t4_coverage_20261103,2.0,31,0.01,0.01,0.01,0.0,0.0,OH-07 House Election Margin of Victory: Democrat 0-3%
+vmc-ushrmov-oh-08-2026-11-03-r5-10,politics_t4_coverage_20261103,2.0,4,2.8,2.0,2.8,0.0,0.0,OH-08 House Election Margin of Victory: Republican 5-10%
+vmc-ushrmov-oh-09-2026-11-03-d6-9,politics_t4_coverage_20261103,2.0,4,1.4,1.0,1.4,0.0,0.0,OH-09 House Election Margin of Victory: Democrat 6-9%
+vmc-ushrmov-oh-09-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,4,0.03,0.0,0.03,0.0,0.0,OH-09 House Election Margin of Victory: Democrat 12%+
+vmc-ushrmov-oh-10-2026-11-03-dgte3,politics_t4_coverage_20261103,2.0,48,5.0,4.53,5.0,0.0,0.0,OH-10 House Election Margin of Victory: Democrat 3%+
+vmc-ushrmov-oh-11-2026-11-03-d45-50,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,OH-11 House Election Margin of Victory: Democrat 45-50%
+vmc-ushrmov-oh-11-2026-11-03-d65-70,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,OH-11 House Election Margin of Victory: Democrat 65-70%
+vmc-ushrmov-oh-11-2026-11-03-d70-75,politics_t4_coverage_20261103,2.0,2,1.0,0.0,1.0,0.0,0.0,OH-11 House Election Margin of Victory: Democrat 70-75%
+vmc-ushrmov-or-01-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,5.0,5.0,5.0,0.0,0.0,OR-01 House Election Margin of Victory: Democrat 40-45%
+tc-temp-miahigh-2026-11-30-gte85lt86f,climate_20260924,185.0,1,0.5,0.5,0.5,0.0,0.0,Highest temperature in Miami on November 30?: 85 to 86
+vmc-ushrmov-or-03-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,9,2.0,2.0,2.0,0.0,0.0,OR-03 House Election Margin of Victory: Democrat 50-55%
+vmc-ushrmov-or-04-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,4,0.0,0.0,0.0,0.0,0.0,OR-04 House Election Margin of Victory: Democrat 5-10%
+vmc-ushrmov-or-05-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,13,1.0,1.0,1.0,0.0,0.0,OR-05 House Election Margin of Victory: Democrat 10-15%
+vmc-ushrmov-or-06-2026-11-03-d15-20,politics_t4_coverage_20261103,2.0,9,3.0,3.0,3.0,0.0,0.0,OR-06 House Election Margin of Victory: Democrat 15-20%
+vmc-ushrmov-or-06-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,OR-06 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-pa-02-2026-11-03-d45-50,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,PA-02 House Election Margin of Victory: Democrat 45-50%
+vmc-ushrmov-pa-02-2026-11-03-dgte60,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,PA-02 House Election Margin of Victory: Democrat 60%+
+vmc-ushrmov-pa-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,PA-04 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-pa-05-2026-11-03-d45-50,politics_t4_coverage_20261103,2.0,2,1.0,2.0,2.0,0.0,0.0,PA-05 House Election Margin of Victory: Democrat 45-50%
+vmc-ushrmov-pa-06-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,PA-06 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-or-03-2026-11-03-d45-50,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,OR-03 House Election Margin of Victory: Democrat 45-50%
+vmc-ushrmov-ny-06-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,9,5.58,5.48,5.58,0.0,0.0,NY-06 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-ny-06-2026-11-03-dgte45,politics_t4_coverage_20261103,2.0,3,0.7,0.7,0.7,0.0,0.0,NY-06 House Election Margin of Victory: Democrat 45%+
+vmc-ushrmov-ny-08-2026-11-03-d30-40,politics_t4_coverage_20261103,2.0,12,0.14,0.14,0.14,0.0,0.0,NY-08 House Election Margin of Victory: Democrat 30-40%
+vmc-ushrmov-ny-10-2026-11-03-d60-65,politics_t4_coverage_20261103,2.0,4,0.0,0.0,0.0,0.0,0.0,NY-10 House Election Margin of Victory: Democrat 60-65%
+vmc-ushrmov-ny-10-2026-11-03-d65-70,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,NY-10 House Election Margin of Victory: Democrat 65-70%
+vmc-ushrmov-ny-11-2026-11-03-r5-10,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,NY-11 House Election Margin of Victory: Republican 5-10%
+vmc-ushrmov-ny-11-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,NY-11 House Election Margin of Victory: Republican 30%+
+vmc-ushrmov-ny-12-2026-11-03-d60-65,politics_t4_coverage_20261103,2.0,31,0.46,0.46,0.46,0.0,0.0,NY-12 House Election Margin of Victory: Democrat 60-65%
+vmc-ushrmov-ny-16-2026-11-03-d20-30,politics_t4_coverage_20261103,2.0,1,1.4,1.4,1.4,0.0,0.0,NY-16 House Election Margin of Victory: Democrat 20-30%
+vmc-ushrmov-ny-16-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,NY-16 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-oh-06-2026-11-03-rgte40,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,OH-06 House Election Margin of Victory: Republican 40%+
+vmc-ushrmov-ny-20-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,31,1.0,1.0,1.0,0.0,0.0,NY-20 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-ny-20-2026-11-03-dgte40,politics_t4_coverage_20261103,2.0,13,0.8,0.8,0.8,0.0,0.0,NY-20 House Election Margin of Victory: Democrat 40%+
+vmc-ushrmov-ny-22-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,31,1.0,1.0,1.0,0.0,0.0,NY-22 House Election Margin of Victory: Democrat 10-15%
+vmc-ushrmov-ny-22-2026-11-03-dgte30,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,NY-22 House Election Margin of Victory: Democrat 30%+
+vmc-ushrmov-ny-23-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,31,1.0,1.0,1.0,0.0,0.0,NY-23 House Election Margin of Victory: Republican 25-30%
+vmc-ushrmov-ny-25-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,4,0.01,0.01,0.01,0.0,0.0,NY-25 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-oh-01-2026-11-03-d3-6,politics_t4_coverage_20261103,2.0,31,1.0,1.0,1.0,0.0,0.0,OH-01 House Election Margin of Victory: Democrat 3-6%
+vmc-ushrmov-oh-02-2026-11-03-r30-35,politics_t4_coverage_20261103,2.0,3,1.4,1.4,1.4,0.0,0.0,OH-02 House Election Margin of Victory: Republican 30-35%
+vmc-ushrmov-oh-03-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,4,0.0,0.0,0.0,0.0,0.0,OH-03 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-oh-03-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,3,1.0,1.4,1.4,0.0,0.0,OH-03 House Election Margin of Victory: Democrat 55-60%
+vmc-ushrmov-ny-17-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,NY-17 House Election Margin of Victory: Democrat 12%+
+vmc-ushrmov-tx-32-2026-11-03-r6-9,politics_t4_coverage_20261103,2.0,8,0.01,0.01,0.01,0.0,0.0,TX-32 House Election Margin of Victory: Republican 6-9%
+vmc-ushrmov-tx-32-2026-11-03-rgte21,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,TX-32 House Election Margin of Victory: Republican 21%+
+vmc-ushrmov-tx-33-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,3,0.0,0.0,0.0,0.0,0.0,TX-33 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-tx-36-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,39,0.1,0.1,0.1,0.0,0.0,TX-36 House Election Margin of Victory: Republican 15-20%
+vmc-ushrmov-tx-37-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,55,0.01,1.0,1.0,0.0,0.0,TX-37 House Election Margin of Victory: Democrat 55-60%
+vmc-ushrmov-tx-38-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,5,0.1,0.1,0.1,0.0,0.0,TX-38 House Election Margin of Victory: Republican 15-20%
+vmc-ushrmov-tx-38-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,31,0.01,0.01,0.01,0.0,0.0,TX-38 House Election Margin of Victory: Republican 25-30%
+vmc-ushrmov-ut-01-2026-11-03-dgte40,politics_t4_coverage_20261103,2.0,1,0.88,0.88,0.88,0.0,0.0,UT-01 House Election Margin of Victory: Democrat 40%+
+vmc-ushrmov-va-03-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,3,0.0,0.0,0.0,0.0,0.0,VA-03 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-va-04-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,VA-04 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-pa-06-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,50,0.03,0.03,0.03,0.0,0.0,PA-06 House Election Margin of Victory: Democrat 35%+
+vmc-ushrmov-va-04-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,VA-04 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-va-05-2026-11-03-d0-5,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,VA-05 House Election Margin of Victory: Democrat 0-5%
+vmc-ushrmov-va-07-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,1,0.02,0.02,0.02,0.0,0.0,VA-07 House Election Margin of Victory: Democrat 10-15%
+vmc-ushrmov-va-08-2026-11-03-d45-50,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,VA-08 House Election Margin of Victory: Democrat 45-50%
+vmc-ushrmov-va-10-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,7,2.93,2.93,2.93,0.0,0.0,VA-10 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-wa-05-2026-11-03-r0-5,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,WA-05 House Election Margin of Victory: Republican 0-5%
+vmc-ushrmov-wa-06-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,35,1.37,0.98,1.37,0.0,0.0,WA-06 House Election Margin of Victory: Democrat 35%+
+vmc-ushrmov-wa-08-2026-11-03-d15-20,politics_t4_coverage_20261103,2.0,2,0.06,0.06,0.06,0.0,0.0,WA-08 House Election Margin of Victory: Democrat 15-20%
+vmc-ushrmov-wv-02-2026-11-03-rgte45,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,WV-02 House Election Margin of Victory: Republican 45%+
+vtc-hrep-to-2026-11-03-120-125m,politics_low_20261031,20.0,1,322.0,322.0,322.0,0.0,0.0,2026 Midterms: House Turnout: 120-125 Million
+vmc-ushrmov-va-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,0.92,0.92,0.92,0.0,0.0,VA-04 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-pa-07-2026-11-03-d9-12,politics_t4_coverage_20261103,2.0,8,0.03,0.03,0.03,0.0,0.0,PA-07 House Election Margin of Victory: Democrat 9-12%
+vmc-ushrmov-pa-10-2026-11-03-d3-6,politics_t4_coverage_20261103,2.0,23,1.0,1.0,1.0,0.0,0.0,PA-10 House Election Margin of Victory: Democrat 3-6%
+vmc-ushrmov-pa-10-2026-11-03-d9-12,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,PA-10 House Election Margin of Victory: Democrat 9-12%
+vmc-ushrmov-pa-12-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,6,0.0,0.0,0.0,0.0,0.0,PA-12 House Election Margin of Victory: Democrat 30-35%
+vmc-ushrmov-pa-13-2026-11-03-r30-35,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,PA-13 House Election Margin of Victory: Republican 30-35%
+vmc-ushrmov-pa-15-2026-11-03-r30-35,politics_t4_coverage_20261103,2.0,1,0.41,0.41,0.41,0.0,0.0,PA-15 House Election Margin of Victory: Republican 30-35%
+vmc-ushrmov-pa-17-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,PA-17 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-sc-05-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,3,1.0,1.0,1.0,0.0,0.0,SC-05 House Election Margin of Victory: Republican 20-25%
+vmc-ushrmov-sc-06-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,SC-06 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-tn-04-2026-11-03-dwin,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,TN-04 House Election Margin of Victory: Democrat Wins
+vmc-ushrmov-tx-27-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,1,0.06,0.06,0.06,0.0,0.0,TX-27 House Election Margin of Victory: Republican 20-25%
+vmc-ushrmov-tx-03-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,6,0.06,0.06,0.06,0.0,0.0,TX-03 House Election Margin of Victory: Republican 15-20%
+vmc-ushrmov-tx-04-2026-11-03-r10-15,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,TX-04 House Election Margin of Victory: Republican 10-15%
+vmc-ushrmov-tx-05-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,TX-05 House Election Margin of Victory: Republican 30%+
+vmc-ushrmov-tx-06-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,8,0.03,0.03,0.03,0.0,0.0,TX-06 House Election Margin of Victory: Republican 25-30%
+vmc-ushrmov-tx-06-2026-11-03-r5-10,politics_t4_coverage_20261103,2.0,1,5.0,5.0,5.0,0.0,0.0,TX-06 House Election Margin of Victory: Republican 5-10%
+vmc-ushrmov-tx-14-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,TX-14 House Election Margin of Victory: Republican 25-30%
+vmc-ushrmov-tx-18-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,TX-18 House Election Margin of Victory: Democrat 50-55%
+vmc-ushrmov-tx-20-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,10,0.11,0.11,0.11,0.0,0.0,TX-20 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-tx-25-2026-11-03-r10-15,politics_t4_coverage_20261103,2.0,1,3.0,3.0,3.0,0.0,0.0,TX-25 House Election Margin of Victory: Republican 10-15%
+vmc-ushrmov-tx-26-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,8,0.3,0.3,0.3,0.0,0.0,TX-26 House Election Margin of Victory: Republican 30%+
+vmc-ushrmov-tx-01-2026-11-03-r35-40,politics_t4_coverage_20261103,2.0,12,1.0,1.0,1.0,0.0,0.0,TX-01 House Election Margin of Victory: Republican 35-40%
+vmc-ushrmov-il-16-2026-11-03-r10-15,politics_t4_coverage_20261103,2.0,1,7.0,7.0,7.0,0.0,0.0,IL-16 House Election Margin of Victory: Republican 10-15%
+vmc-ushrmov-il-17-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,IL-17 House Election Margin of Victory: Democrat 5-10%
+vmc-ushrmov-in-01-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,IN-01 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-in-09-2026-11-03-r0-10,politics_t4_coverage_20261103,2.0,2,0.99,0.99,0.99,0.0,0.0,IN-09 House Election Margin of Victory: Republican 0-10%
+vmc-ushrmov-ks-03-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,0.41,0.41,0.41,0.0,0.0,KS-03 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-ky-01-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,2,0.28,0.28,0.28,0.0,0.0,KY-01 House Election Margin of Victory: Republican 25-30%
+vmc-ushrmov-ky-02-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,2,0.01,0.01,0.01,0.0,0.0,KY-02 House Election Margin of Victory: Republican 20-25%
+vmc-ushrmov-ky-02-2026-11-03-r30-35,politics_t4_coverage_20261103,2.0,3,0.0,0.0,0.0,0.0,0.0,KY-02 House Election Margin of Victory: Republican 30-35%
+vmc-ushrmov-ky-03-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,KY-03 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-ky-04-2026-11-03-rgte45,politics_t4_coverage_20261103,2.0,6,0.0,0.0,0.0,0.0,0.0,KY-04 House Election Margin of Victory: Republican 45%+
+vmc-ushrmov-ny-03-2026-11-03-dgte25,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,NY-03 House Election Margin of Victory: Democrat 25%+
+vmc-ushrmov-la-05-2026-12-12-r4-8,politics_t4_coverage_20261103,2.0,1,140.11,140.11,140.11,0.0,0.0,LA-05 House Runoff Margin of Victory: Firment (R) 4-8%
+vmc-ushrmov-la-06-2026-12-12-r4-8,politics_t4_coverage_20261103,2.0,1,56.11,56.11,56.11,0.0,0.0,LA-06 House Runoff Margin of Victory: Miguez (R) 4-8%
+vmc-ushrmov-ma-03-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MA-03 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-ma-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MA-04 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-ma-09-2026-11-03-d0-5,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MA-09 House Election Margin of Victory: Democrat 0-5%
+vmc-ushrmov-ma-09-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MA-09 House Election Margin of Victory: Democrat 10-15%
+vmc-ushrmov-ma-09-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,20,0.88,0.88,1.23,0.0,0.0,MA-09 House Election Margin of Victory: Democrat 35%+
+vmc-ushrmov-md-02-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MD-02 House Election Margin of Victory: Democrat 30-35%
+vmc-ushrmov-md-03-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,1.4,1.4,1.4,0.0,0.0,MD-03 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-md-04-2026-11-03-d80-85,politics_t4_coverage_20261103,2.0,1,16.0,16.0,16.0,0.0,0.0,MD-04 House Election Margin of Victory: Democrat 80-85%
+vmc-ushrmov-ky-05-2026-11-03-r60-65,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,KY-05 House Election Margin of Victory: Republican 60-65%
 vmc-ushrmov-ga-03-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,1,0.69,0.69,0.69,0.0,0.0,GA-03 House Election Margin of Victory (First Round): Republican 25-30%
 vmc-ushrmov-ga-04-2026-11-03-d60-65,politics_t4_coverage_20261103,2.0,4,0.0,1.0,1.0,0.0,0.0,GA-04 House Election Margin of Victory (First Round): Democrat 60-65%
 vmc-ushrmov-hi-01-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,HI-01 House Election Margin of Victory: Democrat 30-35%
-ushsscc-ushrsc-mn-2026-11-03-5,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,How Many House Seats Will The Democrats Win In Minnesota?: 5
-vmc-ushrmov-ca-45-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,2,0.06,0.06,0.06,0.0,0.0,CA-45 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-ca-52-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,26,0.01,0.01,1.01,0.0,0.0,CA-52 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-co-02-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,1,1.16,1.16,1.16,0.0,0.0,CO-02 House Election Margin of Victory: Democrat 55-60%
-vmc-ushrmov-ca-24-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,4,0.81,0.81,0.81,0.0,0.0,CA-24 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-ca-23-2026-11-03-dwin,politics_t4_coverage_20261103,2.0,3,1.0,1.0,1.0,0.0,0.0,CA-23 House Election Margin of Victory: Democrat Wins
-vmc-ushrmov-ca-21-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,CA-21 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-co-03-2026-11-03-rgte12,politics_t4_coverage_20261103,2.0,4,1.32,0.94,1.32,0.0,0.0,CO-03 House Election Margin of Victory: Republican 12%+
-vmc-ushrmov-ca-17-2026-11-03-dgte60,politics_t4_coverage_20261103,2.0,14,2.67,2.67,2.67,0.0,0.0,CA-17 House Election Margin of Victory: Democrat 60%+
-vmc-ushrmov-co-04-2026-11-03-d0-3,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,CO-04 House Election Margin of Victory: Democrat 0-3%
-vmc-ushrmov-co-04-2026-11-03-d3-6,politics_t4_coverage_20261103,2.0,18,0.01,0.01,0.01,0.0,0.0,CO-04 House Election Margin of Victory: Democrat 3-6%
-vmc-ushrmov-ca-17-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,1,0.07,0.07,0.07,0.0,0.0,CA-17 House Election Margin of Victory: Democrat 30-35%
-vmc-ushrmov-az-09-2026-11-03-r10-15,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,AZ-09 House Election Margin of Victory: Republican 10-15%
-vmc-ushrmov-az-04-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,AZ-04 House Election Margin of Victory: Democrat 10-15%
-vmc-ushrmov-ct-05-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,3,0.0,1.4,1.4,0.0,0.0,CT-05 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-de-al-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,3,0.01,0.01,0.01,0.0,0.0,DE-AL House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-fl-06-2026-11-03-rgte35,politics_t4_coverage_20261103,2.0,24,0.01,0.01,0.01,0.0,0.0,FL-06 House Election Margin of Victory: Republican 35%+
-vmc-ushrmov-az-08-2026-11-03-r6-9,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,AZ-08 House Election Margin of Victory: Republican 6-9%
-vmc-ushrmov-fl-08-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,FL-08 House Election Margin of Victory: Republican 30%+
-vmc-ushrmov-fl-12-2026-11-03-rgte25,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,FL-12 House Election Margin of Victory: Republican 25%+
-vmc-ushrmov-az-07-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,AZ-07 House Election Margin of Victory: Democrat 40-45%
-vmc-ushrmov-fl-14-2026-11-03-d6-9,politics_t4_coverage_20261103,2.0,1,0.9,0.9,0.9,0.0,0.0,FL-14 House Election Margin of Victory: Democrat 6-9%
-vmc-ushrmov-az-04-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,AZ-04 House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-al-03-2026-11-03-r45-50,politics_t4_coverage_20261103,2.0,14,0.12,0.12,0.12,0.0,0.0,AL-03 House Election Margin of Victory: Republican 45-50%
-vmc-ushrmov-al-02-2026-11-03-dgte5,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,AL-02 House Election Margin of Victory: Democrat 5%+
-ushsscc-ushrsc-tn-2026-11-03-1,politics_t4_coverage_20261103,2.0,5,78.72,50.0,78.72,0.0,0.0,How Many House Seats Will The Democrats Win In Tennessee?: 1
-ushsscc-ushrsc-tn-2026-11-03-0,politics_t4_coverage_20261103,2.0,3,0.0,0.0,0.0,0.0,0.0,How Many House Seats Will The Democrats Win In Tennessee?: 0
-vmc-ushrmov-ct-01-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,25,0.01,0.01,0.01,0.0,0.0,CT-01 House Election Margin of Victory: Democrat 25-30%
-aaagaspc-nygas-highc-20261029-20261231-gt5pt0000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $5.0000
-aaagaspc-nygas-highc-20261029-20261231-gt4pt8000,gas_state_20261110,15.0,26,0.67,3.55,3.55,0.0,0.0,: Above $4.8000
-aaagaspc-njgas-week-2026-11-16-gt3pt9200,gas_state_20261110,15.0,1,0.01,0.01,0.01,0.0,0.0,New Jersey Gas Prices This Week: Above $3.9200
-aaagaspc-njgas-datec-20261029-20261231-gt5pt0000,gas_state_20261110,15.0,26,1.01,258.11,547.37,0.0,3.34,: Above $5.0000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt9000,gas_state_20261110,15.0,26,0.67,0.01,2.01,0.0,0.0,: Above $4.9000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt8000,gas_state_20261110,15.0,26,0.67,0.01,2.01,0.0,0.0,: Above $4.8000
-aaagaspc-flgas-lowc-20261029-20261231-lt2pt5000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.5000
-vmc-ushrmov-wv-02-2026-11-03-rgte45,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,WV-02 House Election Margin of Victory: Republican 45%+
-vmc-ushrmov-wa-08-2026-11-03-d15-20,politics_t4_coverage_20261103,2.0,2,0.06,0.06,0.06,0.0,0.0,WA-08 House Election Margin of Victory: Democrat 15-20%
-usbmpcst-usbm-ak-rcv-2026-11-03-pass,politics_t4_coverage_20261103,2.0,4,0.62,0.62,0.62,0.0,0.0,Alaska Ranked Choice Voting Repeal Referendum: Passes?
-vmc-ushrmov-va-07-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,1,0.02,0.02,0.02,0.0,0.0,VA-07 House Election Margin of Victory: Democrat 10-15%
-vmc-ushrmov-va-05-2026-11-03-d0-5,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,VA-05 House Election Margin of Victory: Democrat 0-5%
-vmc-ushrmov-va-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,0.92,0.92,0.92,0.0,0.0,VA-04 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-ut-01-2026-11-03-dgte40,politics_t4_coverage_20261103,2.0,1,0.88,0.88,0.88,0.0,0.0,UT-01 House Election Margin of Victory: Democrat 40%+
-vmc-ushrmov-tx-38-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,TX-38 House Election Margin of Victory: Republican 25-30%
-vmc-ushrmov-tx-37-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,TX-37 House Election Margin of Victory: Democrat 55-60%
-vmc-ushrmov-tx-36-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,25,0.1,0.1,0.1,0.0,0.0,TX-36 House Election Margin of Victory: Republican 15-20%
-vmc-ushrmov-tx-32-2026-11-03-rgte21,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,TX-32 House Election Margin of Victory: Republican 21%+
-vmc-ushrmov-tx-27-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,1,0.06,0.06,0.06,0.0,0.0,TX-27 House Election Margin of Victory: Republican 20-25%
-vmc-ushrmov-wa-06-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,14,1.37,0.98,1.37,0.0,0.0,WA-06 House Election Margin of Victory: Democrat 35%+
-aaagaspc-njgas-datec-20261029-20261231-gt3pt7000,gas_state_20261110,15.0,20,0.01,0.01,0.89,0.0,0.0,: Above $3.7000
-aaagaspc-usdsl-datec-20261029-20261231-gt5pt2000,diesel_day_week_month_20261110,15.0,2,2.0,1.5,2.0,0.0,0.0,: Above $5.2000
-aaagaspc-usdsl-datec-20261029-20261231-gt5pt0000,diesel_day_week_month_20261110,15.0,2,386.28,6.17,386.28,0.0,0.0,: Above $5.0000
-aaagaspc-usdsl-datec-20261029-20261231-gt4pt8000,diesel_day_week_month_20261110,15.0,3,500.0,539.09,539.09,0.0,1.76,: Above $4.8000
-aaagaspc-txgas-lowc-20261029-20261231-lt2pt3000,gas_state_20261110,15.0,26,0.67,3.55,3.55,0.0,0.0,: Below $2.3000
-aaagaspc-txgas-lowc-20261029-20261231-lt2pt2000,gas_state_20261110,15.0,26,0.67,3.55,3.55,0.0,0.0,: Below $2.2000
-aaagaspc-txgas-lowc-20261029-20261231-lt2pt1000,gas_state_20261110,15.0,26,0.67,3.55,3.55,0.0,0.0,: Below $2.1000
-aaagaspc-txgas-lowc-20261029-20261231-lt2pt0000,gas_state_20261110,15.0,26,0.67,3.55,3.55,0.0,0.0,: Below $2.0000
-aaagaspc-txgas-lowc-20261029-20261231-lt1pt9000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $1.9000
-aaagaspc-nygas-highc-20261029-20261231-gt5pt2000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $5.2000
-aaagaspc-nygas-lowc-20261029-20261231-lt2pt9000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.9000
-aaagaspc-nygas-lowc-20261029-20261231-lt2pt8000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.8000
-aaagaspc-nygas-lowc-20261029-20261231-lt2pt7000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.7000
-aaagaspc-nygas-lowc-20261029-20261231-lt2pt6000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.6000
-aaagaspc-nygas-lowc-20261029-20261231-lt2pt5000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.5000
-aaagaspc-nygas-highc-20261029-20261231-gt6pt2000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $6.2000
-aaagaspc-nygas-highc-20261029-20261231-gt6pt0000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $6.0000
-aaagaspc-nygas-highc-20261029-20261231-gt5pt8000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $5.8000
-aaagaspc-nygas-highc-20261029-20261231-gt5pt6000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $5.6000
-aaagaspc-flgas-lowc-20261029-20261231-lt2pt4000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.4000
-aaagaspc-txgas-lowc-20261029-20261231-lt1pt8000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $1.8000
-vmc-ushrmov-md-07-2026-11-03-d70-75,politics_t4_coverage_20261103,2.0,3,1.0,1.0,1.0,0.0,0.0,MD-07 House Election Margin of Victory: Democrat 70-75%
-vmc-ushrmov-md-05-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,MD-05 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-md-02-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MD-02 House Election Margin of Victory: Democrat 30-35%
-vmc-ushrmov-ma-09-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,14,0.88,1.23,1.23,0.0,0.0,MA-09 House Election Margin of Victory: Democrat 35%+
-vmc-ushrmov-ma-09-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MA-09 House Election Margin of Victory: Democrat 10-15%
-vmc-ushrmov-ma-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MA-04 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-ma-03-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MA-03 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-in-09-2026-11-03-r0-10,politics_t4_coverage_20261103,2.0,2,0.99,0.99,0.99,0.0,0.0,IN-09 House Election Margin of Victory: Republican 0-10%
-vmc-ushrmov-in-01-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,IN-01 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-tx-26-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,1,0.3,0.3,0.3,0.0,0.0,TX-26 House Election Margin of Victory: Republican 30%+
-vmc-ushrmov-il-14-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,25,0.01,0.01,0.01,0.0,0.0,IL-14 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-il-12-2026-11-03-rgte50,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,IL-12 House Election Margin of Victory: Republican 50%+
-vmc-ushrmov-il-11-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,17,0.06,0.06,0.06,0.0,0.0,IL-11 House Election Margin of Victory: Democrat 35%+
-vmc-ushrmov-il-10-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,IL-10 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-il-09-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,IL-09 House Election Margin of Victory: Democrat 50-55%
-vmc-ushrmov-il-08-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,4,1.0,1.4,1.4,0.0,0.0,IL-08 House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-il-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,0.06,0.06,0.06,0.0,0.0,IL-04 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-il-02-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,26,0.25,0.25,0.25,0.0,0.0,IL-02 House Election Margin of Victory: Democrat 50-55%
+vmc-ushrmov-ia-04-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,2,1.4,1.0,1.4,0.0,0.0,IA-04 House Election Margin of Victory: Republican 15-20%
 vmc-ushrmov-id-02-2026-11-03-r10-15,politics_t4_coverage_20261103,2.0,2,0.86,0.83,0.86,0.0,0.0,ID-02 House Election Margin of Victory: Republican 10-15%
-vmc-ushrmov-il-17-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,IL-17 House Election Margin of Victory: Democrat 5-10%
-vmc-ushrmov-tx-20-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,0.11,0.11,0.11,0.0,0.0,TX-20 House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-tx-05-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,TX-05 House Election Margin of Victory: Republican 30%+
-vmc-ushrmov-tn-04-2026-11-03-dwin,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,TN-04 House Election Margin of Victory: Democrat Wins
-vmc-ushrmov-sc-06-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,SC-06 House Election Margin of Victory: Democrat 35-40%
-vmc-ushrmov-sc-05-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,3,1.0,1.0,1.0,0.0,0.0,SC-05 House Election Margin of Victory: Republican 20-25%
-vmc-ushrmov-pa-13-2026-11-03-r30-35,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,PA-13 House Election Margin of Victory: Republican 30-35%
-vmc-ushrmov-pa-06-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,14,0.03,0.03,0.03,0.0,0.0,PA-06 House Election Margin of Victory: Democrat 35%+
-vmc-ushrmov-pa-06-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,PA-06 House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-pa-05-2026-11-03-d45-50,politics_t4_coverage_20261103,2.0,2,1.0,2.0,2.0,0.0,0.0,PA-05 House Election Margin of Victory: Democrat 45-50%
-vmc-ushrmov-mi-04-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,MI-04 House Election Margin of Victory: Democrat 12%+
-aaagaspc-flgas-highc-20261029-20261231-gt5pt9000,gas_state_20261110,15.0,26,0.39,3.11,3.11,0.0,0.0,: Above $5.9000
-vmc-ushrmov-oh-11-2026-11-03-d70-75,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,OH-11 House Election Margin of Victory: Democrat 70-75%
-vmc-ushrmov-oh-10-2026-11-03-dgte3,politics_t4_coverage_20261103,2.0,17,5.0,5.0,5.0,0.0,0.0,OH-10 House Election Margin of Victory: Democrat 3%+
-vmc-ushrmov-oh-09-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,3,0.03,0.03,0.03,0.0,0.0,OH-09 House Election Margin of Victory: Democrat 12%+
-vmc-ushrmov-oh-07-2026-11-03-d0-3,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,OH-07 House Election Margin of Victory: Democrat 0-3%
-vmc-ushrmov-oh-06-2026-11-03-rgte40,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,OH-06 House Election Margin of Victory: Republican 40%+
-vmc-ushrmov-oh-03-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,OH-03 House Election Margin of Victory: Democrat 55-60%
-vmc-ushrmov-oh-01-2026-11-03-d3-6,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,OH-01 House Election Margin of Victory: Democrat 3-6%
-vmc-ushrmov-mi-12-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MI-12 House Election Margin of Victory: Democrat 55-60%
-vmc-ushrmov-mi-11-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MI-11 House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-pa-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,PA-04 House Election Margin of Victory: Democrat 35-40%
-aaagaspc-flgas-lowc-20261029-20261231-lt2pt6000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.6000
-vmc-ushrmov-mo-07-2026-11-03-r35-40,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,MO-07 House Election Margin of Victory: Republican 35-40%
-vmc-ushrmov-mo-08-2026-11-03-r35-40,politics_t4_coverage_20261103,2.0,1,2.0,2.0,2.0,0.0,0.0,MO-08 House Election Margin of Victory: Republican 35-40%
+vmc-ushrmov-il-01-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,IL-01 House Election Margin of Victory: Democrat 30-35%
+vmc-ushrmov-il-02-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,32,0.25,0.25,0.25,0.0,0.0,IL-02 House Election Margin of Victory: Democrat 50-55%
+vmc-ushrmov-il-03-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,6,0.0,0.12,2.06,0.0,0.0,IL-03 House Election Margin of Victory: Democrat 50-55%
+vmc-ushrmov-il-04-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,0.06,0.06,0.06,0.0,0.0,IL-04 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-il-05-2026-11-03-d40-45,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,IL-05 House Election Margin of Victory: Democrat 40-45%
+vmc-ushrmov-il-15-2026-11-03-rgte50,politics_t4_coverage_20261103,2.0,2,0.05,0.05,0.05,0.0,0.0,IL-15 House Election Margin of Victory: Republican 50%+
+vmc-ushrmov-il-08-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,4,1.0,1.4,1.4,0.0,0.0,IL-08 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-il-09-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,IL-09 House Election Margin of Victory: Democrat 50-55%
+vmc-ushrmov-il-10-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,36,1.0,0.0,1.0,0.0,0.0,IL-10 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-il-11-2026-11-03-dgte35,politics_t4_coverage_20261103,2.0,38,0.06,0.06,0.08,0.0,0.0,IL-11 House Election Margin of Victory: Democrat 35%+
+vmc-ushrmov-il-12-2026-11-03-rgte50,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,IL-12 House Election Margin of Victory: Republican 50%+
+vmc-ushrmov-il-13-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,1,1.06,1.06,1.06,0.0,0.0,IL-13 House Election Margin of Victory: Democrat 30-35%
+vmc-ushrmov-il-13-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,1,0.12,0.12,0.12,0.0,0.0,IL-13 House Election Margin of Victory: Democrat 5-10%
+vmc-ushrmov-il-14-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,2,0.0,0.0,0.0,0.0,0.0,IL-14 House Election Margin of Victory: Democrat 10-15%
+vmc-ushrmov-il-14-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,30,0.01,0.01,0.01,0.0,0.0,IL-14 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-il-14-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,IL-14 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-il-06-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,1,0.07,0.07,0.07,0.0,0.0,IL-06 House Election Margin of Victory: Democrat 30-35%
+vmc-ushrmov-nc-02-2026-11-03-dgte55,politics_t4_coverage_20261103,2.0,3,2.0,2.0,2.0,0.0,0.0,NC-02 House Election Margin of Victory: Democrat 55%+
 vmc-ushrmov-nc-04-2026-11-03-d50-55,politics_t4_coverage_20261103,2.0,2,0.99,0.99,0.99,0.0,0.0,NC-04 House Election Margin of Victory: Democrat 50-55%
 vmc-ushrmov-nc-10-2026-11-03-dwin,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,NC-10 House Election Margin of Victory: Democrat Wins
 vmc-ushrmov-nc-14-2026-11-03-rgte25,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,NC-14 House Election Margin of Victory: Republican 25%+
 vmc-ushrmov-nd-al-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,ND-AL House Election Margin of Victory: Republican 15-20%
-vmc-ushrmov-nh-01-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,NH-01 House Election Margin of Victory: Democrat 5-10%
+vmc-ushrmov-nh-01-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,31,0.01,0.01,0.01,0.0,0.0,NH-01 House Election Margin of Victory: Democrat 5-10%
+vmc-ushrmov-nh-02-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,1,0.01,0.01,0.01,0.0,0.0,NH-02 House Election Margin of Victory: Democrat 10-15%
+vmc-ushrmov-nh-02-2026-11-03-d15-20,politics_t4_coverage_20261103,2.0,8,2.0,2.0,2.0,0.0,0.0,NH-02 House Election Margin of Victory: Democrat 15-20%
 vmc-ushrmov-nj-01-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,NJ-01 House Election Margin of Victory: Democrat 35-40%
 vmc-ushrmov-nj-03-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,NJ-03 House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-nj-05-2026-11-03-d0-5,politics_t4_coverage_20261103,2.0,1,0.94,0.94,0.94,0.0,0.0,NJ-05 House Election Margin of Victory: Democrat 0-5%
+vmc-ushrmov-md-05-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,31,1.0,1.0,1.0,0.0,0.0,MD-05 House Election Margin of Victory: Democrat 35-40%
 vmc-ushrmov-nj-06-2026-11-03-d30-35,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,NJ-06 House Election Margin of Victory: Democrat 30-35%
-vmc-ushrmov-nm-02-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,NM-02 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-nj-12-2026-11-03-d35-40,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,NJ-12 House Election Margin of Victory: Democrat 35-40%
+vmc-ushrmov-nm-02-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,31,0.01,0.01,0.01,0.0,0.0,NM-02 House Election Margin of Victory: Democrat 20-25%
 vmc-ushrmov-nv-01-2026-11-03-d0-5,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,NV-01 House Election Margin of Victory: Democrat 0-5%
-vmc-ushrmov-nv-01-2026-11-03-dgte25,politics_t4_coverage_20261103,2.0,14,1.39,1.39,1.39,0.0,0.0,NV-01 House Election Margin of Victory: Democrat 25%+
-aaagaspc-usdsl-datec-20261029-20261231-gt5pt4000,diesel_day_week_month_20261110,15.0,2,1.0,6.75,6.75,0.0,0.0,: Above $5.4000
-vmc-ushrmov-ny-01-2026-11-03-rgte18,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,NY-01 House Election Margin of Victory: Republican 18%+
-vmc-ushrmov-ny-06-2026-11-03-dgte45,politics_t4_coverage_20261103,2.0,3,0.7,0.7,0.7,0.0,0.0,NY-06 House Election Margin of Victory: Democrat 45%+
-vmc-ushrmov-ny-08-2026-11-03-d30-40,politics_t4_coverage_20261103,2.0,2,0.14,0.14,0.14,0.0,0.0,NY-08 House Election Margin of Victory: Democrat 30-40%
-vmc-ushrmov-ny-11-2026-11-03-rgte30,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,NY-11 House Election Margin of Victory: Republican 30%+
-vmc-ushrmov-ny-12-2026-11-03-d60-65,politics_t4_coverage_20261103,2.0,26,0.46,0.46,0.46,0.0,0.0,NY-12 House Election Margin of Victory: Democrat 60-65%
-vmc-ushrmov-ny-17-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,NY-17 House Election Margin of Victory: Democrat 12%+
-vmc-ushrmov-ny-20-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,NY-20 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-ny-22-2026-11-03-d10-15,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,NY-22 House Election Margin of Victory: Democrat 10-15%
-aaagaspc-flgas-lowc-20261029-20261231-lt2pt3000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Below $2.3000
-aaagaspc-usdsl-datec-20261029-20261231-gt5pt8000,diesel_day_week_month_20261110,15.0,3,2.0,2.0,2.0,0.0,0.0,: Above $5.8000
-aaagaspc-usdsl-datec-20261029-20261231-gt6pt0000,diesel_day_week_month_20261110,15.0,4,1.96,0.98,4.0,0.0,0.0,: Above $6.0000
-aaagaspc-usdsl-datec-20261029-20261231-gt6pt2000,diesel_day_week_month_20261110,15.0,1,5.0,5.0,5.0,0.0,0.0,: Above $6.2000
-aaagaspc-usdsl-datec-20261029-20261231-gt6pt4000,diesel_day_week_month_20261110,15.0,1,3.0,3.0,3.0,0.0,0.0,: Above $6.4000
-aaagaspc-usdsl-datec-20261029-20261231-gt6pt6000,diesel_day_week_month_20261110,15.0,2,1.0,32.25,32.25,0.0,0.0,: Above $6.6000
-aaagaspc-usdsl-datec-20261029-20261231-gt7pt6000,diesel_day_week_month_20261110,15.0,3,1.57,1.57,1.57,0.0,0.0,: Above $7.6000
+vmc-ushrmov-nv-01-2026-11-03-d15-20,politics_t4_coverage_20261103,2.0,1,0.05,0.05,0.05,0.0,0.0,NV-01 House Election Margin of Victory: Democrat 15-20%
+vmc-ushrmov-nv-01-2026-11-03-dgte25,politics_t4_coverage_20261103,2.0,35,1.39,0.99,1.39,0.0,0.0,NV-01 House Election Margin of Victory: Democrat 25%+
+vmc-ushrmov-nv-02-2026-11-03-d3-6,politics_t4_coverage_20261103,2.0,6,0.94,1.1,1.34,0.0,0.0,NV-02 House Election Margin of Victory: Democrat 3-6%
 vmc-ushrmov-nv-04-2026-11-03-dgte25,politics_t4_coverage_20261103,2.0,1,0.98,0.98,0.98,0.0,0.0,NV-04 House Election Margin of Victory: Democrat 25%+
-aaagaspc-njgas-datec-20261029-20261231-gt3pt8000,gas_state_20261110,15.0,24,1.12,0.01,3.0,0.0,0.0,: Above $3.8000
-aaagaspc-njgas-datec-20261029-20261231-gt3pt9000,gas_state_20261110,15.0,26,0.67,2.67,2.67,0.0,0.0,: Above $3.9000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt0000,gas_state_20261110,15.0,26,0.67,2.0,2.01,0.0,0.0,: Above $4.0000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt1000,gas_state_20261110,15.0,13,0.01,0.01,0.01,0.0,0.0,: Above $4.1000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt2000,gas_state_20261110,15.0,26,0.67,0.01,2.01,0.0,0.0,: Above $4.2000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt3000,gas_state_20261110,15.0,26,0.67,0.01,2.01,0.0,0.0,: Above $4.3000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt4000,gas_state_20261110,15.0,26,0.67,0.01,2.01,0.0,0.0,: Above $4.4000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt5000,gas_state_20261110,15.0,26,0.6,3.11,3.23,0.0,0.0,: Above $4.5000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt6000,gas_state_20261110,15.0,26,0.67,0.01,2.01,0.0,0.0,: Above $4.6000
-aaagaspc-njgas-datec-20261029-20261231-gt4pt7000,gas_state_20261110,15.0,26,0.67,1.67,2.01,0.0,0.0,: Above $4.7000
-vmc-ushrmov-mo-06-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,25,1.0,1.0,1.0,0.0,0.0,MO-06 House Election Margin of Victory: Republican 20-25%
-aaagaspc-usdsl-datec-20261029-20261231-gt5pt6000,diesel_day_week_month_20261110,15.0,1,18.0,18.0,18.0,0.0,0.0,: Above $5.6000
-vmc-ushrmov-or-06-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,OR-06 House Election Margin of Victory: Democrat 25-30%
-vmc-ushrmov-ny-23-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,NY-23 House Election Margin of Victory: Republican 25-30%
-aaagaspc-nygas-highc-20261029-20261231-gt5pt4000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $5.4000
-vmc-ushrmov-mo-02-2026-11-03-dgte6,politics_t4_coverage_20261103,2.0,12,0.08,0.08,0.08,0.0,0.0,MO-02 House Election Margin of Victory: Democrat 6%+
-vmc-ushrmov-mn-08-2026-11-03-r12-15,politics_t4_coverage_20261103,2.0,26,0.01,0.01,0.01,0.0,0.0,MN-08 House Election Margin of Victory: Republican 12-15%
-vmc-ushrmov-mn-07-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MN-07 House Election Margin of Victory: Republican 25-30%
-vmc-ushrmov-mn-03-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,26,1.0,1.0,1.0,0.0,0.0,MN-03 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-mn-02-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,25,1.0,1.0,1.0,0.0,0.0,MN-02 House Election Margin of Victory: Democrat 20-25%
-vmc-ushrmov-mn-01-2026-11-03-r6-9,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,MN-01 House Election Margin of Victory: Republican 6-9%
+vmc-ushrmov-ny-01-2026-11-03-rgte18,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,NY-01 House Election Margin of Victory: Republican 18%+
+vmc-ushrmov-ny-03-2026-11-03-d5-10,politics_t4_coverage_20261103,2.0,1,13.0,13.0,13.0,0.0,0.0,NY-03 House Election Margin of Victory: Democrat 5-10%
+vmc-ushrmov-nj-05-2026-11-03-d0-5,politics_t4_coverage_20261103,2.0,1,0.94,0.94,0.94,0.0,0.0,NJ-05 House Election Margin of Victory: Democrat 0-5%
+vmc-ushrmov-md-07-2026-11-03-d70-75,politics_t4_coverage_20261103,2.0,3,1.0,1.0,1.0,0.0,0.0,MD-07 House Election Margin of Victory: Democrat 70-75%
+vmc-ushrmov-md-08-2026-11-03-d65-70,politics_t4_coverage_20261103,2.0,1,3.0,3.0,3.0,0.0,0.0,MD-08 House Election Margin of Victory: Democrat 65-70%
+vmc-ushrmov-mi-04-2026-11-03-dgte12,politics_t4_coverage_20261103,2.0,31,0.01,0.01,0.01,0.0,0.0,MI-04 House Election Margin of Victory: Democrat 12%+
+vmc-ushrmov-mi-11-2026-11-03-d25-30,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MI-11 House Election Margin of Victory: Democrat 25-30%
+vmc-ushrmov-mi-12-2026-11-03-d55-60,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MI-12 House Election Margin of Victory: Democrat 55-60%
 vmc-ushrmov-mn-01-2026-11-03-r12-15,politics_t4_coverage_20261103,2.0,3,0.0,0.0,0.0,0.0,0.0,MN-01 House Election Margin of Victory: Republican 12-15%
-aaagaspc-flgas-highc-20261029-20261231-gt5pt7000,gas_state_20261110,15.0,26,1.01,2.12,2.12,0.0,0.0,: Above $5.7000
+vmc-ushrmov-mn-01-2026-11-03-r6-9,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,MN-01 House Election Margin of Victory: Republican 6-9%
+vmc-ushrmov-mn-02-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,30,1.0,1.0,1.0,0.0,0.0,MN-02 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-mn-03-2026-11-03-d20-25,politics_t4_coverage_20261103,2.0,31,1.0,1.0,1.0,0.0,0.0,MN-03 House Election Margin of Victory: Democrat 20-25%
+vmc-ushrmov-mn-07-2026-11-03-r25-30,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,MN-07 House Election Margin of Victory: Republican 25-30%
+vmc-ushrmov-ms-03-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,1,2.0,2.0,2.0,0.0,0.0,MS-03 House Election Margin of Victory (First Round): Republican 20-25%
+vmc-ushrmov-mo-02-2026-11-03-dgte6,politics_t4_coverage_20261103,2.0,12,0.08,0.08,0.08,0.0,0.0,MO-02 House Election Margin of Victory: Democrat 6%+
+vmc-ushrmov-mo-03-2026-11-03-r0-5,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,MO-03 House Election Margin of Victory: Republican 0-5%
+vmc-ushrmov-mo-04-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,MO-04 House Election Margin of Victory: Republican 15-20%
+vmc-ushrmov-mo-04-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,1,0.05,0.05,0.05,0.0,0.0,MO-04 House Election Margin of Victory: Republican 20-25%
+vmc-ushrmov-mo-05-2026-11-03-dgte3,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,MO-05 House Election Margin of Victory: Democrat 3%+
+vmc-ushrmov-mo-06-2026-11-03-r15-20,politics_t4_coverage_20261103,2.0,6,0.0,0.0,0.0,0.0,0.0,MO-06 House Election Margin of Victory: Republican 15-20%
+vmc-ushrmov-mo-06-2026-11-03-r20-25,politics_t4_coverage_20261103,2.0,30,1.0,1.0,1.0,0.0,0.0,MO-06 House Election Margin of Victory: Republican 20-25%
+vmc-ushrmov-mo-06-2026-11-03-rgte35,politics_t4_coverage_20261103,2.0,1,0.0,0.0,0.0,0.0,0.0,MO-06 House Election Margin of Victory: Republican 35%+
+vmc-ushrmov-mo-07-2026-11-03-r35-40,politics_t4_coverage_20261103,2.0,31,1.0,1.0,1.0,0.0,0.0,MO-07 House Election Margin of Victory: Republican 35-40%
+vmc-ushrmov-mo-08-2026-11-03-r35-40,politics_t4_coverage_20261103,2.0,1,2.0,2.0,2.0,0.0,0.0,MO-08 House Election Margin of Victory: Republican 35-40%
+vmc-ushrmov-mn-08-2026-11-03-r12-15,politics_t4_coverage_20261103,2.0,31,0.01,0.01,0.01,0.0,0.0,MN-08 House Election Margin of Victory: Republican 12-15%
+aimc-deepseek-pro-gte4pt1-2026-12-31,tech_5_20261215,5.0,7,0.01,0.01,0.01,0.0,0.0,"DeepSeek Pro 4.1+ Released?: By December 31, 2026"
+aimc-google-gemini-pro-gte3pt2-2026-12-31,tech_5_20261215,5.0,7,0.11,0.01,0.11,0.0,0.0,"Gemini Pro 3.2+ Released?: By December 31, 2026"
+aimc-meta-muse-spark-gte1pt4-2026-12-31,tech_5_20261215,5.0,7,0.01,0.03,0.13,0.0,0.0,"Muse Spark 1.4+ Released?: By December 31, 2026"
+aimc-openai-gpt-terra-gte6pt2-2027-02-28,tech_10_20261215,10.0,1,56.37,56.37,56.37,0.0,0.0,"GPT Terra 6.2+ Released?: By February 28, 2027"
+aimc-ssi-model-2026-12-31,tech_5_20261215,5.0,7,0.01,0.01,0.01,0.0,0.0,"SSI Model Released?: By December 31, 2026"
+aimsclmad-arena-math-any-mar27-1585,tech_5_20261215,5.0,2,0.01,0.01,0.01,0.0,0.0,"Will any models Score on Text Arena (Math) be at least ___ by March 31, 2027?: At least 1585"
+aimsclmad-arena-text-any-dec27-1550,tech_5_20261215,5.0,2,1.1,1.1,1.1,0.0,0.0,"Will any models Score on Text Arena be at least ___ by December 31, 2027?: At least 1550"
 vmc-ushrmov-wy-al-2026-11-03-rgte50,politics_t4_coverage_20261103,2.0,3,1.0,1.0,1.0,0.0,0.0,WY-AL House Election Margin of Victory: Republican 50%+
-aaagaspc-flgas-highc-20261029-20261231-gt5pt3000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $5.3000
-aaagaspc-flgas-highc-20261029-20261231-gt5pt1000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $5.1000
-aaagaspc-flgas-highc-20261029-20261231-gt4pt9000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $4.9000
-aaagaspc-flgas-highc-20261029-20261231-gt4pt7000,gas_state_20261110,15.0,26,0.67,2.0,2.0,0.0,0.0,: Above $4.7000
-aaagaspc-cagas-lowc-20261029-20261231-lt4pt1000,gas_state_20261110,15.0,26,0.67,3.23,3.23,0.0,0.0,: Below $4.1000
-aaagaspc-cagas-lowc-20261029-20261231-lt4pt0000,gas_state_20261110,15.0,26,1.01,2.12,2.12,0.0,0.0,: Below $4.0000
-aaagaspc-cagas-lowc-20261029-20261231-lt3pt9000,gas_state_20261110,15.0,24,0.01,0.01,0.01,0.0,0.0,: Below $3.9000
-aaagaspc-cagas-lowc-20261029-20261231-lt3pt8000,gas_state_20261110,15.0,26,0.01,138.08,373.94,0.0,3.73,: Below $3.8000
-aaagaspc-flgas-highc-20261029-20261231-gt5pt5000,gas_state_20261110,15.0,26,1.01,2.12,2.12,0.0,0.0,: Above $5.5000
-ewc-usterr-gu-2026-11-03-rep,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,Guam Governor Election Winner: Vicente Ada (R)
-kpic-crwv-q3eps-2026-11-10-above-neg1pt18,kpic_20261107,250.0,2,17.97,12.84,17.97,0.0,0.0,Will CoreWeave (CRWV) beat Q3 2026 quarterly earnings?: GAAP EPS Above -$1.18
-kpic-hd-q3eps-2026-11-17-above-3pt95,kpic_20261107,250.0,4,5.77,0.01,1971.53,0.0,0.0,Will Home Depot (HD) beat Q3 FY2026 quarterly earnings?: Non-GAAP EPS Above $3.95
-kpic-nvda-q3dcrev-2026-11-17-above-105b,kpic_20261116,250.0,1,0.0,0.0,0.0,0.0,0.0,NVIDIA Q3 FY2027 Data Center Revenue?: Above $105 Billion
-kpic-nvda-q3dcrev-2026-11-17-above-115b,kpic_20261116,250.0,2,0.01,0.0,0.01,0.0,0.0,NVIDIA Q3 FY2027 Data Center Revenue?: Above $115 Billion
-kpic-nvda-q3gm-2026-11-17-71-73pct,kpic_20261107,250.0,1,0.01,0.01,0.01,0.0,0.0,NVIDIA Q3 FY2027 Non-GAAP Gross Margin?: 71% to 73%
-mlaec-swepm-2026-09-13-ebbbus,politics_low_20261031,20.0,5,0.0,0.0,0.0,0.0,0.0,Prime Minister of Sweden After The Next Election: Ebba Busch
-nocc-fda-heiove-2026-12-18,politics_t4_coverage_20261103,2.0,4,0.01,0.02,0.02,0.0,0.0,"Heidi Overton Confirmed as FDA Commissioner?: By December 18, 2026"
-pic-congress-impeach-2027-06-30-hegseth,politics_mid_20261109,75.0,25,11.26,595.48,840.29,0.0,10.33,"Who Will Be Impeached by June 30, 2027?: Pete Hegseth"
-pvwc-usp-nj-2028-11-07-rep,presidential_2028_state_winners_20261028,25.0,4,0.01,4.19,4.19,0.0,0.0,2028 Presidential Election: New Jersey Winner: Republican Party
+aimsclmad-arena-text-google-dec27-1580,tech_5_20261215,5.0,5,0.01,0.01,0.01,0.0,0.0,"Will a Google models Score on Text Arena be at least ___ by December 31, 2027?: At least 1580"
+aimsclmad-arena-text-google-mar27-1550,tech_5_20261215,5.0,5,0.01,0.01,0.01,0.0,0.0,"Will a Google models Score on Text Arena be at least ___ by March 31, 2027?: At least 1550"
+aimsclmad-arena-text-meta-dec27-1520,tech_5_20261215,5.0,5,0.01,0.01,0.01,0.0,0.0,"Will a Meta models Score on Text Arena be at least ___ by December 31, 2027?: At least 1520"
+aimsclmad-arena-text-openai-dec27-1510,tech_5_20261215,5.0,5,0.01,0.01,0.01,0.0,0.0,"Will an OpenAI models Score on Text Arena be at least ___ by December 31, 2027?: At least 1510"
+aimsclmad-arena-text-xai-dec27-1500,tech_5_20261215,5.0,5,0.01,0.01,0.01,0.0,0.0,"Will an xAI models Score on Text Arena be at least ___ by December 31, 2027?: At least 1500"
+aimsclmad-arena-webdev-any-mar27-1860,tech_5_20261215,5.0,5,0.01,0.01,0.01,0.0,0.0,"Will any models Score on Code Arena | WebDev be at least ___ by March 31, 2027?: At least 1860"
+alrdc-albumrelease-2027-12-31-fraoce,culture_5_other_20261215,5.0,2,500.0,500.0,500.0,0.0,0.0,Who Will Release a New Album by the End of 2027: Frank Ocean
+alrdc-tswiftalbum-2027-12-31-mar27,culture_5_other_20261215,5.0,1,0.01,0.01,0.01,0.0,0.0,"When Will Taylor Swift Release Her Next Album?: By March 31, 2027"
+aimsclmad-arena-text-any-dec27-1590,tech_5_20261215,5.0,4,0.01,0.01,0.01,0.0,0.0,"Will any models Score on Text Arena be at least ___ by December 31, 2027?: At least 1590"
+aaagaspc-usdsl-highc-20261029-20261231-gt7pt6000,diesel_day_week_month_20261110,15.0,74,500.0,0.0,1011.57,0.0,0.0,: Above $7.6000
+aaagaspc-usdsl-highc-20261029-20261231-gt8pt0000,diesel_day_week_month_20261110,15.0,80,1.84,0.0,1008.82,0.0,0.0,: Above $8.0000
+aaagaspc-usdsl-lowc-20261029-20261231-lt3pt5000,diesel_day_week_month_20261110,15.0,76,500.0,1019.02,1019.02,0.0,1.08,: Below $3.5000
+aaagaspc-usdsl-lowc-20261029-20261231-lt4pt9000,diesel_day_week_month_20261110,15.0,73,1.0,560.1,862.91,0.0,0.0,: Below $4.9000
+aaagaspc-usdsl-lowc-20261029-20261231-lt5pt1000,diesel_day_week_month_20261110,15.0,77,1.0,1409.79,1448.7,0.0,0.86,: Below $5.1000
+aaagaspc-usdsl-lowc-20261029-20261231-lt5pt3000,diesel_day_week_month_20261110,15.0,58,1.0,1783.38,1786.88,0.0,0.79,: Below $5.3000
+aaagaspc-usdsl-lowc-20261029-20261231-lt5pt5000,diesel_day_week_month_20261110,15.0,54,1.0,0.03,1037.7,0.0,0.0,: Below $5.5000
+aidcus-hpai-iowa-commercial-2027-02-28,politics_60_20261207,60.0,1,0.01,0.01,0.01,0.0,0.0,"Bird Flu (HPAI) Confirmed in an Iowa Commercial Flock?: By February 28, 2027"
+aaagaspc-usdsl-week-2026-11-16-gt6pt0000,diesel_day_week_month_20261110,15.0,2,2.0,200.0,200.0,0.0,0.0,US Diesel Prices This Week: Above $6.0000
+aaagaspc-usdsl-week-2026-11-16-gt6pt1000,diesel_day_week_month_20261110,15.0,1,0.0,0.0,0.0,0.0,0.0,US Diesel Prices This Week: Above $6.1000
+aaagaspc-usgas-highw-2026-11-15-gt4pt1400,macro_low_20260924,15.0,1,15.47,15.47,15.47,0.0,0.0,How High Will US Gas Prices Get This Week?: Above $4.1400
+aaagaspc-usgas-highw-2026-11-15-gt4pt2000,macro_low_20260924,15.0,7,1.0,5.0,5.0,0.0,0.0,How High Will US Gas Prices Get This Week?: Above $4.2000
+aaagaspc-usgas-highw-2026-11-22-gt4pt0000,macro_low_20260924,15.0,2,0.0,0.0,0.0,0.0,0.0,How High Will US Gas Prices Get This Week?: Above $4.0000
+aaagaspc-usgas-highw-2026-11-29-gt3pt6600,macro_low_20260924,15.0,1,5.0,5.0,5.0,0.0,0.0,How High Will US Gas Prices Get This Week?: Above $3.6600
+aaagaspc-usgas-loww-2026-11-15-lt3pt8800,macro_low_20260924,15.0,2,0.01,0.0,0.01,0.0,0.0,How Low Will US Gas Prices Get This Week?: Below $3.8800
+aaagaspc-usgas-loww-2026-11-15-lt3pt9600,macro_low_20260924,15.0,1,1.01,1.01,1.01,0.0,0.0,How Low Will US Gas Prices Get This Week?: Below $3.9600
+aaagaspc-usdsl-lowc-20261029-20261231-lt5pt7000,diesel_day_week_month_20261110,15.0,28,278.0,1008.01,1008.01,0.0,1.34,: Below $5.7000
+ccrc-ntflx-1shwglbl-2026-11-24-thebod,culture_low_20260924_v2,40.0,3,0.01,27.0,27.0,0.0,0.0,Top Global Netflix Show This Week?: The Body: Season 1
+ccrc-ntflx-1shwglbl-2026-12-01-thebod,culture_low_20260924_v2,40.0,4,0.01,0.01,0.06,0.0,0.0,Top Global Netflix Show This Week?: The Body: Season 1
+ccrc-ntflx-1shwglbl-2026-12-08-sal12,culture_low_20260924_v2,40.0,1,0.01,0.01,0.01,0.0,0.0,Top Global Netflix Show This Week?: Salish's 12 Games of Christmas: Season 1
+ccrc-ntflx-1shwglbl-2026-12-22-themur,culture_series_netflix_weekly_20261209,20.0,6,25.0,0.0,32.05,0.0,0.0,Top Global Netflix Show This Week?: The Murder of JonBenet Ramsey: Limited Series
+ccrc-ntflx-1shwus-2026-11-24-altrui,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Top US Netflix Show This Week?: The Altruists: Limited Series
+ccrc-ntflx-1shwus-2026-12-01-thebod,culture_low_20260924_v2,40.0,3,0.01,0.0,0.01,0.0,0.0,Top US Netflix Show This Week?: The Body: Season 1
+ccrc-ntflx-1shwus-2026-12-08-thehun,culture_low_20260924_v2,40.0,1,12.42,12.42,12.42,0.0,0.0,Top US Netflix Show This Week?: The Hunting Wives: Season 2
+apdc-jimmcd-lapdchief-2027-01-05,politics_60_20261207,60.0,7,0.01,0.01,0.01,0.0,0.0,"Jim McDonnell Announced Out as LAPD Chief?: By January 5, 2027"
+ccrc-sptfy-1-albm-glbl-yr-2027-yousee,culture_5_other_20261215,5.0,7,0.01,0.01,0.01,0.0,0.0,Top Global Album 2027: You Seem Pretty Sad for a Girl So in Love - Olivia Rodrigo
+ccrc-sptfy-1-albm-us-yr-2027-ariran,culture_5_other_20261215,5.0,8,4.79,4.79,4.79,0.0,0.0,Top Album in the US 2027: Arirang - BTS
+ccrc-sptfy-1-song-us-yr-2027-manine,culture_5_other_20261209,5.0,1,0.01,0.01,0.01,0.0,0.0,Top Song in the US 2027: Man I Need - Olivia Dean
+ccrc-sptfy-2-song-glbl-yr-2027-manine,culture_5_other_20261209,5.0,1,0.0,0.0,0.0,0.0,0.0,#2 Global Song 2027: Man I Need - Olivia Dean
+ccrc-sptfy-2-song-glbl-yr-2027-patzer,culture_5_other_20261215,5.0,4,4.74,4.75,4.75,0.0,0.0,#2 Global Song 2027: Patient Zero - Taylor Swift
+cmovcusg-usgubclose-2026-11-03-fl,politics_t4_coverage_20261103,2.0,5,0.0,0.0,0.0,0.0,0.0,Closest Governor's Race?: Florida
+cmovcusg-usgubclose-2026-11-03-ks,politics_t4_coverage_20261103,2.0,3,1.0,0.0,1.0,0.0,0.0,Closest Governor's Race?: Kansas
+cmovcusg-usgubclose-2026-11-03-mn,politics_t4_coverage_20261103,2.0,13,0.0,0.0,0.0,0.0,0.0,Closest Governor's Race?: Minnesota
+ccrc-ntflx-1shwus-2026-12-22-themur,culture_series_netflix_weekly_20261209,20.0,11,0.01,0.0,302.79,0.0,0.0,Top US Netflix Show This Week?: The Murder of JonBenet Ramsey: Limited Series
+apdc-marmul-secdhs-2026-12-31,politics_20_20261207,20.0,23,0.55,0.56,1.57,0.0,0.0,"Markwayne Mullin Announced Out as Secretary of Homeland Security?: By December 31, 2026"
+apdc-mcksno-iaeddir-2027-01-12,politics_60_20261207,60.0,8,0.01,0.01,0.01,0.0,0.0,"McKenzie Snow Announced Out as Iowa Education Director?: By January 12, 2027"
+ccdoc-brightline-ch11-plan-2027-01-31-confirm,politics_60_20261207,60.0,9,0.01,0.01,0.01,0.0,0.0,Brightline Bankruptcy Plan Confirmed by January 31?: Confirmed?
+ccpc-whr-us-rank-yr-2027-25orhi,culture_5_other_20261215,5.0,2,0.01,0.01,0.01,0.0,0.0,US rank in World Happiness Report 2027: 25th or higher
+ccrc-bilbrd-1album-2026-11-28-yousee,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Billboard #1 Album Week of November 28?: you seem pretty sad for a girl so in love - Olivia Rodrigo
+ccrc-bilbrd-1album-2026-12-26-christ,culture_series_billboard_20261209,20.0,1,0.0,0.0,0.0,0.0,0.0,Billboard #1 Album Week of December 26?: Christmas - Michael Buble
+ccrc-bilbrd-1album-2026-12-26-nitrou,culture_series_billboard_20261209,20.0,1,0.01,0.01,0.01,0.0,0.0,Billboard #1 Album Week of December 26?: Nitrous - Don Toliver
+ccrc-bilbrd-1album-2026-12-26-yousee,culture_series_billboard_20261209,20.0,4,0.01,0.01,259.0,0.0,0.0,Billboard #1 Album Week of December 26?: you seem pretty sad for a girl so in love - Olivia Rodrigo
+ccrc-ntflx-1shwglbl-2026-11-17-taknat,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Top Global Netflix Show This Week?: Taken: Natalee Holloway: Season 1
+ccrc-bilbrd-1song-2026-12-26-jinbel,culture_series_billboard_20261209,20.0,1,0.0,0.0,0.0,0.0,0.0,Billboard #1 Song Week of December 26?: Jingle Bell Rock - Bobby Helms
+ccrc-bilbrd-1song-2026-12-26-laschr,culture_series_billboard_20261209,20.0,2,0.0,0.0,0.0,0.0,0.0,Billboard #1 Song Week of December 26?: Last Christmas - Wham!
+ccrc-bilbrd-1song-2027-01-02-allwan,culture_series_billboard_20261209,20.0,3,100.0,0.83,100.0,0.0,0.0,Billboard #1 Song Week of January 2?: All I Want For Christmas Is You - Mariah Carey
+ccrc-ntflx-1movglbl-2026-11-24-stepsm,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Top Global Netflix Movie This Week?: Steps
+ccrc-ntflx-1movus-2026-11-17-dogchr,culture_low_20260924_v2,40.0,1,0.01,0.01,0.01,0.0,0.0,Top US Netflix Movie This Week?: A Dog's Perfect Christmas
+ccrc-ntflx-1movus-2026-12-01-guasta,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Top US Netflix Movie This Week?: Guarding Stars
+ccrc-ntflx-1shwglbl-2026-11-17-bladv2,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Top Global Netflix Show This Week?: Black Doves: Season 2
+ccrc-ntflx-1shwglbl-2026-11-17-matper,culture_low_20260924_v2,40.0,1,0.01,0.01,0.01,0.0,0.0,Top Global Netflix Show This Week?: The One About Matthew Perry: Season 1
+ccrc-bilbrd-1song-2026-11-28-beenow,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Billboard #1 Song Week of November 28?: Been By Now - Morgan Wallen
+aaagaspc-njgas-datec-20261029-20261231-gt3pt9000,gas_state_20261110,15.0,108,0.67,66.78,66.78,0.0,0.0,: Above $3.9000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt0000,gas_state_20261110,15.0,106,0.67,1.04,10.24,0.0,0.0,: Above $4.0000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt1000,gas_state_20261110,15.0,95,0.01,0.56,51.11,0.0,0.0,: Above $4.1000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt2000,gas_state_20261110,15.0,108,0.67,5.07,7.07,0.0,0.0,: Above $4.2000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt3000,gas_state_20261110,15.0,108,0.67,5.65,5.65,0.0,0.0,: Above $4.3000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt4000,gas_state_20261110,15.0,108,0.67,100.93,100.93,0.0,0.0,: Above $4.4000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt5000,gas_state_20261110,15.0,82,0.6,2.5,46.64,0.0,0.0,: Above $4.5000
+aaagaspc-usdsl-highc-20261029-20261231-gt6pt8000,diesel_day_week_month_20261110,15.0,73,19.0,763.44,1124.27,0.0,1.21,: Above $6.8000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt7000,gas_state_20261110,15.0,108,0.67,6.42,11.13,0.0,0.0,: Above $4.7000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt8000,gas_state_20261110,15.0,108,0.67,6.04,96.17,0.0,0.0,: Above $4.8000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt9000,gas_state_20261110,15.0,108,0.67,38.05,50.02,0.0,0.0,: Above $4.9000
+aaagaspc-njgas-datec-20261029-20261231-gt5pt0000,gas_state_20261110,15.0,108,1.01,1.97,1013.36,0.0,0.0,: Above $5.0000
+aaagaspc-njgas-week-2026-11-16-gt3pt9200,gas_state_20261110,15.0,1,0.01,0.01,0.01,0.0,0.0,New Jersey Gas Prices This Week: Above $3.9200
+aaagaspc-njgas-week-2026-12-14-gt3pt4200,gas_state_20261110,15.0,1,1.0,1.0,1.0,0.0,0.0,New Jersey Gas Prices This Week: Above $3.4200
+aaagaspc-nygas-highc-20261029-20261231-gt4pt8000,gas_state_20261110,15.0,107,0.67,2.42,92.88,0.0,0.0,: Above $4.8000
+aaagaspc-nygas-highc-20261029-20261231-gt5pt0000,gas_state_20261110,15.0,107,0.67,1.69,583.56,0.0,0.0,: Above $5.0000
+aaagaspc-njgas-datec-20261029-20261231-gt4pt6000,gas_state_20261110,15.0,108,0.67,1.81,6.91,0.0,0.0,: Above $4.6000
+aaagaspc-cagas-lowc-20261029-20261231-lt3pt8000,gas_state_20261110,15.0,108,0.01,34.66,1101.87,0.0,0.0,: Below $3.8000
+aaagaspc-cagas-lowc-20261029-20261231-lt3pt9000,gas_state_20261110,15.0,106,0.01,126.11,1100.74,0.0,0.0,: Below $3.9000
+aaagaspc-cagas-lowc-20261029-20261231-lt4pt0000,gas_state_20261110,15.0,108,1.01,141.44,1212.99,0.0,0.0,: Below $4.0000
+aaagaspc-cagas-lowc-20261029-20261231-lt4pt1000,gas_state_20261110,15.0,108,0.67,360.12,1065.6,0.0,1.82,: Below $4.1000
+aaagaspc-flgas-highc-20261029-20261231-gt4pt7000,gas_state_20261110,15.0,108,0.67,480.04,480.04,0.0,1.76,: Above $4.7000
+aaagaspc-flgas-highc-20261029-20261231-gt4pt9000,gas_state_20261110,15.0,107,0.67,155.31,903.74,0.0,0.0,: Above $4.9000
+aaagaspc-flgas-highc-20261029-20261231-gt5pt1000,gas_state_20261110,15.0,108,0.67,717.73,916.64,0.0,1.33,: Above $5.1000
+aaagaspc-njgas-datec-20261029-20261231-gt3pt8000,gas_state_20261110,15.0,106,1.12,3.87,7.48,0.0,0.0,: Above $3.8000
+aaagaspc-flgas-highc-20261029-20261231-gt5pt5000,gas_state_20261110,15.0,108,1.01,105.5,326.73,0.0,0.0,: Above $5.5000
+aaagaspc-flgas-highc-20261029-20261231-gt5pt7000,gas_state_20261110,15.0,108,1.01,202.32,295.11,0.0,2.69,: Above $5.7000
+aaagaspc-flgas-highc-20261029-20261231-gt5pt9000,gas_state_20261110,15.0,108,0.39,907.85,907.85,0.0,0.95,: Above $5.9000
+aaagaspc-flgas-lowc-20261029-20261231-lt2pt3000,gas_state_20261110,15.0,108,0.67,2.86,1097.81,0.0,0.0,: Below $2.3000
+aaagaspc-flgas-lowc-20261029-20261231-lt2pt4000,gas_state_20261110,15.0,108,0.67,355.44,1093.98,0.0,1.84,: Below $2.4000
+aaagaspc-flgas-lowc-20261029-20261231-lt2pt5000,gas_state_20261110,15.0,106,0.67,608.33,1096.92,0.0,1.35,: Below $2.5000
+aaagaspc-flgas-lowc-20261029-20261231-lt2pt6000,gas_state_20261110,15.0,108,0.67,6.85,671.27,0.0,0.0,: Below $2.6000
+aaagaspc-njgas-datec-20261029-20261231-gt3pt7000,gas_state_20261110,15.0,96,0.01,3.83,5.06,0.0,0.0,: Above $3.7000
+aaagaspc-flgas-highc-20261029-20261231-gt5pt3000,gas_state_20261110,15.0,108,0.67,134.68,234.01,0.0,0.0,: Above $5.3000
+aaagaspc-usdsl-datec-20261029-20261231-gt5pt2000,diesel_day_week_month_20261110,15.0,73,2.0,404.63,946.76,0.0,1.69,: Above $5.2000
+aaagaspc-usdsl-datec-20261029-20261231-gt5pt4000,diesel_day_week_month_20261110,15.0,74,1.0,1211.18,1211.18,0.0,0.81,: Above $5.4000
+aaagaspc-usdsl-datec-20261029-20261231-gt5pt6000,diesel_day_week_month_20261110,15.0,79,18.0,604.7,1024.32,0.0,1.31,: Above $5.6000
+aaagaspc-usdsl-datec-20261029-20261231-gt5pt8000,diesel_day_week_month_20261110,15.0,77,2.0,355.28,1026.04,0.0,1.89,: Above $5.8000
+aaagaspc-usdsl-datec-20261029-20261231-gt6pt0000,diesel_day_week_month_20261110,15.0,86,1.96,607.76,1026.08,0.0,1.32,: Above $6.0000
+aaagaspc-usdsl-datec-20261029-20261231-gt6pt2000,diesel_day_week_month_20261110,15.0,77,5.0,355.15,1024.29,0.0,1.9,: Above $6.2000
+aaagaspc-usdsl-datec-20261029-20261231-gt6pt4000,diesel_day_week_month_20261110,15.0,76,3.0,357.14,1025.95,0.0,1.98,: Above $6.4000
+aaagaspc-nygas-highc-20261029-20261231-gt5pt2000,gas_state_20261110,15.0,104,0.67,3.15,572.27,0.0,0.0,: Above $5.2000
+aaagaspc-usdsl-datec-20261029-20261231-gt7pt6000,diesel_day_week_month_20261110,15.0,80,1.57,604.43,1052.83,0.0,1.4,: Above $7.6000
+aaagaspc-usdsl-day-2026-11-17-gt5pt9850,diesel_day_week_month_20261110,15.0,1,56.0,56.0,56.0,0.0,0.0,US Diesel Prices on November 17th: Above $5.9850
+aaagaspc-usdsl-day-2026-11-18-gt5pt9850,diesel_day_week_month_20261110,15.0,1,0.0,0.0,0.0,0.0,0.0,US Diesel Prices on November 18th: Above $5.9850
+aaagaspc-usdsl-day-2026-11-21-gt5pt8650,diesel_day_week_month_20261110,15.0,1,10.0,10.0,10.0,0.0,0.0,US Diesel Prices on November 21st: Above $5.8650
+aaagaspc-usdsl-day-2026-11-21-gt5pt8700,diesel_day_week_month_20261110,15.0,1,0.0,0.0,0.0,0.0,0.0,US Diesel Prices on November 21st: Above $5.8700
+aaagaspc-usdsl-day-2026-11-26-gt5pt7250,diesel_day_week_month_20261110,15.0,1,16.25,16.25,16.25,0.0,0.0,US Diesel Prices on November 26th: Above $5.7250
+aaagaspc-usdsl-day-2026-11-29-gt5pt6550,diesel_day_week_month_20261110,15.0,2,0.0,10.0,10.0,0.0,0.0,US Diesel Prices on November 29th: Above $5.6550
+aaagaspc-usdsl-highc-20261029-20261231-gt6pt6000,diesel_day_week_month_20261110,15.0,76,8.91,998.9,998.9,0.0,1.23,: Above $6.6000
+aaagaspc-usdsl-datec-20261029-20261231-gt6pt6000,diesel_day_week_month_20261110,15.0,78,1.0,606.64,1025.57,0.0,1.4,: Above $6.6000
+aaagaspc-nygas-highc-20261029-20261231-gt5pt4000,gas_state_20261110,15.0,104,0.67,2.95,509.69,0.0,0.0,: Above $5.4000
+aaagaspc-nygas-highc-20261029-20261231-gt5pt6000,gas_state_20261110,15.0,108,0.67,1.8,193.17,0.0,0.0,: Above $5.6000
+aaagaspc-nygas-highc-20261029-20261231-gt5pt8000,gas_state_20261110,15.0,108,0.67,3.12,543.56,0.0,0.0,: Above $5.8000
+aaagaspc-nygas-highc-20261029-20261231-gt6pt0000,gas_state_20261110,15.0,108,0.67,1.77,105.79,0.0,0.0,: Above $6.0000
+aaagaspc-nygas-highc-20261029-20261231-gt6pt2000,gas_state_20261110,15.0,108,0.67,1.73,271.17,0.0,0.0,: Above $6.2000
+aaagaspc-nygas-lowc-20261029-20261231-lt2pt5000,gas_state_20261110,15.0,108,0.67,1.62,266.75,0.0,0.0,: Below $2.5000
+aaagaspc-nygas-lowc-20261029-20261231-lt2pt6000,gas_state_20261110,15.0,108,0.67,12.0,508.89,0.0,0.0,: Below $2.6000
+aaagaspc-nygas-lowc-20261029-20261231-lt2pt7000,gas_state_20261110,15.0,108,0.67,0.78,5.05,0.0,0.0,: Below $2.7000
+aaagaspc-usdsl-datec-20261029-20261231-gt5pt0000,diesel_day_week_month_20261110,15.0,78,386.28,514.5,1024.12,0.0,2.33,: Above $5.0000
+aaagaspc-nygas-lowc-20261029-20261231-lt2pt9000,gas_state_20261110,15.0,108,0.67,4.3,77.67,0.0,0.0,: Below $2.9000
+aaagaspc-txgas-lowc-20261029-20261231-lt1pt8000,gas_state_20261110,15.0,108,0.67,608.52,1067.78,0.0,1.26,: Below $1.8000
+aaagaspc-txgas-lowc-20261029-20261231-lt1pt9000,gas_state_20261110,15.0,108,0.67,781.93,1067.74,0.0,1.04,: Below $1.9000
+aaagaspc-txgas-lowc-20261029-20261231-lt2pt0000,gas_state_20261110,15.0,105,0.67,739.93,1068.42,0.0,1.09,: Below $2.0000
+aaagaspc-txgas-lowc-20261029-20261231-lt2pt1000,gas_state_20261110,15.0,108,0.67,711.39,1039.56,0.0,1.12,: Below $2.1000
+aaagaspc-txgas-lowc-20261029-20261231-lt2pt2000,gas_state_20261110,15.0,108,0.67,737.93,1068.42,0.0,1.09,: Below $2.2000
+aaagaspc-txgas-lowc-20261029-20261231-lt2pt3000,gas_state_20261110,15.0,105,0.67,128.01,1020.49,0.0,3.49,: Below $2.3000
+aaagaspc-usdsl-datec-20261029-20261231-gt4pt8000,diesel_day_week_month_20261110,15.0,79,500.0,2.0,750.62,0.0,0.0,: Above $4.8000
+aaagaspc-nygas-lowc-20261029-20261231-lt2pt8000,gas_state_20261110,15.0,108,0.67,1.27,500.0,0.0,0.0,: Below $2.8000
+spotrc-spotify-1songglbl-daily-2026-12-25-allwan,culture_series_spotify_20261209,20.0,25,0.02,0.0,15.45,0.0,0.0,Will 'All I Want for Christmas Is You' Be Spotify's #1 Song on Christmas?: All I Want for Christmas Is You - Mariah Carey
+spotrc-spotify-1songus-2026-11-27-allwan,culture_low_20260924_v2,40.0,1,0.22,0.22,0.22,0.0,0.0,Spotify #1 Song (US) Week of November 27?: All I Want for Christmas Is You - Mariah Carey
+spotrc-spotify-1songus-2026-11-27-laschr,culture_low_20260924_v2,40.0,1,50.0,50.0,50.0,0.0,0.0,Spotify #1 Song (US) Week of November 27?: Last Christmas - Wham!
+stsc-bab-el-mandeb-highavg-2026-11-30-ge40,mandeb_7dma_high_20261116,7.62,1,0.0,0.0,0.0,0.0,0.0,Highest 7-Day Average Ship Traffic through the Bab el-Mandeb Strait by Nov. 30?: 40+
+stsc-bab-el-mandeb-highw-2026-11-22-ge38,mandeb_peak_day_20261116,17.43,9,0.0,0.0,0.0,0.0,0.0,Peak Daily Traffic through the Bab el-Mandeb Strait next week?: 38+ Ships
+stsc-bab-el-mandeb-week-2026-11-22-ge185,mandeb_weekly_20261116,17.43,2,14.44,0.61,14.44,0.0,0.0,Traffic through the Bab el-Mandeb Strait next week?: 185+ Ships
+stsc-malacca-avgm-2026-11-30-ge200,malacca_7dma_monthend_20261116,3.26,1,0.0,0.0,0.0,0.0,0.0,7-Day Average Ship Traffic through the Malacca Strait on Nov. 30?: 200+
+cmovcusg-usgubclose-ca-ny-2026-11-03-ny,politics_t4_coverage_20261103,2.0,31,1.05,0.05,1.05,0.0,0.0,Closer Governor Race: California or New York?: New York
+stsc-malacca-week-2026-11-22-ge1650,malacca_weekly_20261116,7.62,1,0.0,0.0,0.0,0.0,0.0,Traffic through the Malacca Strait next week?: 1650+ Ships
+stsc-malacca-week-2026-11-22-ge1750,malacca_weekly_20261116,7.62,5,0.0,0.0,0.0,0.0,0.0,Traffic through the Malacca Strait next week?: 1750+ Ships
+stsc-panama-avgm-2026-11-30-ge28,panama_7dma_monthend_20261116,3.26,2,0.0,0.01,0.01,0.0,1.63,7-Day Average Ship Traffic through the Panama Canal on Nov. 30?: 28+
+stsc-panama-avgm-2026-11-30-ge29,panama_7dma_monthend_20261116,3.26,6,0.0,0.0,0.0,0.0,1.63,7-Day Average Ship Traffic through the Panama Canal on Nov. 30?: 29+
+stsc-panama-week-2026-11-22-ge175,panama_weekly_20261116,7.62,6,0.0,0.0,0.0,0.0,0.0,Traffic through the Panama Canal next week?: 175+ Ships
+stsc-panama-week-2026-11-22-ge195,panama_weekly_20261116,7.62,4,0.0,0.0,0.0,0.0,0.0,Traffic through the Panama Canal next week?: 195+ Ships
+stsc-suez-week-2026-11-22-ge330,suez_weekly_20261116,7.62,1,0.0,0.0,0.0,0.0,0.0,Traffic through the Suez Canal next week?: 330+ Ships
+tac-cca-01-03-2027-bestcostume-labol,culture_5_other_20261215,5.0,1,0.02,0.02,0.02,0.0,0.0,Critics Choice Winner: Best Costume Design: La Bola Negra
+stsc-malacca-week-2026-11-22-ge1600,malacca_weekly_20261116,7.62,3,0.0,0.0,0.0,0.0,0.0,Traffic through the Malacca Strait next week?: 1600+ Ships
+nocc-fda-heiove-2026-12-18,politics_t4_coverage_20261103,2.0,63,0.01,40.27,40.27,0.0,0.0,"Heidi Overton Confirmed as FDA Commissioner?: By December 18, 2026"
+paccc-usse-general-2028-11-07-rep,politics_20_20261207,20.0,2,2.02,53.45,53.45,0.0,0.0,2028 U.S. Senate Election Winner: Republican Party
+patc-biggame-attend-2027-02-14-drake,culture_5_other_20261215,5.0,4,200.0,200.0,200.0,0.0,0.0,Who Will Attend the 2027 Big Game: Drake
+patc-nfl-kc-2027-01-10-taysw-gte6,culture_5_other_20261215,5.0,3,0.01,0.01,0.01,0.0,0.0,Taylor Swift Number of Chiefs Games Attended: 6+ Games
+pic-congress-impeach-2027-06-30-hegseth,politics_mid_20261109,75.0,84,11.26,1789.73,3228.2,0.0,3.13,"Who Will Be Impeached by June 30, 2027?: Pete Hegseth"
+prdc-dis-avengersdoomsday-2026-12-18,culture_5_other_20261215,5.0,2,0.0,0.0,0.0,0.0,0.0,"Avengers: Doomsday Released By...?: December 18, 2026"
+pvwc-usgub-ny-nas-2026-11-03-kathoc,politics_low_20261031,20.0,7,5.0,20.49,20.49,0.0,1.06,New York Governor Election: Nassau County Winner: Kathy Hochul (D)
+spotrc-spotify-1songglbl-2026-12-11-laschr,culture_low_20260924_v2,40.0,3,0.01,0.48,0.48,0.0,0.0,Spotify #1 Song (Global) Week of December 11?: Last Christmas - Wham!
 pvwc-usp-sc-2028-11-07-rep,presidential_2028_state_winners_20261028,25.0,1,0.01,0.01,0.01,0.0,0.0,2028 Presidential Election: South Carolina Winner: Republican Party
 pvwc-usp-wy-2028-11-07-dem,presidential_2028_state_winners_20261028,25.0,1,0.56,0.56,0.56,0.0,0.0,2028 Presidential Election: Wyoming Winner: Democratic Party
-tac-oscars-nomcount-tomhol-2027-01-21-gte2,culture_low_20260924_v2,40.0,2,5.69,5.71,5.71,0.0,0.0,Tom Holland Number of Oscar Nominations: 2+
-tc-temp-laxhigh-2026-11-12-gte80lt81f,climate_20260924,185.0,1,8.5,8.5,8.5,0.0,0.0,Highest temperature in Los Angeles on November 12?: 80 to 81
-tc-temp-laxhigh-2026-11-18-gte62lt63f,climate_20260924,185.0,1,6.0,6.0,6.0,0.0,0.0,Highest temperature in Los Angeles on November 18?: 62 to 63
-aaagaspc-usdsl-day-2026-11-17-gt5pt9850,diesel_day_week_month_20261110,15.0,1,56.0,56.0,56.0,0.0,0.0,US Diesel Prices on November 17th: Above $5.9850
+pvwc-usse-ks-lea-2026-11-03-dem,politics_low_20261031,20.0,1,2.0,2.0,2.0,0.0,0.0,Kansas Senate Election: Leavenworth County Winner: Adam Hamilton (D)
+rdc-cbr-2026-12-18-nochng,macro_series_international_20261215,10.0,1,100.0,100.0,100.0,0.0,0.0,Bank of Russia Decision in December?: No Change
+rncpc-usrentcpi-fall-2027-yes,macro_5_20261215,5.0,6,0.01,0.01,0.01,0.0,0.0,Will US Rents Fall in 2027?: Yes
+rotc-pop-dune3-2026-12-21-gte95,culture_series_rotten_tomatoes_20261209,20.0,4,0.01,0.0,0.01,0.0,0.0,Dune: Part Three Popcornmeter Score?: 95+
+rotc-t-avedoo-dunpar-2026-12-21-avedoo,culture_10_20261215,10.0,20,2.01,0.0,206.5,0.0,0.0,Will Avengers: Doomsday have a higher Rotten Tomatoes score than Dune: Part Three?: Avengers: Doomsday
+spotrc-spotify-1songglbl-2026-12-04-allwan,culture_low_20260924_v2,40.0,1,0.01,0.01,0.01,0.0,0.0,Spotify #1 Song (Global) Week of December 4?: All I Want for Christmas Is You - Mariah Carey
+pvwc-usp-nj-2028-11-07-rep,presidential_2028_state_winners_20261028,25.0,4,0.01,4.19,4.19,0.0,0.0,2028 Presidential Election: New Jersey Winner: Republican Party
 tc-temp-miahigh-2026-11-12-gte85lt86f,climate_20260924,185.0,1,1.5,1.5,1.5,0.0,0.0,Highest temperature in Miami on November 12?: 85 to 86
 tc-temp-miahigh-2026-11-13-gte81lt82f,climate_20260924,185.0,1,1.0,1.0,1.0,0.0,0.0,Highest temperature in Miami on November 13?: 81 to 82
 tc-temp-miahigh-2026-11-14-gte72lt73f,climate_20260924,185.0,2,1.41,1.41,1.41,0.0,0.0,Highest temperature in Miami on November 14?: 72 to 73
@@ -271,45 +637,101 @@ tc-temp-miahigh-2026-11-15-gte79lt80f,climate_20260924,185.0,3,5.47,5.47,5.47,0.
 tc-temp-miahigh-2026-11-16-gte80lt81f,climate_20260924,185.0,3,5.5,5.5,5.5,0.0,0.0,Highest temperature in Miami on November 16?: 80 to 81
 tc-temp-miahigh-2026-11-17-gte80lt81f,climate_20260924,185.0,3,5.52,5.52,5.52,0.0,0.0,Highest temperature in Miami on November 17?: 80 to 81
 tc-temp-miahigh-2026-11-18-gte80lt81f,climate_20260924,185.0,2,5.45,5.45,5.45,0.0,0.0,Highest temperature in Miami on November 18?: 80 to 81
+tac-cca-01-03-2027-besttvdrmsupacto-gerhow,culture_5_other_20261215,5.0,1,56.0,56.0,56.0,0.0,0.0,Critics Choice Winner: Best Supporting Actor in a Drama Series: Gerran Howell
+tc-temp-miahigh-2026-11-20-gte82lt83f,climate_20260924,185.0,1,5.5,5.5,5.5,0.0,0.0,Highest temperature in Miami on November 20?: 82 to 83
+tc-temp-miahigh-2026-11-20-gte84lt85f,climate_20260924,185.0,2,5.45,0.45,5.45,0.0,0.0,Highest temperature in Miami on November 20?: 84 to 85
+tc-temp-miahigh-2026-11-24-gte82lt83f,climate_20260924,185.0,1,5.01,5.01,5.01,0.0,0.0,Highest temperature in Miami on November 24?: 82 to 83
+tc-temp-miahigh-2026-11-25-gte77lt78f,climate_20260924,185.0,1,5.45,5.45,5.45,0.0,0.0,Highest temperature in Miami on November 25?: 77 to 78
+tc-temp-miahigh-2026-11-26-gte81lt82f,climate_20260924,185.0,1,5.45,5.45,5.45,0.0,0.0,Highest temperature in Miami on November 26?: 81 to 82
+tc-temp-miahigh-2026-11-27-gte74lt75f,climate_20260924,185.0,3,0.47,8.35,8.35,0.0,0.0,Highest temperature in Miami on November 27?: 74 to 75
+tc-temp-miahigh-2026-11-28-gte72lt73f,climate_20260924,185.0,3,0.45,0.45,0.45,0.0,0.0,Highest temperature in Miami on November 28?: 72 to 73
+tc-temp-miahigh-2026-11-29-gte80lt81f,climate_20260924,185.0,3,0.41,0.41,0.41,0.0,0.0,Highest temperature in Miami on November 29?: 80 to 81
 tc-temp-miahigh-2026-11-19-gte80lt81f,climate_20260924,185.0,2,5.5,5.5,5.5,0.0,0.0,Highest temperature in Miami on November 19?: 80 to 81
-tc-temp-nychigh-2026-11-14-gte44lt45f,climate_20260924,185.0,1,0.5,0.5,0.5,0.0,0.0,Highest temperature in NYC on November 14?: 44 to 45
-tc-temp-nychigh-2026-11-15-gte49lt50f,climate_20260924,185.0,3,2.07,0.45,2.07,0.0,0.0,Highest temperature in NYC on November 15?: 49 to 50
-tc-temp-nychigh-2026-11-16-gte51lt52f,climate_20260924,185.0,3,5.0,5.0,5.52,0.0,0.0,Highest temperature in NYC on November 16?: 51 to 52
-tc-temp-nychigh-2026-11-17-gte56lt57f,climate_20260924,185.0,3,5.41,148.0,148.0,0.0,0.0,Highest temperature in NYC on November 17?: 56 to 57
-tc-temp-nychigh-2026-11-18-gte60lt61f,climate_20260924,185.0,2,5.4,5.4,5.4,0.0,0.0,Highest temperature in NYC on November 18?: 60 to 61
-tc-temp-nychigh-2026-11-19-gte63lt64f,climate_20260924,185.0,3,5.43,5.43,5.43,0.0,0.0,Highest temperature in NYC on November 19?: 63 to 64
-tc-temp-sfohigh-2026-11-12-gte71lt72f,climate_20260924,185.0,1,11.0,11.0,11.0,0.0,0.0,Highest temperature in San Francisco on November 12?: 71 to 72
+tac-cca-01-03-2027-besttvdrmsupactre-sepmoa,culture_5_other_20261215,5.0,1,5.01,5.01,5.01,0.0,0.0,Critics Choice Winner: Best Supporting Actress in a Drama Series: Sepideh Moafi
+tac-cca-01-03-2027-besttvlimacto-pauant,culture_5_other_20261215,5.0,1,1.49,1.49,1.49,0.0,0.0,Critics Choice Winner: Best Actor in a Limited Series or Movie Made for Television: Paul Anthony Kelly
+tac-oscars-nomcount-tomhol-2027-01-21-eq0,culture_5_oscars_20261209,5.0,4,1.65,1.65,1.65,0.0,0.0,Tom Holland Number of Oscar Nominations: 0
+tac-oscars-nomcount-tomhol-2027-01-21-gte2,culture_5_oscars_20261209,5.0,21,5.69,8.43,936.39,0.0,0.0,Tom Holland Number of Oscar Nominations: 2+
+tac-steam-visual-2027-01-02-marath,culture_5_other_20261215,5.0,1,0.01,0.01,0.01,0.0,0.0,Steam Awards Winner: Outstanding Visual Style: Marathon
+tc-temp-laxhigh-2026-11-12-gte80lt81f,climate_20260924,185.0,1,8.5,8.5,8.5,0.0,0.0,Highest temperature in Los Angeles on November 12?: 80 to 81
+tc-temp-laxhigh-2026-11-18-gte62lt63f,climate_20260924,185.0,1,6.0,6.0,6.0,0.0,0.0,Highest temperature in Los Angeles on November 18?: 62 to 63
+tc-temp-laxhigh-2026-11-20-gte70f,climate_20260924,185.0,2,10.8,10.8,10.8,0.0,0.0,Highest temperature in Los Angeles on November 20?: 70 or above
+tc-temp-mdwhigh-2026-12-20-lt44f,climate_20260924,185.0,2,5.0,5.0,5.0,0.0,0.0,Highest temperature in Chicago on December 20?: 43 or below
+tc-temp-laxhigh-2026-12-11-gte74lt75f,climate_20260924,185.0,1,2.0,2.0,2.0,0.0,0.0,Highest temperature in Los Angeles on December 11?: 74 to 75
+tc-temp-laxhigh-2026-12-20-gte72lt73f,climate_20260924,185.0,3,6.0,6.0,6.0,0.0,0.0,Highest temperature in Los Angeles on December 20?: 72 to 73
 tc-temp-mdwhigh-2026-11-16-gte51lt52f,climate_20260924,185.0,1,20.0,20.0,20.0,0.0,0.0,Highest temperature in Chicago on November 16?: 51 to 52
-aaagaspc-usdsl-day-2026-11-18-gt5pt9850,diesel_day_week_month_20261110,15.0,1,0.0,0.0,0.0,0.0,0.0,US Diesel Prices on November 18th: Above $5.9850
-aaagaspc-usdsl-highc-20261029-20261231-gt6pt6000,diesel_day_week_month_20261110,15.0,1,8.91,8.91,8.91,0.0,0.0,: Above $6.6000
-aaagaspc-usdsl-highc-20261029-20261231-gt7pt6000,diesel_day_week_month_20261110,15.0,1,500.0,500.0,500.0,0.0,0.0,: Above $7.6000
-aaagaspc-usdsl-highc-20261029-20261231-gt8pt0000,diesel_day_week_month_20261110,15.0,3,1.84,1.84,1.84,0.0,0.0,: Above $8.0000
-aaagaspc-usdsl-lowc-20261029-20261231-lt4pt9000,diesel_day_week_month_20261110,15.0,1,1.0,1.0,1.0,0.0,0.0,: Below $4.9000
-aaagaspc-usdsl-lowc-20261029-20261231-lt5pt5000,diesel_day_week_month_20261110,15.0,1,1.0,1.0,1.0,0.0,0.0,: Below $5.5000
-aaagaspc-usdsl-lowc-20261029-20261231-lt5pt7000,diesel_day_week_month_20261110,15.0,1,278.0,278.0,278.0,0.0,0.0,: Below $5.7000
-aaagaspc-usdsl-week-2026-11-16-gt6pt0000,diesel_day_week_month_20261110,15.0,2,2.0,200.0,200.0,0.0,0.0,US Diesel Prices This Week: Above $6.0000
-aaagaspc-usdsl-week-2026-11-16-gt6pt1000,diesel_day_week_month_20261110,15.0,1,0.0,0.0,0.0,0.0,0.0,US Diesel Prices This Week: Above $6.1000
-aaagaspc-usgas-highw-2026-11-15-gt4pt1400,macro_low_20260924,15.0,1,15.47,15.47,15.47,0.0,0.0,How High Will US Gas Prices Get This Week?: Above $4.1400
-aaagaspc-usgas-highw-2026-11-15-gt4pt2000,macro_low_20260924,15.0,7,1.0,5.0,5.0,0.0,0.0,How High Will US Gas Prices Get This Week?: Above $4.2000
-aaagaspc-usgas-loww-2026-11-15-lt3pt8800,macro_low_20260924,15.0,2,0.01,0.0,0.01,0.0,0.0,How Low Will US Gas Prices Get This Week?: Below $3.8800
-aaagaspc-usgas-loww-2026-11-15-lt3pt9600,macro_low_20260924,15.0,1,1.01,1.01,1.01,0.0,0.0,How Low Will US Gas Prices Get This Week?: Below $3.9600
-ccrc-ntflx-1movus-2026-11-17-dogchr,culture_low_20260924_v2,40.0,1,0.01,0.01,0.01,0.0,0.0,Top US Netflix Movie This Week?: A Dog's Perfect Christmas
-ccrc-ntflx-1shwglbl-2026-11-17-bladv2,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Top Global Netflix Show This Week?: Black Doves: Season 2
-ewc-usterr-gu-2026-11-03-dem,politics_t4_coverage_20261103,2.0,19,0.0,0.0,0.0,0.0,0.0,Guam Governor Election Winner: Therese Terlaje (D)
-ewc-usag-oh-2026-11-03-dem,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,Ohio Attorney General Election Winner: John Kulewicz (D)
-cranc-uspres28-aleoca-2027-06-30,politics_mid_20261109,75.0,3,2.31,10.13,10.13,0.0,0.0,"AOC Announces a Presidential Run?: By June 30, 2027"
-cpoc-ussec-ia-sc-ak-2026-11-03-dia-dsc-rak,politics_low_20261031,20.0,18,5.1,0.0,5.1,0.0,0.0,"Senate Combo: Iowa, South Carolina, Alaska: Dems IA & SC, Reps AK"
-cmovcuss-usseclose-tx-ne-2026-11-03-tx,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Texas or Nebraska?: Texas
-cmovcuss-usseclose-tx-ak-2026-11-03-tx,politics_t4_coverage_20261103,2.0,4,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Texas or Alaska?: Texas
-cmovcuss-usseclose-tx-ak-2026-11-03-ak,politics_t4_coverage_20261103,2.0,4,0.0,0.0,0.0,0.0,0.0,Closer Senate Race: Texas or Alaska?: Alaska
-cmovcuss-usseclose-nc-ga-2026-11-03-nc,politics_t4_coverage_20261103,2.0,6,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: North Carolina or Georgia?: North Carolina
-ccrc-ntflx-1shwglbl-2026-11-17-matper,culture_low_20260924_v2,40.0,1,0.01,0.01,0.01,0.0,0.0,Top Global Netflix Show This Week?: The One About Matthew Perry: Season 1
-cmovcuss-usseclose-me-tx-2026-11-03-tx,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Maine or Texas?: Texas
-cmovcuss-usseclose-me-tx-2026-11-03-me,politics_t4_coverage_20261103,2.0,4,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Maine or Texas?: Maine
+tc-temp-mdwhigh-2026-11-23-gte41lt42f,climate_20260924,185.0,3,13.0,13.0,13.0,0.0,0.0,Highest temperature in Chicago on November 23?: 41 to 42
+tc-temp-mdwhigh-2026-11-24-gte39lt40f,climate_20260924,185.0,1,13.0,13.0,13.0,0.0,0.0,Highest temperature in Chicago on November 24?: 39 to 40
+tc-temp-mdwhigh-2026-11-27-gte47lt48f,climate_20260924,185.0,3,8.0,8.0,8.0,0.0,0.0,Highest temperature in Chicago on November 27?: 47 to 48
+tc-temp-mdwhigh-2026-12-18-gte34lt35f,climate_20260924,185.0,2,6.0,5.0,6.0,0.0,0.0,Highest temperature in Chicago on December 18?: 34 to 35
+tc-temp-mdwhigh-2026-12-19-gte38lt39f,climate_20260924,185.0,1,6.0,6.0,6.0,0.0,0.0,Highest temperature in Chicago on December 19?: 38 to 39
+tc-temp-laxhigh-2026-11-26-gte79lt80f,climate_20260924,185.0,2,20.0,15.0,20.0,0.0,0.0,Highest temperature in Los Angeles on November 26?: 79 to 80
+cpausp-gold-updown-1d-2026-11-30-2315z,metals_gold_updown_1d_20261110,1000.0,1,2.16,2.16,2.16,0.0,0.0,Gold Up or Down Daily: Gold Up or Down Daily
+cpausp-gold-updown-1h-2026-11-20-0800z,metals_gold_updown_1h_20261110,60.0,1,47.16,47.16,47.16,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-11-23-0100z,metals_gold_updown_1h_20261110,60.0,1,0.0,0.0,0.0,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-01-1200z,metals_gold_updown_1h_20261110,60.0,1,40.09,40.09,40.09,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-03-1300z,metals_gold_updown_1h_20261110,60.0,1,26.56,26.56,26.56,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-07-0200z,metals_gold_updown_1h_20261110,60.0,1,0.01,0.01,0.01,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-07-1200z,metals_gold_updown_1h_20261110,60.0,1,20.59,20.59,20.59,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+mlaec-swepm-2026-09-13-ebbbus,politics_low_20261031,20.0,6,0.0,0.0,0.0,0.0,0.0,Prime Minister of Sweden After The Next Election: Ebba Busch
+cpausp-gold-updown-1h-2026-12-15-0700z,metals_gold_updown_1h_20261110,60.0,1,0.0,0.0,0.0,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-16-1400z,metals_gold_updown_1h_20261110,60.0,1,0.0,0.0,0.0,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-17-0200z,metals_gold_updown_1h_20261110,60.0,1,20.54,20.54,20.54,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-18-1500z,metals_gold_updown_1h_20261110,60.0,1,20.56,20.56,20.56,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
+cpngf-natgas-updown-1h-2026-12-03-1300z,energy_natgas_up_down_1h_20261121,15.0,1,0.0,0.0,0.0,0.0,0.0,Natural Gas Up or Down Hourly: Natural Gas Up or Down Hourly
+cpngf-natgas-updown-1h-2026-12-08-1300z,energy_natgas_up_down_1h_20261121,15.0,1,20.55,20.55,20.55,0.0,0.0,Natural Gas Up or Down Hourly: Natural Gas Up or Down Hourly
+cpngf-natgas-updown-1h-2026-12-15-0700z,energy_natgas_up_down_1h_20261121,15.0,1,0.0,0.0,0.0,0.0,0.0,Natural Gas Up or Down Hourly: Natural Gas Up or Down Hourly
+cpngf-natgas-updown-1h-2026-12-16-1400z,energy_natgas_up_down_1h_20261121,15.0,1,0.0,0.0,0.0,0.0,0.0,Natural Gas Up or Down Hourly: Natural Gas Up or Down Hourly
+cpausp-gold-updown-1h-2026-12-08-1300z,metals_gold_updown_1h_20261110,60.0,1,20.18,20.18,20.18,0.0,0.0,Gold Up or Down Hourly: Gold Up or Down Hourly
 cmovcusg-usgubclose-ga-wi-2026-11-03-wi,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,Closer Governor Race: Georgia or Wisconsin?: Wisconsin
-cmovcusg-usgubclose-ca-ny-2026-11-03-ny,politics_t4_coverage_20261103,2.0,26,1.05,0.05,1.05,0.0,0.0,Closer Governor Race: California or New York?: New York
-cmovcusg-usgubclose-2026-11-03-mn,politics_t4_coverage_20261103,2.0,13,0.0,0.0,0.0,0.0,0.0,Closest Governor's Race?: Minnesota
-cmovcusg-usgubclose-2026-11-03-ks,politics_t4_coverage_20261103,2.0,2,1.0,1.0,1.0,0.0,0.0,Closest Governor's Race?: Kansas
-ccrc-ntflx-1shwglbl-2026-11-24-thebod,culture_low_20260924_v2,40.0,1,0.01,0.01,0.01,0.0,0.0,Top Global Netflix Show This Week?: The Body: Season 1
-ccrc-ntflx-1shwglbl-2026-11-17-taknat,culture_low_20260924_v2,40.0,1,0.0,0.0,0.0,0.0,0.0,Top Global Netflix Show This Week?: Taken: Natalee Holloway: Season 1
+cmovcuss-usseclose-me-tx-2026-11-03-me,politics_t4_coverage_20261103,2.0,4,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Maine or Texas?: Maine
+cmovcuss-usseclose-me-tx-2026-11-03-tx,politics_t4_coverage_20261103,2.0,1,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Maine or Texas?: Texas
 cmovcuss-usseclose-mi-nh-2026-11-03-nh,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Michigan or New Hampshire?: New Hampshire
+cmovcuss-usseclose-nc-ga-2026-11-03-nc,politics_t4_coverage_20261103,2.0,6,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: North Carolina or Georgia?: North Carolina
+cmovcuss-usseclose-tx-ak-2026-11-03-ak,politics_t4_coverage_20261103,2.0,9,0.0,0.0,0.0,0.0,0.0,Closer Senate Race: Texas or Alaska?: Alaska
+cmovcuss-usseclose-tx-ak-2026-11-03-tx,politics_t4_coverage_20261103,2.0,4,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Texas or Alaska?: Texas
+cmovcuss-usseclose-tx-ne-2026-11-03-tx,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,Closer Senate Race: Texas or Nebraska?: Texas
+cpagsp-silver-updown-1h-2026-12-18-1500z,metals_silver_updown_1h_20261110,40.0,1,61.65,61.65,61.65,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-11-23-0100z,metals_silver_updown_1h_20261110,40.0,1,10.0,10.0,10.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-12-01-1200z,metals_silver_updown_1h_20261110,40.0,1,10.0,10.0,10.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-12-03-1300z,metals_silver_updown_1h_20261110,40.0,1,0.0,0.0,0.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-12-07-0200z,metals_silver_updown_1h_20261110,40.0,1,1.0,1.0,1.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-12-07-1200z,metals_silver_updown_1h_20261110,40.0,1,0.0,0.0,0.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-12-08-1300z,metals_silver_updown_1h_20261110,40.0,1,0.0,0.0,0.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-12-15-0700z,metals_silver_updown_1h_20261110,40.0,1,0.0,0.0,0.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-12-16-1400z,metals_silver_updown_1h_20261110,40.0,1,0.0,0.0,0.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+cpagsp-silver-updown-1h-2026-11-20-0800z,metals_silver_updown_1h_20261110,40.0,1,81.0,81.0,81.0,0.0,0.0,Silver Up or Down Hourly: Silver Up or Down Hourly
+kpic-cost-q1eps-2026-12-10-above-5pt02,kpic_20261116,250.0,1,1.01,1.01,1.01,0.0,0.0,Will Costco (COST) beat Q1 FY2027 quarterly earnings?: GAAP EPS Above $5.02
+kpic-crwv-q3eps-2026-11-10-above-neg1pt18,kpic_20261107,250.0,2,17.97,12.84,17.97,0.0,0.0,Will CoreWeave (CRWV) beat Q3 2026 quarterly earnings?: GAAP EPS Above -$1.18
+kpic-crwv-q4eps-2027-02-25-above-neg0pt61,kpic_20261215,100.0,57,0.04,3284.04,14681.07,0.0,2.32,Will CoreWeave (CRWV) beat Q4 2026 quarterly earnings?: GAAP EPS Above -$0.61
+kpic-crwv-q4rpo-2027-02-25-above-142pt5b,kpic_20261116,250.0,1,0.01,0.01,0.01,0.0,0.0,CoreWeave Q4 2026 Remaining Performance Obligations (RPO)?: Above $142.5 Billion
+kpic-dell-q3isgrev-2026-11-24-above-33pt5b,kpic_20261116,250.0,2,0.0,0.0,0.0,0.0,0.0,Dell Technologies Q3 FY2027 Infrastructure Solutions Group Revenue?: Above $33.5 Billion
+kpic-hd-q3eps-2026-11-17-above-3pt95,kpic_20261107,250.0,4,5.77,0.01,1971.53,0.0,0.0,Will Home Depot (HD) beat Q3 FY2026 quarterly earnings?: Non-GAAP EPS Above $3.95
+kpic-nvda-q3dcrev-2026-11-17-above-105b,kpic_20261116,250.0,1,0.0,0.0,0.0,0.0,0.0,NVIDIA Q3 FY2027 Data Center Revenue?: Above $105 Billion
+cpngf-natgas-updown-1h-2026-12-18-0200z,energy_natgas_up_down_1h_20261121,15.0,1,20.54,20.54,20.54,0.0,0.0,Natural Gas Up or Down Hourly: Natural Gas Up or Down Hourly
+kpic-nvda-q3gm-2026-11-17-71-73pct,kpic_20261107,250.0,1,0.01,0.01,0.01,0.0,0.0,NVIDIA Q3 FY2027 Non-GAAP Gross Margin?: 71% to 73%
+kpic-okta-q3crpo-2026-12-01-gte15pt5pct,kpic_20261116,250.0,2,0.02,0.02,0.02,0.0,0.0,Okta Q3 FY2027 Current RPO Growth?: 15.5% or More
+kpic-tgt-q3comp-2026-11-18-lt1pct,kpic_20261116,250.0,2,1.02,1.02,1.02,0.0,0.0,Target Q3 FY2026 Comparable Sales Growth?: Less Than 1%
+kpic-ttwo-gta6rec-2027-01-31-gt815pt7m,kpic_20261116,250.0,5,41.72,9027.59,9027.59,0.0,1.96,Will GTA VI break the 24-hour sales record?: Break The Record?
+kpic-zs-q1eps-2026-12-02-above-1pt19,kpic_20261116,250.0,31,11.55,0.0,32102.06,0.0,0.0,Will Zscaler (ZS) beat Q1 FY2027 quarterly earnings?: Non-GAAP EPS Above $1.19
+lawec-phl-trashreworld-2026-12-31,politics_60_20261207,60.0,9,0.21,0.21,0.22,0.0,0.0,"Philadelphia Enacts Trash Contracts Without Reworld?: By December 31, 2026"
+lawec-sf-buildact-2026-12-31,politics_60_20261207,60.0,11,0.21,38.62,879.67,0.0,0.0,"San Francisco Enacts the BUILD Act?: By December 31, 2026"
+lawec-usleg-farmbill-2026-12-31,politics_60_20261207,60.0,11,0.21,0.97,0.97,0.0,0.0,"US Enacts the 2026 Farm Bill?: By December 31, 2026"
+kpic-nvda-q3dcrev-2026-11-17-above-115b,kpic_20261116,250.0,2,0.01,0.0,0.01,0.0,0.0,NVIDIA Q3 FY2027 Data Center Revenue?: Above $115 Billion
+cpoc-ussec-ia-sc-ak-2026-11-03-dia-dsc-rak,politics_low_20261031,20.0,18,5.1,0.0,5.1,0.0,0.0,"Senate Combo: Iowa, South Carolina, Alaska: Dems IA & SC, Reps AK"
+cpwtif-wti-updown-1h-2026-12-03-1300z,energy_wti_up_down_1h_20261121,30.0,1,20.55,20.55,20.55,0.0,0.0,WTI Crude Up or Down Hourly: WTI Crude Up or Down Hourly
+cpwtif-wti-updown-1h-2026-12-07-0200z,energy_wti_up_down_1h_20261121,30.0,1,0.0,0.0,0.0,0.0,0.0,WTI Crude Up or Down Hourly: WTI Crude Up or Down Hourly
+cpwtif-wti-updown-1h-2026-12-08-1300z,energy_wti_up_down_1h_20261121,30.0,1,20.0,20.0,20.0,0.0,0.0,WTI Crude Up or Down Hourly: WTI Crude Up or Down Hourly
+cpwtif-wti-updown-1h-2026-12-17-0200z,energy_wti_up_down_1h_20261121,30.0,1,0.0,0.0,0.0,0.0,0.0,WTI Crude Up or Down Hourly: WTI Crude Up or Down Hourly
+cpwtif-wti-updown-1h-2026-12-18-0200z,energy_wti_up_down_1h_20261121,30.0,1,120.17,120.17,120.17,0.0,0.0,WTI Crude Up or Down Hourly: WTI Crude Up or Down Hourly
+cranc-uspres28-aleoca-2027-06-30,politics_mid_20261109,75.0,3,2.31,10.13,10.13,0.0,0.0,"AOC Announces a Presidential Run?: By June 30, 2027"
+eggpc-useggs-dec-2027-01-13-gt2pt35,macro_series_eggs_20261215,25.0,1,0.01,0.01,0.01,0.0,0.0,Price of a Dozen Eggs in December: Above $2.35
+kpic-avgo-q4eps-2026-12-09-above-3pt89,kpic_20261116,250.0,35,5.03,518.62,9373.21,0.0,35.5,Will Broadcom (AVGO) beat Q4 FY2026 quarterly earnings?: Non-GAAP EPS Above $3.89
+ewc-pres-srb-2026-12-27-radsai,politics_5_20261208,5.0,1,50.0,50.0,50.0,0.0,0.0,Serbia Presidential Election Winner: Radomir Saicic
+ewc-usag-oh-2026-11-03-dem,politics_t4_coverage_20261103,2.0,7,1.0,1.0,1.0,0.0,0.0,Ohio Attorney General Election Winner: John Kulewicz (D)
+ewc-usterr-gu-2026-11-03-dem,politics_t4_coverage_20261103,2.0,24,0.0,0.0,0.0,0.0,0.0,Guam Governor Election Winner: Therese Terlaje (D)
+ewc-usterr-gu-2026-11-03-rep,politics_t4_coverage_20261103,2.0,5,1.0,1.0,1.0,0.0,0.0,Guam Governor Election Winner: Vicente Ada (R)
+fausd-coastalflood-miamidade-2026-12-28-advisory,politics_60_20261207,60.0,5,0.01,0.01,0.01,0.0,0.0,"Will the National Weather Service issue a Coastal Flood Advisory for Miami-Dade County during December 20 to December 28, 2026?: Will the National Weather Service issue a Coastal Flood Advisory for Miami-Dade County during December 20 to December 28, 2026?"
+fivyc-5yr-hi-mth-12-2026-gte4pt95,macro_series_treasury_yields_20261215,20.0,1,0.01,0.01,0.01,0.0,0.0,How High Will 5-YR Treasury Yield Go in December?: 4.95% or Higher
+gdpc-cagdp-oct-mom-2026-12-23-gt0pt1pct,macro_series_international_20261215,10.0,5,1.0,0.01,1.0,0.0,0.0,Canada GDP Growth in October (MoM): Above 0.1%
+kpic-amd-q4eps-2027-02-02-above-2pt98,kpic_20261215,100.0,57,2.58,0.01,12372.33,0.0,0.0,Will Advanced Micro Devices (AMD) beat Q4 2026 quarterly earnings?: Non-GAAP EPS Above $2.98
+enwc-uspres-nom-dem-2028-dsa-dsaend,politics_1000_20261207,1000.0,22,45.37,50796.58,86408.76,0.0,1.11,DSA-Endorsed Candidate Wins 2028 Democratic Presidential Nomination?: DSA-Endorsed Candidate
