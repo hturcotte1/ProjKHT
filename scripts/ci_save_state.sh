@@ -48,7 +48,10 @@ for attempt in 1 2 3 4; do
   for f in "${changed[@]}"; do
     [ -f "$f" ] || continue
     mkdir -p "$snap/$(dirname "$f")"
-    cp -p "$f" "$snap/$f.partial" 2>/dev/null && mv -f "$snap/$f.partial" "$snap/$f"
+    # The copy takes the time of the copy, not the time of the file it was made from. git decides by size and
+    # time whether to read a file again, and with the first file's time a rewrite of the same size in the same
+    # second as the copy saved before was taken as unchanged (found by a test that failed one run in twelve).
+    cp "$f" "$snap/$f.partial" 2>/dev/null && mv -f "$snap/$f.partial" "$snap/$f"
   done
   for d in "${dirs[@]}"; do                       # one at a time: git adds nothing at all if any one path is missing
     if [ -e "$snap/$d" ]; then git -C "$snap" add -- "$d"; fi

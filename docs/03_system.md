@@ -604,7 +604,13 @@ The job on GitHub that runs these recorders lasts five hours. It pushes
 what has been recorded once an hour, and once more just after 22:00 UTC,
 with `scripts/ci_save_state.sh`. That script works in a second checkout,
 so the programs that are still recording are not disturbed, and it copies
-only the files the job itself has written. If a run ends badly after more
+only the files the job itself has written. (Until 19 December 2026 the
+copies kept the time of the file they were made from, and a file
+rewritten with the same size within the same second as the copy saved
+before was then taken as unchanged. The recorders' files only grow, so
+no recording is known to have been affected; a test that failed one run
+in twelve showed it, and the copies now take the time of the copy.) If
+a run ends badly after more
 than ten minutes, which is what a lost machine looks like, a second job
 in the same workflow starts the next run at once from a fresh machine. A
 run that fails sooner is a fault, and is not restarted that way, so that
