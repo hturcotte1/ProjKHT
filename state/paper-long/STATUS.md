@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-19 19:07 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-19 22:06 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $996.32 |
+| Equity (positions marked at the bid) | $996.65 |
 | Starting bankroll | $1,000.00 |
-| Change | $-3.68 (-0.37%) |
+| Change | $-3.35 (-0.33%) |
 | Cash | $500.69 |
 | In positions (cost) | $500.25 |
 | Realised profit | $+0.94 |
@@ -28,18 +28,18 @@ As of 2026-12-19 19:07 UTC. Started 2026-11-10 20:50 UTC.
 | Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.980 | $+0.14 | 71 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.962 | $-0.14 | 71 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.960 | $+1.01 | 102 |
-| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.961 | $+0.23 | 102 |
+| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.962 | $+0.25 | 102 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.927 | $-0.34 | 102 |
 | Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.940 | $-0.06 | 102 |
-| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.470 | $-9.67 | 102 |
+| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.480 | $-9.45 | 102 |
 | Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.910 | $-0.49 | 102 |
 | Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.940 | $+1.12 | 102 |
 | Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.970 | $+0.01 | 102 |
-| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.961 | $+0.45 | 102 |
-| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.960 | $+0.32 | 102 |
-| Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.937 | $+0.59 | 102 |
+| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.962 | $+0.47 | 102 |
+| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.951 | $+0.13 | 102 |
+| Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.939 | $+0.64 | 102 |
 | GTA VI Online released by March 31, 2027? | No | 21.3 | 0.941 | 0.920 | $-0.44 | 102 |
-| Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.910 | $+0.00 | 102 |
+| Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.920 | $+0.22 | 102 |
 | Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.976 | $+0.06 | 102 |
 | Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.910 | $-0.22 | 102 |
 | Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.906 | $-0.63 | 120 |
@@ -82,4 +82,4 @@ As of 2026-12-19 19:07 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-114 cycles from 2026-11-10 20:50 UTC to 2026-12-19 19:07 UTC; equity $1,000.00 → $996.32. The longest gap between two cycles was 28.8 hours.
+115 cycles from 2026-11-10 20:50 UTC to 2026-12-19 22:06 UTC; equity $1,000.00 → $996.65. The longest gap between two cycles was 28.8 hours.

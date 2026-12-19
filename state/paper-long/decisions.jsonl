@@ -166,3 +166,4 @@
 {"action": "order", "dte": 102.78790566859146, "edge": 0.018387599995376314, "filled": 21.27, "kind": "TAKER", "market_id": 7003889, "order_id": "paper-127", "p_win": 0.9583875999953763, "price": 0.94, "reason": "GTA VI Online released by March 31, 2027? | buy 'No' at 0.940, est. 0.958, edge 1.84c, 103d", "side": "BUY", "size": 21.27, "status": "FILLED", "ts": 1797671064.9502337}
 {"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 15, "theme 'iran'": 1, "theme 'tech'": 1}, "count": 32, "ts": 1797692362.1464608}
 {"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 3, "theme 'tech'": 11, "theme 'world'": 1}, "count": 30, "ts": 1797707233.5330565}
+{"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 1, "theme 'nvidia'": 9, "theme 'tech'": 3, "theme 'world'": 1}, "count": 27, "ts": 1797717981.3143773}
