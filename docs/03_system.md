@@ -683,6 +683,16 @@ market, the last one recorded. The exchange cut the earnings pool from
 $250 to $100 a day from 18 December, so events that were open across
 that date are shown at $100 for their whole life. No test counts one.
 
+`scripts/us_first_offer_score.py --settle` reads the same recordings for
+test E1 (`docs/13_round_six.md`, section 9, fixed on 19 December 2026):
+a paper purchase of 100 "yes" at the first tight book of an earnings
+market that is one question on earnings per share, listed from 12:00 UTC
+that day, if they cost 20¢ to 60¢. It prints the markets that count, the
+purchases, the verdict by the bar fixed in advance, and, described, the
+markets listed before the rule. It writes `reports/research/e1_events.csv`
+and `e1_summary.txt`. It places no order and changes nothing in the
+recordings.
+
 `kht us-live` (`src/kht/trading/us_live.py`) follows every UTR match
 from a quarter of an hour before its listed start until its market
 closes, for test D1:

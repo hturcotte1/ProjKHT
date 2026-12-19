@@ -14,7 +14,10 @@ orders, in tennis, in gold and silver and in company earnings: five
 tests have been read, the last on 19 December, and none passes
 outright. The ladder test was run again and read on 11 December: it
 does not pass either. Two tests of the same kind are still running, and
-the exchange has cut the reward under both since they were fixed.** No real order was
+the exchange has cut the reward under both since they were fixed. A
+third, fixed on 19 December, buys instead of resting. One older test
+did clear its bar that day, on quotes of a contract or two: $155 in 38
+days.** No real order was
 ever placed, no key was ever used, and nothing was lost. Polymarket US is a separate exchange with its own markets,
 crowd, fees and data.
 
@@ -79,6 +82,7 @@ bar written down before its data existed. None passes outright**
 | K1 | Thirteen earnings events on seven report dates, at 100 contracts a side: $540 of reward against $590 lost on the orders traded against and on closing them before the report. −$3.83 an event where $5 was asked, with a t of −0.4 where 3 was asked. The losses came in the weeks before the reports and at closings in emptied books, not at the reports | **Does not pass** (read on 19 December) |
 | **R2c** | R2-utr's orders on the UTR matches from 3 December, forty dates of them. Sixteen dates in: 1,519 matches, +$0.08 a match, z 0.1. Level at the results, and 87¢ a match behind at the last price before the start | Read about 13 January |
 | **K2**, new on 11 December | K1's rule at 500 contracts a side, the programme's whole target size, on earnings events listed from that day: $25 an event with t of 3, on 24 events. None has been listed yet. What it was built on has gone since: on thirteen events that size is $172 behind, where on nine it was $471 ahead, and the pool is now $100 a day where it was $250 | Read when 24 are in, in February at the earliest. I do not expect it to pass |
+| **E1**, new on 19 December | Buy 100 "yes" at the first offers of 20¢ to 60¢ in the earnings markets that are one question, listed from that day, and hold. Judged at the price a day before the report: 5¢ a contract, with t of 2.58 by purchase and of 2 by week, on 40 purchases, and ahead at the results. None yet. On polymarket.com such first prices were too low in three seasons of five, and not in the latest | Read when 40 are in, by 15 June 2027 at the latest. About one chance in ten |
 
 **11 December: the exchange now pays less for the lead that is still
 being tested.** New versions of 84 sports reward programmes came into
@@ -100,9 +104,35 @@ cheaply. The rest came at the closings before the reports, in books the
 firms had already left (`docs/13_round_six.md`, section 6, under that
 date).
 
-What that leaves: nothing on Polymarket US that pays on paper. Every
-way tried of being paid for resting orders comes out at about nothing
-for a small account. What the formula pays is about what the orders
+**The same day: that one lead, followed.** If the firms sold "yes" too
+cheaply, a buyer would have gained. On the sixteen single-question
+earnings events finished so far, 100 "yes" bought at the first book with
+firms in it made 21¢ a contract. Most of that is one good season:
+fourteen of sixteen beat their figure. polymarket.com has asked the same
+question 1,664 times since September 2025. By the day before the report
+its prices were right. Its first prices under 60¢ were too low, by 12¢
+a contract after the US fee, but in three seasons of five and not in
+the latest one, which was the one check written down before it was run.
+What is different on Polymarket US is that the first offers are real
+and large, about 600 contracts or more, and often stand for a day. So one test is fixed
+on new markets, **E1** in the table above. It costs nothing to run and
+I expect it to fail.
+
+Two more things came out of it. On 23 November CrowdStrike published
+its quarter nine days early. polymarket.com had the price at 83¢ within
+the hour, and on Polymarket US "yes" stayed on offer at 41¢ for six
+hours, about 1,700 contracts of it. That took a merger, so it is a
+fact and not a rule. And the two forward tests fixed on 11 November were
+read: **F1**, buying what is 3¢ cheaper on Polymarket US than a
+tradable polymarket.com quote, **clears its bar** (+14¢ a contract a
+week later, t of 6 on 180 purchases), and is worth $155 in 38 days,
+because most of those quotes are for one or two contracts. **F2**, "No"
+at 90¢ to 98¢, is not confirmed (`docs/07_two_venues.md`, section 5;
+`docs/06_polymarket_us.md`, section 8).
+
+What that leaves: nothing on Polymarket US that pays more than a few
+dollars a day on paper. Every way tried of being paid for resting
+orders comes out at about nothing for a small account. What the formula pays is about what the orders
 lose to the people who trade against them, and where a few weeks of
 paper showed a margin the exchange has since cut the pool: UTR tennis
 by two fifths on 5 December, company earnings by three fifths on
@@ -123,7 +153,7 @@ decision.
   were too few for an account that swings as this one does. Test R2c
   (`docs/13_round_six.md`, section 7) is the same account on the UTR
   matches from 3 December, read once at forty dates, about 11 January.
-- **The recording job runs to 1 March 2027** for R2c and K2 (it
+- **The recording job runs to 1 March 2027** for R2c, K2 and E1 (it
   was to stop on 3 December, then on 25 January). To stop it sooner: an empty file
   `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
   *us-rewards-watchdog* in the Actions tab.
@@ -474,6 +504,10 @@ python scripts/us_top_score.py --settle       # tests G1 and Q1 (gold and silver
 
 ```bash
 python scripts/us_kpi_score.py --settle       # tests K1 and K2 (markets on company earnings)
+```
+
+```bash
+python scripts/us_first_offer_score.py --settle   # test E1 (the first offers of "yes" in those markets)
 ```
 
 ```bash
