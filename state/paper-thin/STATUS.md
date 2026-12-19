@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-18 23:48 UTC. Started 2026-11-10 19:18 UTC.
+As of 2026-12-19 02:58 UTC. Started 2026-11-10 19:18 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $999.92 |
+| Equity (positions marked at the bid) | $999.83 |
 | Starting bankroll | $1,000.00 |
-| Change | $-0.08 (-0.01%) |
+| Change | $-0.17 (-0.02%) |
 | Cash | $194.96 |
 | In positions (cost) | $792.80 |
 | Realised profit | $-12.24 |
@@ -20,17 +20,17 @@ As of 2026-12-18 23:48 UTC. Started 2026-11-10 19:18 UTC.
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
 | Will the Fed’s upper bound reach 4.5% or higher before 2027? | No | 6.5 | 0.956 | 0.991 | $+0.22 | 12 |
-| Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? | No | 20.6 | 0.971 | 0.956 | $-0.30 | 12 |
+| Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? | No | 20.6 | 0.971 | 0.955 | $-0.32 | 12 |
 | Will Donald Trump attend a US x Iran diplomatic meeting by December 31 | No | 20.8 | 0.960 | 0.989 | $+0.60 | 13 |
 | Will Trump meet with Changpeng Zhao in 2026? | No | 20.6 | 0.973 | 0.962 | $-0.23 | 13 |
 | Will Mamdani raise the minimum wage to $30 before 2027? | No | 20.7 | 0.969 | 0.993 | $+0.49 | 13 |
-| Trump, Putin, and Zelensky meet together before 2027? | No | 20.6 | 0.970 | 0.990 | $+0.41 | 13 |
+| Trump, Putin, and Zelensky meet together before 2027? | No | 20.6 | 0.970 | 0.994 | $+0.49 | 13 |
 | NATO troops fighting in Yemen before 2027? | No | 20.7 | 0.968 | 0.997 | $+0.60 | 13 |
-| AI wins IMO gold medal in 2026? | No | 20.9 | 0.961 | 0.982 | $+0.45 | 13 |
+| AI wins IMO gold medal in 2026? | No | 20.9 | 0.961 | 0.981 | $+0.43 | 13 |
 | Will Greece recognize Palestine before 2027? | No | 20.8 | 0.964 | 0.966 | $+0.03 | 13 |
 | U.S. evacuates Beirut Embassy by December 31? | No | 20.8 | 0.963 | 0.970 | $+0.15 | 13 |
 | Fetterman out by December 31, 2026? | No | 20.9 | 0.960 | 0.995 | $+0.74 | 13 |
-| Will Ricardo Ruiz Velasco be arrested in 2026? | No | 20.7 | 0.964 | 0.954 | $-0.21 | 13 |
+| Will Ricardo Ruiz Velasco be arrested in 2026? | No | 20.7 | 0.964 | 0.947 | $-0.35 | 13 |
 | Greece x Turkey military engagement by December 31? | No | 20.8 | 0.960 | 0.971 | $+0.23 | 13 |
 | Fetterman leaves the Democrats by December 31, 2026? | No | 20.7 | 0.969 | 0.997 | $+0.57 | 13 |
 | U.S. agrees to give Ukraine security guarantee by December 31, 2026? | No | 21.0 | 0.951 | 0.965 | $+0.29 | 13 |
@@ -43,10 +43,10 @@ As of 2026-12-18 23:48 UTC. Started 2026-11-10 19:18 UTC.
 | Will Russia capture Oleksiievo-Druzhkivka by December 31, 2026? | No | 20.8 | 0.960 | 0.980 | $+0.42 | 13 |
 | Will Russia capture Serhiivka by December 31? | No | 20.7 | 0.964 | 0.990 | $+0.54 | 13 |
 | Ukraine peace referendum scheduled by December 31? | No | 12.5 | 0.960 | 0.972 | $+0.15 | 13 |
-| Will the US federal government take a stake in Anduril Industries, Inc | No | 20.8 | 0.962 | 0.971 | $+0.20 | 13 |
+| Will the US federal government take a stake in Anduril Industries, Inc | No | 20.8 | 0.962 | 0.970 | $+0.18 | 13 |
 | Will Trump pardon Himself before 2027? | No | 20.9 | 0.961 | 0.991 | $+0.63 | 13 |
-| Will Trump visit Greenland by December 31? | No | 20.6 | 0.971 | 0.968 | $-0.07 | 13 |
-| Will Gavin Newsom announce a Presidential run by December 31, 2026? | No | 15.5 | 0.953 | 0.967 | $+0.21 | 13 |
+| Will Trump visit Greenland by December 31? | No | 20.6 | 0.971 | 0.969 | $-0.04 | 13 |
+| Will Gavin Newsom announce a Presidential run by December 31, 2026? | No | 15.5 | 0.953 | 0.968 | $+0.23 | 13 |
 | Will Lee Zeldin leave the Trump administration before 2027? | No | 20.9 | 0.955 | 0.970 | $+0.31 | 13 |
 | U.S. agrees to a new trade deal with "Indonesia" before 2027? | No | 20.6 | 0.970 | 0.975 | $+0.10 | 13 |
 | Tusk out by December 31? | No | 20.0 | 0.968 | 0.990 | $+0.44 | 13 |
@@ -58,8 +58,8 @@ As of 2026-12-18 23:48 UTC. Started 2026-11-10 19:18 UTC.
 | Will NATO countries clash with each other before 2027? | No | 20.5 | 0.977 | 0.981 | $+0.08 | 13 |
 | Will Russia enter Kherson by December 31, 2026? | No | 20.5 | 0.976 | 0.989 | $+0.27 | 13 |
 | Aryeh Deri out as Shas Leader by December 31? | No | 20.8 | 0.960 | 0.976 | $+0.33 | 13 |
-| Will Daylight Savings Time become permanent in the US in 2026? | No | 20.8 | 0.962 | 0.981 | $+0.41 | 13 |
-| Will Donald Trump visit Israel in 2026? | No | 20.8 | 0.962 | 0.984 | $+0.47 | 14 |
+| Will Daylight Savings Time become permanent in the US in 2026? | No | 20.8 | 0.962 | 0.984 | $+0.47 | 13 |
+| Will Donald Trump visit Israel in 2026? | No | 20.8 | 0.962 | 0.981 | $+0.41 | 14 |
 
 ## Settled
 
@@ -101,4 +101,4 @@ As of 2026-12-18 23:48 UTC. Started 2026-11-10 19:18 UTC.
 
 ## Equity history
 
-111 cycles from 2026-11-10 19:18 UTC to 2026-12-18 23:48 UTC; equity $997.69 → $999.92. The longest gap between two cycles was 28.8 hours.
+112 cycles from 2026-11-10 19:18 UTC to 2026-12-19 02:58 UTC; equity $997.69 → $999.83. The longest gap between two cycles was 28.8 hours.
