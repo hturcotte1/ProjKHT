@@ -304,3 +304,4 @@
 {"action": "screened", "by_limit": {"event": 9, "theme 'israel'": 6, "theme 'tech'": 20, "theme 'trump'": 6, "theme 'ukraine'": 1, "theme 'ukraine-map'": 4, "total": 14}, "count": 60, "ts": 1797649087.7471933}
 {"action": "screened", "by_limit": {"event": 14, "theme 'israel'": 4, "theme 'tech'": 19, "theme 'trump'": 6, "theme 'ukraine'": 1, "theme 'ukraine-map'": 4, "theme 'world'": 2, "total": 13}, "count": 63, "ts": 1797671050.4743812}
 {"action": "screened", "by_limit": {"event": 12, "theme 'israel'": 2, "theme 'tech'": 19, "theme 'trump'": 6, "theme 'ukraine-map'": 4, "total": 12}, "count": 55, "ts": 1797692352.6596441}
+{"action": "screened", "by_limit": {"event": 11, "theme 'big-tech'": 2, "theme 'israel'": 1, "theme 'middle-east'": 1, "theme 'tech'": 18, "theme 'trump'": 5, "theme 'ukraine-map'": 4, "total": 11}, "count": 53, "ts": 1797707216.6956623}
