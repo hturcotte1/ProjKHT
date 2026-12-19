@@ -2417,6 +2417,60 @@ from `state/us-kpi`, the price of 100 contracts within three ticks of
 the best; a stretch counts if it lasted ten minutes or more, and the
 first of each market, side and day is taken.
 
+*Added at 12:06 UTC, the same day: a closer look at the two exchanges, and
+a test after all.* The note above asked whether the US price follows
+polymarket.com within a day. It does not. What I passed over is the other
+question: which of the two is right at the results. Three things, all
+exploration:
+
+**polymarket.com's price has a record, and the US price stands under
+it.** Three days before the close, over 1,602 finished markets on the
+same question:
+
+| polymarket.com's price | markets | average price | paid "yes" |
+|---|---|---|---|
+| under 30¢ | 95 | 19¢ | 20% |
+| 30¢ to 50¢ | 195 | 40¢ | 43% |
+| 50¢ to 70¢ | 297 | 61¢ | 66% |
+| 70¢ to 85¢ | 489 | 78¢ | 81% |
+| 85¢ and over | 526 | 90¢ | 91% |
+
+It sorts the markets, and it is a few cents low in every range and in
+four seasons of five. On the thirteen questions both exchanges listed,
+Polymarket US stood 8¢ lower still on average. Both cannot be right, and
+only one has a record. The thirteen themselves cannot say which: a day
+before the cut-off, on the eleven that can be compared, the two prices
+were equally good (squared error 0.080 and 0.079).
+
+**Micron, 27 to 29 November.** Somebody sold "yes" on Polymarket US
+through the bids on the Friday and Saturday after Thanksgiving: 11,500
+contracts late on the 27th, the last at 67¢, and 15,400 late on the
+28th, the last at 37¢. In between the best bid stood at 11¢ to 40¢ for
+fifteen hours and "yes" was on offer far below where it had traded: 300
+contracts at 60¢ or less in the small hours UTC, more than 1,000 from
+late morning, the cheapest at 15¢. From 06:00 to past 13:00 UTC on
+the 28th nothing traded at all. polymarket.com stood at 88¢ to 93¢
+throughout. The US book was back at 90¢ that evening and, after the
+second wave, at 85¢ by 03:00 on the 29th, and Micron paid. I know of
+nothing that happened to Micron on those days and did not look for
+news. A buyer who compared the two exchanges had hours.
+
+**polymarket.com forgets.** It serves the five-minute price history of a
+market for some weeks after the close (four weeks at least) and only
+twelve-hour steps after that (markets closed in May and August). Any
+test that uses those quotes has to store them as it goes.
+
+The first rule I wrote from this bought when polymarket.com's quote
+stood 10¢ above the US price a day after the US listing. Run on the old
+markets it bought six, all within four hours of that first day ending,
+when polymarket.com's own market was 7 to 26 hours old and its quote was
+still its opening one: 77¢ to 89¢ at the end of the first day in all
+five I looked at, whatever the company, and anywhere from 48¢ to 88¢ a
+few days later. That is E1 again under another name.
+The rule of section 10 waits until both markets are two days old and
+takes the median of polymarket.com's last day. It was changed before
+anything was fixed.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
@@ -2820,3 +2874,183 @@ nothing in the rule. E1 is described at each check-in until its count.
 To stop everything sooner: an empty file `state/us-rewards/STOP`, or
 "Disable workflow" for *us-rewards* and *us-rewards-watchdog* in the
 Actions tab.
+
+## 10. Test E2: buy "yes" on Polymarket US where polymarket.com has priced the same earnings question 10¢ higher for a day, fixed at 12:06 UTC on 19 December
+
+**Fixed before any market it counts is listed. It changes nothing in
+R2c, K2 or E1, whose rules and bars are as sections 7, 8 and 9 wrote
+them.**
+
+### Why another test
+
+E1 asks whether the first offers of "yes" are too cheap. This asks
+something else: where the two exchanges disagree on the same question,
+is the larger one right? Three things make it worth a test, and none of
+them is proof:
+
+- polymarket.com's price has a record: 1,602 finished markets, right to
+  within a few cents in every price range (the table in section 6,
+  19 December). Polymarket US has sixteen.
+- On the same questions Polymarket US stands lower, 8¢ on average, and
+  the gap lasts. Under the rule below it was there for 17 to 125 hours
+  in all in four of the five old markets it buys. Nothing here needs
+  speed.
+- There is size. In all five, 1,000 contracts were on offer at prices
+  that left the gap. That is $300 to $700 a purchase, where the tests
+  before this one dealt in a few tens of dollars.
+
+### What was looked at before this was fixed
+
+All of it is in section 6 under 19 December. In short:
+
+- The sixteen single-question earnings markets Polymarket US has
+  finished. Thirteen had a twin on polymarket.com: the same company, the
+  same figure, the same basis. Under the rule below five would have been
+  bought: Dell at 73¢ where polymarket.com said 88¢, Marvell at 29¢
+  (43¢), Broadcom at 31¢ (48¢), General Mills at 59¢ (78¢) and Micron at
+  39¢ (88¢). Four paid; Marvell did not. A contract made 31¢. These are
+  the markets the rule was drawn from.
+- Micron is a case of its own: a seller pushed the US price down for two
+  days (section 6). Without it the other four made 25¢.
+- The season. "Yes" paid in fourteen of the sixteen. Where the US price
+  stood above polymarket.com's, "yes" paid as well (three of four).
+  Everything these markets show is one good season for "yes", and a day
+  before the cut-off the two exchanges' prices were equally good.
+- The first rule I wrote, and its fault (section 6): it bought on
+  polymarket.com's opening quotes.
+- Whether to ask for a tight book, as E1 does. Micron's cheap offers
+  stood in a book with no bids near them, and the bids do not matter to
+  a purchase held to the result. The rule looks at the offers alone. On
+  the old markets that changes one price: Micron at 39¢ and not at 15¢.
+- The bar, tried on polymarket.com's record ("What it can show", below).
+
+### The test
+
+**A market counts** if it is the only market of its earnings event on
+Polymarket US, asks whether earnings per share come in above a figure,
+was **listed at or after 00:00 UTC on 20 December 2026**, was first read
+by the recorder within six hours of its listing, and **has a twin on
+polymarket.com**: the same company, the same figure, the same basis
+(GAAP or not: the first sentence of the US rules against the name of
+polymarket.com's market), and a report date at most six days from the US
+one. If several fit, the nearest date. No twin, no purchase.
+
+**polymarket.com's price**, for this rule, is the median of its quotes
+of "yes" over the last 24 hours, in the five-minute steps its public
+price history gives. It exists once the twin has been quoted for 48
+hours, if at least 144 quotes fall in those 24 hours and the latest is
+at most an hour old.
+
+**A five-minute step qualifies** if, at the last reading of the US book
+in it, the market is open and the 100 cheapest "yes" on offer cost, on
+average and with the fee of an account in the app (0.11 × price ×
+(1 − price)), **at least 10¢ less than polymarket.com's price**. The
+bids play no part.
+
+**The purchase.** The first time six steps in a row qualify, between 48
+hours after the US listing and 24 hours before the cut-off of section
+4c, the account buys the 100 at the sixth, at what they cost there. A
+step with no reading breaks the row. One purchase a market, held to the
+result. Nothing is sold.
+
+**What is judged**, a contract and a purchase: what the market paid,
+less the price, less the fee.
+
+Report dates are taken in order. The test is read on the dates up to and
+including the first at which **40 purchases on at least 10 report dates
+in at least 6 weeks** have their result. If that has not come by 15 June
+2027, it is read then on what there is, provided that is at least 25
+purchases on 8 report dates in 5 weeks. Otherwise it ends without a
+verdict.
+
+> E2 passes if the purchases made **at least 8¢ a contract at the
+> results**, with **t ≥ 2.58** when each purchase counts once and
+> **t ≥ 2** when each week of report dates counts once.
+
+A week runs from Monday to Sunday, and its number is the average of its
+purchases. One look, at the first check-in after the count.
+`scripts/us_twin_score.py` prints it, the constants are in the script,
+and `tests/test_us_twin.py` holds the script to this text.
+
+### Why the result, and why a whole day
+
+The note of 11:22 found that the US price does not move towards
+polymarket.com's within a day. If there is money here it comes at the
+report, so that is where the test looks. It makes every purchase a coin:
+a contract bought at 46¢ makes 54¢ or loses 46¢. Forty of those can only
+see an edge of 15¢ or more, which is what the gap would be worth if
+polymarket.com were right.
+
+The median of a day, and two days of age, keep the rule off quotes that
+are not a crowd's. polymarket.com's markets open at 50¢ with an empty
+book, jump to the first order, and in thin hours fall back to the middle
+of nothing. A median over 288 quotes ignores all of that. The price is a
+jump late to news: after 23 November's early results it would have
+bought nothing, because the US book was put right in six hours and the
+median takes twelve. That case stays outside every test here.
+
+### What it can show, worked out now
+
+On polymarket.com's record again: purchases drawn from its finished
+markets in order of time, about twenty a quarter, at a US price set
+below polymarket.com's by 10¢ plus a random part (16¢ on average after
+the fee), and paid as those markets paid, thinned so that the truth lies
+where each line says.
+
+- If the US price is the right one, E2 passes **about one time in a
+  hundred**.
+- If the truth lies halfway between the two, one time in eight.
+- If polymarket.com is right, **about one time in two**. Read late on 25
+  purchases, one in three.
+
+Weighing those, I put the chance of a pass at **about one in six**, if
+the count is reached. It may not be. Thirteen of sixteen markets had a
+twin and the rule bought five of the thirteen, so forty purchases take
+some 130 markets. Polymarket US listed nineteen in five quiet weeks; how
+many it lists in a full season I do not know. The likeliest end is a
+reading on 15 June on 25 to 40 purchases, and the next likeliest is no
+verdict.
+
+A pass would say that the larger exchange's price was the better one
+this year, at sizes worth trading. It would not say how much better: a
+test this noisy passes only when the measured figure is 18¢ or more, so
+the figure it shows will be too high. A fail, or no verdict, leaves the
+question where it is.
+
+### What is known against it
+
+- **Five purchases in one good season** are all there is on Polymarket
+  US, and they cannot tell this idea from "yes paid".
+- **polymarket.com's quote is not an offer.** It is the middle of a thin
+  book. These markets traded $564 to $12,237 each, and one small order
+  moves the quote.
+- **The rule was drawn today from the markets it is described on**: two
+  days, a day's median, 10¢, half an hour, the offers alone. Each was a
+  choice.
+- **It is not independent of E1.** The same companies in the same weeks,
+  and both buy "yes". Two tests are two chances to pass by luck.
+- **A cheap offer can know something.** Cintas fell from 28¢ to 3¢ two
+  days before its report and did not pay. A seller in a hurry and a
+  seller who knows look the same in the book.
+- **A paper purchase of 100 is believable** where the offer stood half
+  an hour. Of 1,000 less so, and taking them would move the price.
+- **The twin has to be found.** The match is by name. If either exchange
+  changes its names or the US rules change their first sentence, markets
+  drop out, and the scorer says so for each.
+- **The exchange can stop**, as section 9 says, and the recorder ends on
+  1 March.
+
+### What runs, and until when
+
+The earnings recorder of K2 and E1 reads the US books and stops by
+itself on 1 March 2027. One small job is new: *e2-quotes* runs once a
+day at 05:41 UTC, finds the twins and stores their five-minute quotes in
+`reports/research/e2_pm/` while polymarket.com still serves them. It
+reads public pages, holds no key and places no order, and it switches
+itself off after 20 June 2027. To stop it sooner: "Disable workflow" for
+*e2-quotes* in the Actions tab.
+
+E1 and E2 both need the spring's reports if they are short of their
+counts on 1 March. Whether to keep a lighter recorder running for them
+is decided at a check-in in late February, and it changes nothing in
+either rule. E2 is described at each check-in until its count.

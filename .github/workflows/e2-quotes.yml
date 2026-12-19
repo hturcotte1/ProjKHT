@@ -1,0 +1,79 @@
+# Keeps polymarket.com's five-minute quotes for test E2
+# (docs/13_round_six.md, section 10).
+#
+# polymarket.com serves the five-minute price history of a market for some
+# weeks after it has closed, and only twelve-hour steps after that. Test E2
+# compares those quotes with the Polymarket US books that the us-rewards job
+# records, so they are stored once a day while they are there.
+#
+# The job reads public pages only: no key, no account, no order. It writes
+# reports/research/e2_twins.csv and reports/research/e2_pm/ and nothing else.
+#
+# It switches itself off after 20 June 2027, when the test is over.
+# To stop it sooner: Actions tab -> "e2-quotes" -> "..." -> "Disable workflow".
+name: e2-quotes
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 5 * * *"
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: e2-quotes
+  cancel-in-progress: false
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Switch off when the test is over
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if [ "$(date -u +%Y%m%d)" -ge 20270620 ]; then
+            echo "the test is over; switching this job off"
+            gh workflow disable e2-quotes.yml || true
+            echo "due=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.due == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.due == 'true'
+        with:
+          python-version: "3.12"
+      - name: Install
+        if: steps.gate.outputs.due == 'true'
+        run: pip install -e ".[research]"
+      - name: Find the twins and store their quotes
+        if: steps.gate.outputs.due == 'true'
+        run: |
+          set -o pipefail
+          python scripts/us_twin_score.py --keep | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit the quotes
+        if: steps.gate.outputs.due == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- reports/research/e2_twins.csv reports/research/e2_pm
+          if git diff --cached --quiet; then
+            echo "nothing new"
+            exit 0
+          fi
+          git commit -m "E2: polymarket.com's quotes of the twins, $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          for attempt in 1 2 3 4; do
+            if git pull --rebase --autostash && git push; then
+              exit 0
+            fi
+            sleep $((attempt * 15))
+          done
+          echo "could not push after four tries"
+          exit 1

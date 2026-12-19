@@ -14,8 +14,8 @@ orders, in tennis, in gold and silver and in company earnings: five
 tests have been read, the last on 19 December, and none passes
 outright. The ladder test was run again and read on 11 December: it
 does not pass either. Two tests of the same kind are still running, and
-the exchange has cut the reward under both since they were fixed. A
-third, fixed on 19 December, buys instead of resting. One older test
+the exchange has cut the reward under both since they were fixed. Two
+more, fixed on 19 December, buy instead of resting. One older test
 did clear its bar that day, on quotes of a contract or two: $155 in 38
 days.** No real order was
 ever placed, no key was ever used, and nothing was lost. Polymarket US is a separate exchange with its own markets,
@@ -83,6 +83,7 @@ bar written down before its data existed. None passes outright**
 | **R2c** | R2-utr's orders on the UTR matches from 3 December, forty dates of them. Sixteen dates in: 1,519 matches, +$0.08 a match, z 0.1. Level at the results, and 87¢ a match behind at the last price before the start | Read about 13 January |
 | **K2**, new on 11 December | K1's rule at 500 contracts a side, the programme's whole target size, on earnings events listed from that day: $25 an event with t of 3, on 24 events. None has been listed yet. What it was built on has gone since: on thirteen events that size is $172 behind, where on nine it was $471 ahead, and the pool is now $100 a day where it was $250 | Read when 24 are in, in February at the earliest. I do not expect it to pass |
 | **E1**, new on 19 December | Buy 100 "yes" at the first offers of 20¢ to 60¢ in the earnings markets that are one question, listed from that day, and hold. Judged at the price a day before the report: 5¢ a contract, with t of 2.58 by purchase and of 2 by week, on 40 purchases, and ahead at the results. None yet. On polymarket.com such first prices were too low in three seasons of five, and not in the latest | Read when 40 are in, by 15 June 2027 at the latest. About one chance in ten |
+| **E2**, new on 19 December | Buy 100 "yes" on Polymarket US where polymarket.com has priced the same earnings question 10¢ higher, after the fee, for a day, and hold to the result: 8¢ a contract, with t of 2.58 by purchase and of 2 by week, on 40 purchases. None yet. polymarket.com's price has been right to within a few cents over 1,602 markets. On the old markets the rule would have bought five and four paid, in a season when fourteen of sixteen paid | Read when 40 are in, or on 15 June 2027 on 25 or more. About one chance in six, if enough purchases come |
 
 **11 December: the exchange now pays less for the lead that is still
 being tested.** New versions of 84 sports reward programmes came into
@@ -130,6 +131,20 @@ because most of those quotes are for one or two contracts. **F2**, "No"
 at 90¢ to 98¢, is not confirmed (`docs/07_two_venues.md`, section 5;
 `docs/06_polymarket_us.md`, section 8).
 
+**And a second test from that day, E2.** Both exchanges ask the same
+earnings questions, and nobody can trade on both. polymarket.com's
+price three days before a report has been right to within a few cents
+over 1,602 markets. Polymarket US stood 8¢ under it on the thirteen
+questions they shared, for days, with 1,000 contracts on offer. E2 buys
+"yes" on Polymarket US where polymarket.com has stood 10¢ higher for a
+day, and holds to the result. On the old markets it would have bought
+five, and four paid, which proves nothing in a season when fourteen of
+sixteen paid. I put it at one chance in six, and it may end in June
+with too few purchases for a verdict (`docs/13_round_six.md`,
+section 10). One thing seen on the way: over the weekend of 28 November
+somebody sold Micron's "yes" on Polymarket US down to 15¢ while
+polymarket.com stood at 88¢. It was back within hours, and Micron paid.
+
 What that leaves: nothing on Polymarket US that pays more than a few
 dollars a day on paper. Every way tried of being paid for resting
 orders comes out at about nothing for a small account. What the formula pays is about what the orders
@@ -153,10 +168,15 @@ decision.
   were too few for an account that swings as this one does. Test R2c
   (`docs/13_round_six.md`, section 7) is the same account on the UTR
   matches from 3 December, read once at forty dates, about 11 January.
-- **The recording job runs to 1 March 2027** for R2c, K2 and E1 (it
+- **The recording job runs to 1 March 2027** for R2c, K2, E1 and E2 (it
   was to stop on 3 December, then on 25 January). To stop it sooner: an empty file
   `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
   *us-rewards-watchdog* in the Actions tab.
+- **One small job is new: *e2-quotes*.** Once a day it stores
+  polymarket.com's public five-minute quotes for E2, because
+  polymarket.com drops them some weeks after a market closes. No key, no
+  order. It stops itself after 20 June 2027; "Disable workflow" stops it
+  sooner.
 
 A fourth round, before those tests, went looking for what carries over
 from polymarket.com. Its answers are below, under "The fourth round"; in
@@ -508,6 +528,10 @@ python scripts/us_kpi_score.py --settle       # tests K1 and K2 (markets on comp
 
 ```bash
 python scripts/us_first_offer_score.py --settle   # test E1 (the first offers of "yes" in those markets)
+```
+
+```bash
+python scripts/us_twin_score.py --settle          # test E2 ("yes" where polymarket.com prices the same question higher)
 ```
 
 ```bash

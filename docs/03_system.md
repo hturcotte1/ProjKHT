@@ -699,6 +699,29 @@ markets listed before the rule. It writes `reports/research/e1_events.csv`
 and `e1_summary.txt`. It places no order and changes nothing in the
 recordings.
 
+`scripts/us_twin_score.py --settle` reads the same recordings for test
+E2 (`docs/13_round_six.md`, section 10, fixed on 19 December 2026): a
+paper purchase of 100 "yes" in an earnings market that is one question,
+listed from 20 December, where polymarket.com's market on the same
+company, figure and basis has stood 10¢ higher, after the fee, for a
+day. It finds each market's twin from polymarket.com's public list and
+the first sentence of the US rules, and reads the twin's public price
+history in five-minute steps. It prints the markets that count, the
+purchases, the verdict by the bar fixed in advance and, described, the
+markets listed before the rule. It writes
+`reports/research/e2_events.csv`, `e2_summary.txt`, `e2_twins.csv` and
+the quotes it used, one file a market in `reports/research/e2_pm/`.
+
+polymarket.com serves that five-minute history for some weeks after a
+market has closed and only twelve-hour steps after that. So a workflow,
+`.github/workflows/e2-quotes.yml`, runs
+`python scripts/us_twin_score.py --keep` once a day at 05:41 UTC. That
+mode reads the recorder's list of markets and not its books, finds the
+twins, adds the new quotes to the stored ones and scores nothing; the
+job then commits `e2_twins.csv` and `e2_pm/`. A quote once stored is
+never rewritten. The job reads public pages, holds no key and places no
+order, and it switches itself off after 20 June 2027.
+
 `kht us-live` (`src/kht/trading/us_live.py`) follows every UTR match
 from a quarter of an hour before its listed start until its market
 closes, for test D1:

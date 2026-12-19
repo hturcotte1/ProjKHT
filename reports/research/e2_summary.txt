@@ -1,0 +1,30 @@
+Test E2: "yes" on Polymarket US where polymarket.com prices the same earnings question higher (docs/13_round_six.md, section 10)
+scored 19 December 2026, 12:00 UTC. A paper account. No order was placed.
+
+markets listed from 20 December 2026, 00:00 UTC and first read within six hours: 0; with a twin on polymarket.com: 0
+   none listed yet
+
+Verdict by the bar fixed in advance: NOT YET JUDGED: 0 purchases with their result on 0 report dates in 0 weeks; 40 on 10 in 6 are asked for
+
+described and not counted: the markets of one question listed before the rule was fixed, or first read more than six hours after their listing
+                event   listed_utc  bought                                                                  why_not   bought_utc  offer  quote   gap  settle  gain_result  mid_day_before  quote_day_before
+intu-q1eps-2026-11-19 17 Nov 00:52   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN             NaN               NaN
+ wmt-q3eps-2026-11-19 16 Nov 23:39   False                                                no twin on polymarket.com          NaN    NaN    NaN   NaN     1.0          NaN             NaN               NaN
+ wsm-q3eps-2026-11-19 16 Nov 23:27   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN             NaN               NaN
+ adi-q4eps-2026-11-24 21 Nov 02:31   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN           0.795             0.870
+dell-q3eps-2026-11-24 21 Nov 02:37    True                                                                          23 Nov 03:04   0.73  0.875 0.123     1.0        0.248           0.725             0.865
+ dks-q3eps-2026-11-24 21 Nov 02:24   False                                                no twin on polymarket.com          NaN    NaN    NaN   NaN     1.0          NaN             NaN               NaN
+crwd-q3eps-2026-12-01 21 Nov 02:46   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN           0.985             1.000
+mrvl-q3eps-2026-12-01 21 Nov 02:43    True                                                                          23 Nov 22:59   0.29  0.430 0.117     0.0       -0.313           0.475             0.555
+okta-q3eps-2026-12-01 21 Nov 02:51   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN           0.895             0.905
+  zs-q1eps-2026-12-02 21 Nov 02:56   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN           0.985             1.000
+avgo-q4eps-2026-12-09 25 Nov 01:39    True                                                                          27 Nov 19:29   0.31  0.480 0.146     1.0        0.666           0.495             0.570
+cost-q1eps-2026-12-10 08 Dec 22:47   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN           0.905             0.625
+orcl-q2eps-2026-12-14 08 Dec 22:55   False polymarket.com's price never stood 10c above the US one for half an hour          NaN    NaN    NaN   NaN     1.0          NaN           0.695             0.650
+ctas-q2eps-2026-12-17 10 Dec 19:34   False                                                no twin on polymarket.com          NaN    NaN    NaN   NaN     0.0          NaN             NaN               NaN
+ gis-q2eps-2026-12-17 10 Dec 19:16    True                                                                          12 Dec 19:44   0.59  0.780 0.163     1.0        0.383           0.585             0.745
+  mu-q1eps-2026-12-17 25 Nov 01:15    True                                                                          28 Nov 11:39   0.39  0.880 0.464     1.0        0.584           0.965             0.945
+ amd-q4eps-2027-02-02 26 Nov 00:13   False                                                no twin on polymarket.com          NaN    NaN    NaN   NaN     NaN          NaN             NaN               NaN
+nvda-q4eps-2027-02-24 26 Nov 00:07   False                                                no twin on polymarket.com          NaN    NaN    NaN   NaN     NaN          NaN             NaN               NaN
+crwv-q4eps-2027-02-25 26 Nov 00:26   False                                                no twin on polymarket.com          NaN    NaN    NaN   NaN     NaN          NaN             NaN               NaN
+   of these the rule would have bought 5: 4 paid; held to the result +31.4c a contract; paid 46.2c where polymarket.com said 68.9c. These are the events the rule was drawn from and prove nothing.
