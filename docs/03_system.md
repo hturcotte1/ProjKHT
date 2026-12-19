@@ -676,7 +676,12 @@ test K1 (`docs/13_round_six.md`, section 4c). From 11 December 2026 it
 also prints test K2 (section 8 there): the same rule at 500 contracts a
 side, on the events of one market listed from 12:00 UTC that day, with
 its own verdict, and writes `kp_k2_events.csv` once there is one. The
-recordings of test G1 in `state/us-top` are not touched by it.
+recordings of test G1 in `state/us-top` are not touched by it. Test K1
+was read on 19 December 2026 and did not pass; its lines are still
+printed and decide nothing. The scorer takes one reward pool for a
+market, the last one recorded. The exchange cut the earnings pool from
+$250 to $100 a day from 18 December, so events that were open across
+that date are shown at $100 for their whole life. No test counts one.
 
 `kht us-live` (`src/kht/trading/us_live.py`) follows every UTR match
 from a quarter of an hour before its listed start until its market

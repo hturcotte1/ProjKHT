@@ -3,15 +3,18 @@
 Trading how the crowd *perceives* an outcome on Polymarket, rather than the
 outcome itself: research, a tested rule, and a trading system running on paper.
 
-## Where this stands (18 November 2026, with the sixth round's results of 2 and 11 December)
+## Where this stands (18 November 2026, with the sixth round's results of 2, 11 and 19 December)
 
 **The one rule that passed its tests lives on polymarket.com, which a US
 resident cannot use. On Polymarket US, the exchange the account will be on,
 nothing is confirmed. The two leads found there in November were each
 tested on paper for a week, with the rules fixed first, and neither
-passed. A sixth round then tested six ways of being paid for resting
-orders: four have been read, and none passes outright. The ladder test
-was run again and read on 11 December: it does not pass either.** No real order was
+passed. A sixth round then tested ways of being paid for resting
+orders, in tennis, in gold and silver and in company earnings: five
+tests have been read, the last on 19 December, and none passes
+outright. The ladder test was run again and read on 11 December: it
+does not pass either. Two tests of the same kind are still running, and
+the exchange has cut the reward under both since they were fixed.** No real order was
 ever placed, no key was ever used, and nothing was lost. Polymarket US is a separate exchange with its own markets,
 crowd, fees and data.
 
@@ -73,9 +76,9 @@ bar written down before its data existed. None passes outright**
 | Q1 | Its fills cost $332 against $153 of reward. One paper bid at 1¢ was a lottery ticket that paid $4,950 on 25 November, and without it the account is $229 behind | **Does not pass** |
 | D1 | 838 UTR matches on 14 dates. Level (−$17) if the wait before a late match is paid like the six hours before it. +$2,202, or +$2.63 a match with z 3.6, if it is paid as play | **Passes only on the second reading.** Which one the exchange uses is not published |
 | L4 | The ladder test again, on the fourteen evenings from 27 November: $1.81 an evening where $50 was asked, nothing lost. The large bids on the far brackets have not been posted since 24 November | **Does not pass** (read on 11 December) |
-| K1 | Nine earnings events of the twelve asked for, on 11 December: +$64 at 100 contracts a side, $7 an event, with a t of 1.0 where 3 is asked | Read on 19 December, if the next four are recorded whole |
-| **R2c** | R2-utr's orders on the UTR matches from 3 December, forty dates of them. Eight dates in: 733 matches, +$0.50 a match, z 0.8 | Read about 13 January |
-| **K2**, new on 11 December | K1's rule at 500 contracts a side, the programme's whole target size, on earnings events listed from that day. On K1's nine events that size made +$471, $52 an event, but it was picked after the fact, so it is asked again of new events: $25 an event with t of 3, on 24 events | Read in February, when 24 are in |
+| K1 | Thirteen earnings events on seven report dates, at 100 contracts a side: $540 of reward against $590 lost on the orders traded against and on closing them before the report. −$3.83 an event where $5 was asked, with a t of −0.4 where 3 was asked. The losses came in the weeks before the reports and at closings in emptied books, not at the reports | **Does not pass** (read on 19 December) |
+| **R2c** | R2-utr's orders on the UTR matches from 3 December, forty dates of them. Sixteen dates in: 1,519 matches, +$0.08 a match, z 0.1. Level at the results, and 87¢ a match behind at the last price before the start | Read about 13 January |
+| **K2**, new on 11 December | K1's rule at 500 contracts a side, the programme's whole target size, on earnings events listed from that day: $25 an event with t of 3, on 24 events. None has been listed yet. What it was built on has gone since: on thirteen events that size is $172 behind, where on nine it was $471 ahead, and the pool is now $100 a day where it was $250 | Read when 24 are in, in February at the earliest. I do not expect it to pass |
 
 **11 December: the exchange now pays less for the lead that is still
 being tested.** New versions of 84 sports reward programmes came into
@@ -86,15 +89,28 @@ $2.95 a match to $1.51, which is about what the orders lose when they
 are traded against. The test runs on as fixed. The earnings programme
 (K1) was not cut (`docs/13_round_six.md`, section 6, under that date).
 
-What that leaves: two reward ideas in UTR tennis that were ahead on paper
-and unproven on 2 December (R2 and D1), both worth about two fifths less
-since the cut, and both resting entirely on the exchange paying
-what its formula says. No reward has ever been paid to anyone here, and
-that is now the one thing a real account would tell that more paper
-would not. Whether to place a real order is the owner's decision.
-The earnings markets are the other lead, and the only programme whose
-pool was not cut: K1 is read on 19 December, and K2 asks the same of a
-larger order on events that were not listed when it was fixed.
+**19 December: K1 does not pass, and the earnings pool is cut as
+well.** From 18 December the exchange pays $100 a day for each earnings
+event where it paid $250. K1's thirteen events all ended before the cut
+and failed with the full reward counted: the resting orders lost $590
+against $540 of reward. Most of the loss came weeks before the reports.
+Eleven of the thirteen companies beat the figure in their market's
+name, the price of "yes" climbed, and the paper offers had sold it too
+cheaply. The rest came at the closings before the reports, in books the
+firms had already left (`docs/13_round_six.md`, section 6, under that
+date).
+
+What that leaves: nothing on Polymarket US that pays on paper. Every
+way tried of being paid for resting orders comes out at about nothing
+for a small account. What the formula pays is about what the orders
+lose to the people who trade against them, and where a few weeks of
+paper showed a margin the exchange has since cut the pool: UTR tennis
+by two fifths on 5 December, company earnings by three fifths on
+18 December. No reward has ever been paid to anyone here. A few small
+orders by hand would still show whether the formula is paid, but there
+is no longer a margin on paper for that to confirm, and I would not
+place them today. Whether to place a real order is the owner's
+decision.
 
 - **The exchange changed its fees on 26 November.** A small account
   trading in the app now pays more (a coefficient of 0.11, from 0.095). A
@@ -107,7 +123,7 @@ larger order on events that were not listed when it was fixed.
   were too few for an account that swings as this one does. Test R2c
   (`docs/13_round_six.md`, section 7) is the same account on the UTR
   matches from 3 December, read once at forty dates, about 11 January.
-- **The recording job runs to 1 March 2027** for R2c, K1 and K2 (it
+- **The recording job runs to 1 March 2027** for R2c and K2 (it
   was to stop on 3 December, then on 25 January). To stop it sooner: an empty file
   `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
   *us-rewards-watchdog* in the Actions tab.
