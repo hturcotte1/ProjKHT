@@ -2471,6 +2471,28 @@ The rule of section 10 waits until both markets are two days old and
 takes the median of polymarket.com's last day. It was changed before
 anything was fixed.
 
+*Added at 12:14 UTC, the same day: two more things looked at, and
+nothing in either.* Exploration.
+
+- **A cheap offer needs an outside yardstick.** Micron suggests buying
+  whatever is offered far below a market's own recent price. In the 232
+  markets on company figures recorded since 18 November (revenue, units
+  and the like as well as earnings per share), the 100 cheapest "yes"
+  stood 10¢ or more under the market's own median of the day before, for
+  half an hour, 42 times. A day later the price was higher in a quarter
+  of those, and the purchase was 2¢ behind on average. Nearly all were a
+  market moving to a new price and staying there. At 20¢ or more it
+  happened 18 times, and of the fourteen with a price a day later only
+  Micron came back. Without another crowd's price to say which fall is
+  a seller and which is news there is nothing in it. E2 has that
+  yardstick, and only for earnings per share.
+- **The thresholds of one event do not cross.** Thirty-four events list
+  several thresholds of one figure. If "yes" on a lower threshold and
+  "no" on a higher one cost less than $1 together, the pair cannot
+  lose. After both fees that was so in 44 stretches, by half a cent on
+  average, and never by 2¢ for as long as half an hour. The firms keep
+  them in line.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
