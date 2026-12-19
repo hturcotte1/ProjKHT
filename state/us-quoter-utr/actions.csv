@@ -401025,3 +401025,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1797680978,place,aec-utr-benjes-vojing-2026-12-19,ask,ORDER_INTENT_SELL_LONG,0.16,67.0,1797681158,paper-633822,
 1797680978,place,aec-utr-benjes-vojing-2026-12-19,bid,ORDER_INTENT_BUY_LONG,0.07,179.0,1797681158,paper-633823,
 1797680978,place,aec-utr-benjes-vojing-2026-12-19,ask,ORDER_INTENT_BUY_SHORT,0.16,180.0,1797681158,paper-633824,
+1797687038,stop,,,,,,,,the run ended
