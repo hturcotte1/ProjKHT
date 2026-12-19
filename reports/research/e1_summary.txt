@@ -1,0 +1,30 @@
+Test E1: the first offers of "yes" in the earnings markets that are one question (docs/13_round_six.md, section 9)
+scored 19 December 2026, 11:02 UTC. A paper account. No order was placed.
+
+markets that count: one question on earnings per share, listed from 19 December 2026, 12:00 UTC, first read within six hours
+   none listed yet
+
+Verdict by the bar fixed in advance: NOT YET JUDGED: 0 purchases with their mark and their result on 0 report dates in 0 weeks; 40 on 10 in 6 are asked for
+
+described and not counted: the markets of one question listed before the rule was fixed, or first read more than six hours after their listing
+                event   listed_utc    tight_utc  hours_to_cut  offer  bought                           why_not  mark  settle  gain_mark  gain_result
+intu-q1eps-2026-11-19 17 Nov 00:52 18 Nov 20:28        23.524  0.910   False    first offer outside 20c to 60c   NaN     1.0        NaN        0.081
+ wmt-q3eps-2026-11-19 16 Nov 23:39 18 Nov 20:28         8.524  0.640   False    first offer outside 20c to 60c   NaN     1.0        NaN        0.335
+ wsm-q3eps-2026-11-19 16 Nov 23:27 18 Nov 20:28         8.523  0.780   False    first offer outside 20c to 60c   NaN     1.0        NaN        0.201
+ adi-q4eps-2026-11-24 21 Nov 02:31 21 Nov 05:13        71.774  0.840   False    first offer outside 20c to 60c 0.795     1.0     -0.060        0.145
+dell-q3eps-2026-11-24 21 Nov 02:37 21 Nov 05:18        86.688  0.760   False    first offer outside 20c to 60c 0.725     1.0     -0.055        0.220
+ dks-q3eps-2026-11-24 21 Nov 02:24 21 Nov 05:13        71.782  0.520   False less than 72 hours to the cut-off 0.505     1.0     -0.042        0.453
+crwd-q3eps-2026-12-01 21 Nov 02:46 21 Nov 06:31       253.472  0.420    True                                   0.985     1.0      0.538        0.553
+mrvl-q3eps-2026-12-01 21 Nov 02:43 21 Nov 06:24       253.588  0.310    True                                   0.475     0.0      0.141       -0.334
+okta-q3eps-2026-12-01 21 Nov 02:51 21 Nov 06:29       253.512  0.896   False    first offer outside 20c to 60c 0.895     1.0     -0.011        0.094
+  zs-q1eps-2026-12-02 21 Nov 02:56 21 Nov 19:21       264.636  0.910   False    first offer outside 20c to 60c 0.985     1.0      0.066        0.081
+avgo-q4eps-2026-12-09 25 Nov 01:39 26 Nov 01:54       330.091  0.319    True                                   0.495     1.0      0.152        0.657
+cost-q1eps-2026-12-10 08 Dec 22:47 09 Dec 01:45        42.246  0.800   False    first offer outside 20c to 60c 0.905     1.0      0.087        0.182
+orcl-q2eps-2026-12-14 08 Dec 22:55 09 Dec 01:54       138.087  0.600    True                                   0.695     1.0      0.069        0.374
+ctas-q2eps-2026-12-17 10 Dec 19:34 10 Dec 21:57       151.037  0.300    True                                   0.015     0.0     -0.308       -0.323
+ gis-q2eps-2026-12-17 10 Dec 19:16 10 Dec 21:59       151.002  0.590    True                                   0.585     1.0     -0.032        0.383
+  mu-q1eps-2026-12-17 25 Nov 01:15 25 Nov 04:47       543.213  0.730   False    first offer outside 20c to 60c 0.965     1.0      0.213        0.248
+ amd-q4eps-2027-02-02 26 Nov 00:13 26 Nov 08:28      1628.520  0.880   False    first offer outside 20c to 60c   NaN     NaN        NaN          NaN
+nvda-q4eps-2027-02-24 26 Nov 00:07 26 Nov 03:29      2161.510  0.790   False    first offer outside 20c to 60c   NaN     NaN        NaN          NaN
+crwv-q4eps-2027-02-25 26 Nov 00:26 26 Nov 08:33      2180.438  0.220    True                                     NaN     NaN        NaN          NaN
+   of these the rule would have bought 6: 4 paid; held to the result +21.8c a contract; at the mark +9.3c on the 6 with one. These are the events the rule was drawn from and prove nothing.

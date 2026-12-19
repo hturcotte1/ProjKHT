@@ -2267,6 +2267,121 @@ companies of thirteen beat the figure in their market's name, and the
 first offers in books with firms in them averaged about 60¢. Whether
 that is a pattern or one good season is the next thing to look at.
 
+*Added at 11:04 UTC, the same day: that lead, followed. Most of it is one
+good season. One part of it may be more, and a test is fixed on that
+part in section 9.* What follows is exploration after the fact and
+proves nothing either way.
+
+**What the recordings show.** The figure in each of these markets is the
+analysts' consensus on the day the market is made, and the question is
+whether the company beats it. The recorder has seen sixteen such events
+with their results. A buyer of 100 "yes" at the first book with firms
+in it paid 65¢ on average and was paid in fourteen: +21¢ a contract
+after a fee of 0.11, with a t of 3.1. That is the number that made this
+worth a look, and it is the best of five moments tried.
+
+Most of it came at the reports. Thirteen of the sixteen had a price a
+day before the cut-off. Up to that day the purchase was 6¢ ahead after
+the fee, with a t of 1.1. Then eleven of the thirteen paid where those
+prices said nine would, which luck does about one time in seven.
+
+**What polymarket.com's record says.** It has listed the same question
+on the same figures since September 2025, and its catalogue and prices
+are public. 1,664 such markets have closed and 73% paid "yes". On the
+1,625 that had a price between 3¢ and 97¢ a day before they closed:
+
+| Price of "yes" a day before the close | Markets | Average price | "Yes" paid |
+|---|---:|---:|---:|
+| 20¢ or less | 51 | 13¢ | 8% |
+| 20¢ to 40¢ | 140 | 31¢ | 37% |
+| 40¢ to 50¢ | 109 | 46¢ | 51% |
+| 50¢ to 60¢ | 118 | 55¢ | 58% |
+| 60¢ to 70¢ | 182 | 65¢ | 70% |
+| 70¢ to 80¢ | 294 | 76¢ | 77% |
+| 80¢ to 90¢ | 420 | 85¢ | 87% |
+| 90¢ to 97¢ | 311 | 93¢ | 95% |
+| **All** | **1,625** | **71.1¢** | **73.4%** |
+
+By the day before the report that crowd has these questions right: 2¢
+in its favour, a t of 0.9 when each week counts once, and nothing left
+after a fee. Polymarket US stands at the same level. On the eleven
+shared questions with a book a day before the cut-off its middle price
+averaged 77¢ and polymarket.com's 79¢. Question by question the two
+differed by 8¢ on average, one way or the other.
+
+**The first prices are another matter, in three seasons of five.** A day
+after a market was listed, polymarket.com quoted "yes" between 20¢ and
+60¢ in 568 of them. Those quotes averaged 48¢ and 62% paid: 12¢ a
+contract after the US fee, with a t of 3.6 by week. By the day before
+the close the price itself had risen by 9¢ more than the fee (t of 4.3
+by week). Quotes above 60¢ were fair (1,018 markets, +1¢), and under
+20¢ there were only fifteen. By the quarter in which the market closed:
+
+| Markets closing in | Quotes of 20¢ to 60¢ | Average quote | "Yes" paid | Held to the result, after the fee | To the day before the close, after the fee |
+|---|---:|---:|---:|---:|---:|
+| October to December 2025 | 127 | 48¢ | 68% | +17¢ | +9¢ |
+| January to March 2026 | 62 | 48¢ | 53% | +2¢ | +8¢ |
+| April to June 2026 | 173 | 50¢ | 70% | +17¢ | +16¢ |
+| July to September 2026 | 83 | 47¢ | 59% | +10¢ | +4¢ |
+| October to December 2026 | 118 | 45¢ | 51% | +3¢ | +1¢ |
+
+The last row is the warning, and it was earned honestly. My first pass
+over these markets left out 331 of them, all but one listed from
+September 2026 on, because the scratch script did not read the way
+their dates are written. On the rest, quotes of 3¢ to 60¢ had made 14.1¢
+after the fee (443 markets), or 12.4¢ without the quotes at 49¢ to 51¢
+(232). Before fetching the prices of the 331 I wrote those two numbers
+down as what would be read on them. They came out at 2.0¢ (140 quotes,
+t of 0.5) and 2.4¢ (119). So the pattern failed the one check it was
+given in advance, and it failed it in the season in which Polymarket US
+has been listing these markets. Two more cautions: 232 of the 568
+quotes stood at 49¢ to 51¢, which is often the middle of an empty book
+(without them: 10¢ held to the result, t of 3.8 by week), and a quote
+is not an offer.
+
+**Where Polymarket US differs.** Its books have firms in them within
+hours, because the reward programme pays for a tight book. In twelve of
+the sixteen events listed while the recorder ran, the first tight book
+came two and a half to four hours after the listing. It had 595
+contracts or more on offer within three ticks every time, and in ten of
+sixteen the same offer was still there a day later. Seven first offers
+were at 60¢ or less, and five of those paid. If the first prices are
+too low there, they can be taken at a size that matters and without
+hurry. Nothing else found in this project has had both.
+
+**23 November, and part of K1's loss.** CrowdStrike and Zscaler
+published their quarters nine days before the dates in their markets'
+names, with the news that the first was buying the second. I have this
+from news reports of that day and from an earnings calendar, which gives
+5:30 a.m. in New York, 10:30 UTC; I did not read the releases
+themselves. polymarket.com had CrowdStrike's "yes" at 83¢ by 10:49 UTC
+and closed the market as "yes" at 15:54. On Polymarket US "yes" stayed
+on offer at 41¢, 1,600 to 1,900 contracts of it within three ticks,
+until 16:41: six hours after the result was public. About 320 contracts
+were bought in that time, and at 17:00 the book stood at 98¢ bid.
+Zscaler's stayed on offer at 88¢ to 92¢ until 17:43. One of those
+offers at 41¢ was K1's: most of its $55 loss on CrowdStrike is this,
+and it is the "58¢ in three hours" of section 8. It took a merger, so
+it is not a rule that can be tested. It is worth knowing all the same:
+the firms that quote these books were not watching the news, and a
+result that arrives off schedule stood unpriced for six hours.
+
+**What is fixed.** Test E1, section 9: on the single-question earnings
+markets listed from 12:00 UTC today, buy 100 "yes" at the first tight
+book if it offers them at 20¢ to 60¢. On the events seen so far that
+rule would have made six purchases, of which four paid; they are the
+events it was drawn from and count for nothing. I put its chance of
+passing at about one in ten, and section 9 says how that was worked
+out.
+
+How it was done, so that it can be done again: the closed events tagged
+"earnings" from polymarket.com's public catalogue; for each market, the
+quoted price of "yes" a day after its start, and three days and one day
+before it closed, from the public price endpoint; the US side from the
+recorder's books in `state/us-kpi`, with a book called tight when the
+best prices are at most three ticks apart and 100 contracts stand
+within three ticks of the best on each side.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
@@ -2497,3 +2612,176 @@ reports of late January and February. Checks are set for 19 December
 (K1) and 13 January (R2c), and K2 is described at each. To stop the job
 sooner: an empty file `state/us-rewards/STOP`, or "Disable workflow"
 for *us-rewards* and *us-rewards-watchdog* in the Actions tab.
+
+## 9. Test E1: buy the first offers of "yes" at 20¢ to 60¢ in the earnings markets that are one question, fixed at 11:04 UTC on 19 December
+
+**Fixed before any market it counts is listed. It changes nothing in R2c
+or K2, whose rules and bars are as sections 7 and 8 wrote them.**
+
+### Why another test
+
+K1, K2 and R2c rest orders and are paid, on paper, by a reward. This one
+takes a price and holds it. It comes from the one lead in K1's losses
+(section 6, 19 December): the firms that quote these markets sold "yes"
+too cheaply in the first hours, and K1's paper orders stood beside
+theirs.
+
+Three things make it worth a test, and none of them is proof:
+
+- polymarket.com's record of the same question. Over five seasons its
+  quotes of 20¢ to 60¢ a day after listing were 9¢ under where the price
+  stood a day before the result, after the US fee, and 12¢ under what
+  the markets paid.
+- On Polymarket US the first book with firms in it has had 595 contracts
+  or more on offer, and in ten events of sixteen the same offer stood a
+  day later. A paper purchase of 100 there is one a real account could
+  have made.
+- It costs nothing to run. The recorder that K2 needs reads these books
+  already.
+
+### What was looked at before this was fixed
+
+All of it is in section 6 under 19 December. In short:
+
+- The sixteen single-question earnings events Polymarket US has finished
+  since 18 November. Under the rule below six would have been bought:
+  CrowdStrike, Marvell, Broadcom, Oracle, Cintas and General Mills. Four
+  paid. A contract made 22¢ held to the result, 9¢ at the mark, and 7¢
+  sold to the bids at the mark. Nearly all of the 9¢ is CrowdStrike,
+  whose result came nine days early and so before its mark. The other
+  five together made nothing at the mark. Dick's, offered at 52¢, had
+  its first tight book 71.8 hours before its cut-off and the rule leaves
+  it out; it paid. CoreWeave, first offered at 22¢ on 26 November, is still
+  open. These are the events the rule was drawn from.
+- polymarket.com's 1,664 closed markets on the same question, with the
+  table by season in section 6. The latest season is the weak one: 3¢
+  held to the result and 1¢ at the mark, on 118 quotes.
+- The range. Under 20¢ polymarket.com has fifteen quotes, which lost 5¢
+  each. Over 60¢ its quotes were fair. The range was chosen after seeing
+  this.
+- The bar itself, tried on polymarket.com's record ("What it can show",
+  below). The first bar I wrote had no condition by week. It was changed
+  before anything was fixed, for the reason given there.
+
+### The test
+
+**A market counts** if it is the only market of its earnings event, asks
+whether earnings per share come in above a figure, was **listed at or
+after 12:00 UTC on 19 December 2026**, and was first read by the
+recorder within six hours of its listing. AMD, Nvidia and CoreWeave were
+listed on 26 November and count for nothing.
+
+**The first tight book decides.** A book is tight when the market is
+open, its best bid and best offer are at most three ticks apart, and 100
+contracts stand within three ticks of the best price on each side. At
+the first reading with a tight book before the cut-off of section 4c:
+
+- if 100 "yes" taken from the offers as read cost **between 20¢ and
+  60¢** a contract on average, and the cut-off is at least 72 hours
+  away, the account buys them;
+- otherwise that market is never bought, whatever its book does later.
+
+The purchase pays the fee of an account in the app, 0.11 × price ×
+(1 − price) a contract, and is held to the result. Nothing is sold.
+
+**The mark.** The middle of the last tight book read at least 24 hours
+before the cut-off, taken once the recorder has read the market that
+far.
+
+**What is judged**, a contract and a purchase: the mark, less the price
+paid, less the fee.
+
+Report dates are taken in order. The test is read on the dates up to and
+including the first at which **40 purchases on at least 10 report dates
+in at least 6 weeks** have their mark and their result. If that has not
+come by 15 June 2027, it is read then on what there is, provided that is
+at least 25 purchases on 8 report dates in 5 weeks. Otherwise it ends
+without a verdict.
+
+> E1 passes if the purchases made **at least 5¢ a contract at the
+> mark**, with **t ≥ 2.58** when each purchase counts once and **t ≥ 2**
+> when each week of report dates counts once, and if held to the result
+> they made more than nothing.
+
+A week runs from Monday to Sunday, and its number is the average of its
+purchases. One look, at the first check-in after the count.
+`scripts/us_first_offer_score.py` prints it, the constants are in the
+script, and `tests/test_us_first_offer.py` holds the script to this
+text.
+
+### Why the mark, and why two t's
+
+Held to the result, a contract bought at 45¢ makes 55¢ or loses 45¢.
+Forty of those cannot tell 10¢ from nothing. The mark differs by about
+22¢ from one purchase to the next, so the same forty can. The mark is
+not money, and the last condition is there so that a pass cannot rest on
+prices that the reports then took back.
+
+2.58 is the bar the two earlier purchase tests were given (F1 and F2).
+Alone it is not enough here. Purchases of one season rise and fall
+together: when a season's reports come in strong, every "yes" still open
+is marked up. On polymarket.com's record, with its average taken out so
+that nothing is there to find, forty purchases in a row still cleared
+5¢ with a t of 2.58 about one time in fifteen. Asking a t of 2 with each
+week counting once cuts that to one in thirty. It is the lesson of this
+very lead, where sixteen events showed a t of 3 and were mostly one good
+season.
+
+### What it can show, worked out now
+
+On polymarket.com's record: its 544 quotes of 20¢ to 60¢ with four days
+or more to run, forty of them drawn from eight to twelve weeks in a row,
+thousands of times.
+
+- If Polymarket US's first offers are as low as polymarket.com's first
+  quotes were over five seasons, 9¢ at the mark, E1 passes **about one
+  time in three**.
+- If they are 5¢ too low, one time in six. If 14¢, two times in three.
+- If nothing is there in the long run and seasons differ as they did, it
+  passes **about one time in thirty**.
+- In a season like the latest one it does not pass: one draw in several
+  hundred.
+
+Weighing those, I put the chance of a pass at about one in ten. The two
+newest pieces of evidence are the ones against it: polymarket.com's
+latest season made 1¢ at the mark, and Polymarket US's own six made
+nothing there but for one early result. A fail is the likely outcome
+and would end this line. A pass would say that the
+first offers were too low this season, at prices and sizes that could
+have been taken. With polymarket.com's five seasons behind it, that
+would be worth a small real trial, which is the user's decision.
+
+### What is known against it
+
+- **The one check made in advance failed.** The 331 markets my first
+  pass missed, nearly all from the latest season, made 2¢ where the rest
+  had made 14¢.
+- **The moment and the range were chosen after the fact**: the best of
+  five moments tried, and a range read off a table.
+- **Six purchases** is all Polymarket US has shown under this rule, and
+  most of what they made came at the reports.
+- **polymarket.com's quotes are not offers.** 232 of the 568 stood at
+  49¢ to 51¢, which is often the middle of an empty book.
+- **The mark is not money.** Sold to the bids at the mark the six made
+  7¢, not 9¢, and somebody selling more than 100 would get less.
+- **Somebody else can take the offer first.** The paper account buys
+  within half a minute of the firms' arrival, which takes a program that
+  watches. A real buyer competes with others who watch the same listing,
+  and the firms can learn.
+- **News can come before the mark, either way.** CrowdStrike's result
+  came nine days early and paid. Cintas fell from 28¢ to 3¢ two days
+  before its report.
+- **The exchange can stop.** The earnings pool was cut to $100 on
+  18 December. Without the reward the firms may not quote in the first
+  hours, or the markets may not be listed at all.
+
+### What runs, and until when
+
+Nothing new. The earnings recorder of K1 and K2 reads these books, and
+stops by itself on 1 March 2027. If E1 is short of its count then, a
+lighter recorder that reads only these markets is enough for it. Whether
+to run one is decided at a check-in in late February, and it changes
+nothing in the rule. E1 is described at each check-in until its count.
+To stop everything sooner: an empty file `state/us-rewards/STOP`, or
+"Disable workflow" for *us-rewards* and *us-rewards-watchdog* in the
+Actions tab.
