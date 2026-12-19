@@ -732,6 +732,15 @@ The order is traded against in five or six matches of ten, at about $3
 when it is. One match by hand may therefore show nothing on an earnings
 record. Three or four on one day would.
 
+*Added on 19 December:* the case for that order is weaker than it was.
+R2c's account is level after sixteen dates and behind at the last
+middle price, and the reward is $1.57 a match against fills that cost
+$1.27 to $2.79 (section 6, under that date). A few matches by hand
+would still show whether the formula is paid, for a few dollars. It
+would no longer be the first step towards anything found here, since
+neither programme now shows a margin on paper for a paid reward to
+confirm. I would not place it today. It remains the owner's decision.
+
 The order of section 4b looked like a second way: on an afternoon when
 the gold market shows no bid, a buy order for 5,000 contracts at 1¢,
 earning about $22 an hour by the formula. *Corrected the same day,
@@ -2025,6 +2034,238 @@ gaps were over 35. The recorder of the gold, silver and coin markets
 reads its six markets every 30.0 seconds on one request a second, as
 it did on two. The ladder recorder is running and has nothing to read
 before 16:30 UTC. Nothing was scored.
+
+**19 December, 09:33 UTC. Sixth check-in. K1 is read and does not pass.
+R2c and K2 have not reached their counts and are described. And the
+exchange has cut the pool of the earnings programme from $250 a day to
+$100, from 18 December.**
+
+*Health.* 38 finished runs of the job since 11 December, no error in any
+recorder's log, and 5.5 minutes at the longest between two runs. A run
+is recording now and the watchdog is active. The earnings recorder
+followed 147 to 177 markets and a round of its readings took 30 seconds
+in every run (its count of rounds is within 1% of two a minute), so nine
+requests a second are enough and the job file is untouched. The ladder
+recorder's log has no line for the run of 15:12 UTC on 11 December. That
+run's readings are there, and no test rests on them. The paper trader's
+schedule had not fired for six hours and was started by hand.
+
+*The reward schedule, read at 09:16 UTC: the earnings pool is cut.* It
+lists 44,561 markets in 225 programmes. At 02:50 UTC on 15 December the
+exchange made a new version of the earnings programme, in force from
+00:00 UTC on 18 December: **$100 a day for each event, where it was
+$250.** The target of 500 contracts, the maximum spread of 6¢ and the
+discount of 0.5 are as they were, and the version it replaces is no
+longer listed. The same day it made 36 other new programmes, for
+markets on finance, the economy, technology and culture, in bands by
+pool from $5 to $600 a day, each with a maximum spread of 4.5¢ or
+5.5¢ where most had none. They are in force from the same midnight.
+
+UTR's pools are what they were on 11 December: $6 on the day of the
+match and $30 during play. Gold's $1,000 and silver's $750 were
+unchanged when their recorder last read them, on 18 December; they are
+not listed on a Saturday. There is still no cap and no minimum volume.
+The `end` field that appeared on 11 December is not in today's reading.
+
+K2 was fixed and committed here, in a public repository, on
+11 December, and the earnings pool was cut four days later. It was cut
+on the day the 36 others were made, in finance, the economy,
+technology and culture alike, so it reads as a budget being set and
+not as an answer to anything written here. I cannot tell more than
+that.
+
+What the cut does to the tests. Every event K1 counts ended before it:
+Micron's cut-off, the last, was at 20:00 UTC on 17 December, four hours
+before the new pool came into force, and all thirteen are scored at
+$250. Every event K2 will count is listed after it and will be scored
+at $100. One thing in the scorer is now off, in lines that no test
+counts: it takes one pool for a market, the last recorded, so the
+events still open that were listed before 11 December (AMD, Nvidia,
+CoreWeave and the events of several markets) show their whole life at
+$100, which understates what the formula gave them before 18 December.
+
+*The fee page* reads as on 11 December: 0.0695 for orders sent through
+the API, and 70% of it returned "through December 31, 2026". Twelve days
+are left and nothing says it goes on. The page lists a small rebate for
+orders that rest, by band of volume, and none in the lowest band, where
+an account of this size would be. A higher fee on combination trades
+from 17 December touches nothing here.
+
+### K1: does not pass
+
+Thirteen events of one market on seven report dates, each recorded
+whole, 100 contracts a side (section 4c):
+
+| Event, and the day it reported | Hours recorded | Book qualified | Share | Reward | Traded against | Fills and closing, fee included | Net |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Analog Devices, 24 Nov | 73.6 | 86% | 3.8% | $25.12 | 11 times | +$1.15 | +$26.27 |
+| Dell, 24 Nov | 87.8 | 96% | 3.1% | $27.24 | 3 | −$16.85 | +$10.39 |
+| Dick's, 24 Nov | 73.6 | 93% | 3.7% | $24.79 | 4 | −$16.16 | +$8.63 |
+| CrowdStrike, 1 Dec | 254.2 | 98% | 1.4% | $34.30 | 18 | −$55.36 | −$21.06 |
+| Marvell, 1 Dec | 254.2 | 92% | 3.5% | $83.83 | 35 | −$116.26 | −$32.43 |
+| Okta, 1 Dec | 254.2 | 95% | 1.9% | $46.26 | 10 | −$9.14 | +$37.11 |
+| Zscaler, 2 Dec | 278.1 | 72% | 1.1% | $20.82 | 16 | −$2.21 | +$18.61 |
+| Broadcom, 9 Dec | 351.4 | 86% | 2.3% | $70.25 | 37 | −$67.52 | +$2.73 |
+| Costco, 10 Dec | 43.7 | 41% | 7.4% | $13.97 | 4 | $0.00 | +$13.97 |
+| Oracle, 14 Dec | 139.1 | 61% | 4.4% | $39.26 | 20 | −$62.23 | −$22.98 |
+| Cintas, 17 Dec | 151.5 | 83% | 2.4% | $30.15 | 10 | −$69.36 | −$39.21 |
+| General Mills, 17 Dec | 151.7 | 98% | 3.0% | $46.83 | 9 | −$2.25 | +$44.58 |
+| Micron, 17 Dec | 542.0 | 87% | 1.6% | $77.56 | 63 | −$174.03 | −$96.47 |
+| **All thirteen** | | | | **$540.37** | **240** | **−$590.22** | **−$49.85** |
+
+**−$3.83 an event where $5 is asked, and a t of −0.36 where 3 is
+asked.** Eight events are ahead and five behind. It does not turn on one
+event: without Micron, the worst, the other twelve make $3.89 an event
+with a t of 0.5.
+
+The nine events of 11 December were $64 ahead. The four since lost
+$114: $194 of reward against $308 on the fills and the closing.
+
+*Where the money went.* Two places, and the report is neither.
+
+The first is the weeks before the report. Valued at the last middle
+price read before each cut-off, the orders that were traded against
+lost $440 over the thirteen events. $355 of that came from orders
+traded against more than three days before the cut-off, and $32 from
+the last day. Nearly all of it is on one side. What the account sold
+was worth $711 more at that last price than it was sold for, and what
+it bought was worth $271 more than it cost. Eleven of the thirteen
+companies beat the figure in their market's name, the price of "yes"
+rose towards the report in most of them, and the people who bought
+from the resting offers were right. These prices also move far and
+early. In books with the best prices at most three ticks apart,
+Micron's moved between 14¢ and 97¢ in three weeks, CrowdStrike's went
+from 41¢ to 98¢, and Cintas's fell from 29¢ to 2¢ in one afternoon,
+two days before its report.
+
+The second is the closing. The rule sells what the account holds at the
+cut-off to the bids as read, or buys it back from the offers, as far
+down the book as it takes. By then the firms have gone.
+
+- Micron's book at its cut-off held no offer, and bids for 177
+  contracts at 41¢ and 40¢, for a contract the account had bought at
+  93¢ the day before and which paid a dollar that evening. The account
+  sold its 100 at 41¢.
+- Cintas's held no bid, and offers for 50 at 24¢, 17 at 30¢ and the
+  rest at 99¢, for a contract the account had sold at 2¢ on
+  15 December and which paid nothing. It bought its 100 back for $50.
+- Oracle's held offers for 29 contracts in all. The account had sold
+  100 at 70¢, bought back 29, and the other 71 went to the result,
+  which was a dollar.
+
+The closing, its fee, and what could not be closed and went to the
+result cost $150 over the thirteen events, $121 of it in these four.
+A closing that cost nothing would not have passed the test either:
+with every position valued at the last middle price before its cut-off
+the thirteen events make $7.75 an event with a t of 1.1.
+
+*Described, and not judged.*
+
+| A side | Reward | Fills and closing | Net | An event | Worst event | t |
+|---:|---:|---:|---:|---:|---:|---:|
+| 25 | $128.64 | −$140.70 | −$12.06 | −$0.93 | −$28.31 | −0.34 |
+| 50 | $269.14 | −$285.97 | −$16.83 | −$1.29 | −$49.55 | −0.26 |
+| 100, which K1 judges | $540.37 | −$590.22 | −$49.85 | −$3.83 | −$96.47 | −0.36 |
+| 250 | $1,239.00 | −$1,387.14 | −$148.14 | −$11.40 | −$207.51 | −0.43 |
+| 500 | $2,261.11 | −$2,432.87 | −$171.76 | −$13.21 | −$406.88 | −0.27 |
+
+Every size is behind. At 500 a side the nine events of 11 December
+made +$471, and that figure is what test K2 was built on. The four
+events since lost $643 there: Cintas −$407, Micron −$298, Oracle
+−$174, General Mills +$236.
+
+Under a cap at a tenth of what the account itself trades, the reward at
+100 a side falls from $540 to $459. Under a cap at half of it,
+nothing changes. The fourteen events of several markets that were
+recorded whole, with the pool divided evenly between their markets
+(an assumption), made $436 of reward against $666 on the fills:
+−$230, five ahead and seven behind.
+
+*What paper cannot show* is as it was: no reward has ever been paid to
+anyone here, "for each event" is the help page's word, and a real order
+is seen where a paper one is not. None of it can help a test that fails
+with every cent of the reward counted as paid.
+
+### R2c: sixteen US dates of forty, described
+
+| US date | Games | Reward | Traded against in | Contracts | Fills at the result | Net | A game |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 3 to 9 December, seven dates, as on 11 December | 659 | $1,275.74 | 417 games | 30,828 | −$995.32 | +$280.42 | +$0.43 |
+| 10 December (104 games now, 74 on the 11th) | 104 | $151.42 | 69 | 5,646 | −$197.09 | −$45.66 | −$0.44 |
+| 11 December | 104 | $177.92 | 79 | 7,463 | +$156.74 | +$334.66 | +$3.22 |
+| 12 December | 104 | $151.32 | 74 | 9,997 | −$820.99 | −$669.68 | −$6.44 |
+| 13 December | 77 | $88.69 | 53 | 5,425 | +$275.68 | +$364.37 | +$4.73 |
+| 14 December | 113 | $177.15 | 77 | 5,899 | −$1,006.83 | −$829.67 | −$7.34 |
+| 15 December | 112 | $212.85 | 76 | 7,866 | +$405.75 | +$618.60 | +$5.52 |
+| 16 December | 112 | $210.19 | 76 | 7,999 | −$432.20 | −$222.01 | −$1.98 |
+| 17 December | 90 | $121.88 | 56 | 6,183 | −$203.53 | −$81.66 | −$0.91 |
+| 18 December, so far | 44 | $84.20 | 24 | 2,486 | +$281.96 | +$366.16 | +$8.32 |
+| **All sixteen** | **1,519** | **$2,651.36** | **1,001** | **89,792** | **−$2,535.83** | **+$115.53** | **+$0.08** |
+
+By date the z is 0.08, with eight dates ahead and eight behind. Nothing
+is judged before forty dates (section 7). The fortieth is 11 January if
+every date has matches, and the count of 2,000 games will be passed
+well before it.
+
+The reward has been $1.57 a game on the fourteen dates since the pool
+was cut, against $2.95 on the two before. The orders are now traded
+against in two games of three, and for more contracts each week: 30 a
+game on 3 and 4 December, 54 on 5 to 10 December, 71 on 11 to
+18 December. Held to the result, the fills have cost $1.27 a game
+since the cut. Valued at the last middle price they cost $2.79. So
+the account is level only because the results have fallen its way: at
+the last middle price it is $1,316 behind over the sixteen dates,
+87¢ a game. The test runs on exactly as fixed and will be read once.
+
+### K2: no event yet, and its pool is two fifths of what it was
+
+No market on a company's figures has been listed since 00:57 UTC on
+11 December, eleven hours before K2's start, so K2 has no event. The
+next ones should come with the reports of the middle of January.
+
+Three things are known today that were not known when it was fixed.
+
+- **The pool is $100 a day and not $250.** Every event K2 counts will
+  be scored at it.
+- **The size it tests no longer looks better than K1's.** On thirteen
+  events 500 a side is $172 behind, where on nine it was $471 ahead.
+  Most of the difference is closings in emptied books, which a position
+  five times the size meets five times over.
+- **Both together.** At $100 a day the thirteen events' reward at 500
+  a side would have been about $904, against $2,433 lost: −$118 an
+  event. A smaller pool may also draw fewer firms and leave a larger
+  share, which this arithmetic leaves out.
+
+K2 was fixed to ask whether a size picked after the fact holds on new
+events, and four events it does not count have answered much of that
+already. Its rule and its bar stand and it will be read once, when its
+24 events on 8 dates are in. I do not expect it to pass, and I am
+saying so before any of its data exist. After R2c is read in the middle
+of January, K2 will be the only test the recording job is kept running
+for.
+
+### What stands on 19 December
+
+Nothing tested on Polymarket US has passed. Six of this round's eight
+tests have been read, and none passes outright. The two still running
+are both on rewards that no one here has ever been paid, and the
+exchange has cut the pool under each of them since it was fixed: UTR's
+by two fifths on 5 December, the earnings programme's by three fifths
+on 18 December. R2c is level after sixteen dates. K2 has no event.
+
+It has been the same in tennis, in gold and silver and in company
+earnings. What the formula pays a small order at or near the best price
+is about what that order loses to the people who trade against it, and
+where a few weeks of paper showed a margin the exchange has since cut
+the pool. What only a real account could show has not changed. What it
+would be worth to know has: on paper there is no longer a margin in
+either programme for a paid reward to confirm.
+
+One thing in K1's losses points somewhere else, and it is not about
+rewards. The resting offers lost because "yes" was too cheap: eleven
+companies of thirteen beat the figure in their market's name, and the
+first offers in books with firms in them averaged about 60¢. Whether
+that is a pattern or one good season is the next thing to look at.
 
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
