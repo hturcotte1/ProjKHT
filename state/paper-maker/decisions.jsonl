@@ -917,3 +917,4 @@
 {"action": "blocked", "market_id": 6438436, "reason": "US imports Russian diesel by January 31? | buy 'No' at 0.964, est. 0.978, edge 1.37c, 43d", "ts": 1797747324.743417, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7278001, "reason": "Will the average Ornn H100 rental price in January 2027 be a | buy 'No' at 0.940, est. 0.949, edge 0.85c, 43d", "ts": 1797747324.743417, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7278002, "reason": "Will the average Ornn H100 rental price in January 2027 be a | buy 'No' at 0.940, est. 0.949, edge 0.85c, 43d", "ts": 1797747324.743417, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 6, "theme 'cabinet-shakeup'": 1, "theme 'middle-east'": 4, "theme 'ukraine'": 1, "theme 'ukraine-map'": 2, "theme 'venezuela'": 3, "total": 34}, "count": 51, "ts": 1797770675.5683556}

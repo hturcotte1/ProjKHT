@@ -362,3 +362,4 @@
 {"action": "screened", "by_limit": {"event": 2, "theme 'israel'": 3, "theme 'middle-east'": 2, "theme 'ukraine'": 1, "theme 'venezuela'": 2, "total": 35}, "count": 45, "ts": 1797707203.0622559}
 {"action": "screened", "by_limit": {"event": 2, "theme 'israel'": 3, "theme 'middle-east'": 2, "theme 'ukraine'": 1, "theme 'venezuela'": 2, "total": 37}, "count": 47, "ts": 1797717962.5451264}
 {"action": "screened", "by_limit": {"event": 2, "theme 'israel'": 1, "theme 'middle-east'": 4, "theme 'ukraine'": 1, "theme 'venezuela'": 2, "total": 32}, "count": 42, "ts": 1797747318.909826}
+{"action": "screened", "by_limit": {"event": 2, "theme 'israel'": 3, "theme 'middle-east'": 1, "theme 'ukraine'": 1, "theme 'venezuela'": 2, "total": 31}, "count": 40, "ts": 1797770667.5407019}
