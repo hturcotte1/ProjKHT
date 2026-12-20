@@ -2493,6 +2493,32 @@ nothing in either.* Exploration.
   average, and never by 2¢ for as long as half an hour. The firms keep
   them in line.
 
+*Added at 09:11 UTC on 20 December: the quotes job asks every two hours
+now, and no market that can count has been listed yet.* E2's small job,
+*e2-quotes*, was to run once a day at 05:41 UTC. On its first morning
+GitHub had still not started it at 09:04 UTC. That is how GitHub treats
+this repository: over the 39 days to 19 December it started the two jobs
+that ask every quarter of an hour three times a day at the median, and
+the one that asks every two hours twice a day, at least once on each of
+those days. So the job asks every two hours from now on, and a run that
+finds nothing new commits nothing. It was started by hand at 09:05 UTC
+and found nothing new. Nothing was lost, because polymarket.com serves
+these quotes for weeks, and nothing in E2's rule or bar changes.
+
+Neither E1 nor E2 has a market yet. The exchange's own public list shows
+no earnings market listed since 11 December, and the recorder holds
+every open one but eight from August, on drinks sold at the US Open,
+which have no quotes. The three open markets of one question on earnings
+per share, AMD, Nvidia and CoreWeave, were listed on 26 November, before
+either rule, and are described only. Last quarter the other sixteen were
+listed between one day and three weeks before the report, so the first
+that can count are expected in January.
+
+One thing to watch, which changes no rule: the recorder finds its
+markets in the reward schedule. Every earnings market so far has been in
+it. If the exchange lists one outside it, the recorder will not read it
+and it cannot count. Each check-in compares the two lists.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
@@ -3071,6 +3097,11 @@ day at 05:41 UTC, finds the twins and stores their five-minute quotes in
 reads public pages, holds no key and places no order, and it switches
 itself off after 20 June 2027. To stop it sooner: "Disable workflow" for
 *e2-quotes* in the Actions tab.
+
+*Added at 09:11 UTC on 20 December: the job asks every two hours and not
+once a day, because GitHub starts this repository's timed jobs only a
+few times a day; section 6 has the count. The rule and the bar are as
+they were fixed.*
 
 E1 and E2 both need the spring's reports if they are short of their
 counts on 1 March. Whether to keep a lighter recorder running for them

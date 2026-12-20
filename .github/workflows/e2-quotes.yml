@@ -4,7 +4,14 @@
 # polymarket.com serves the five-minute price history of a market for some
 # weeks after it has closed, and only twelve-hour steps after that. Test E2
 # compares those quotes with the Polymarket US books that the us-rewards job
-# records, so they are stored once a day while they are there.
+# records, so they are stored while they are there.
+#
+# The timetable asks for a run every two hours. GitHub starts this
+# repository's timed jobs only a few times a day whatever their timetable
+# says (twice or three times at the median, counted over 39 days), and the
+# first timetable, once a day at 05:41 UTC, had still not been started three
+# hours after its time on 20 December. A run that finds nothing new commits
+# nothing.
 #
 # The job reads public pages only: no key, no account, no order. It writes
 # reports/research/e2_twins.csv and reports/research/e2_pm/ and nothing else.
@@ -16,7 +23,7 @@ name: e2-quotes
 on:
   workflow_dispatch:
   schedule:
-    - cron: "41 5 * * *"
+    - cron: "17 */2 * * *"
 
 permissions:
   actions: write

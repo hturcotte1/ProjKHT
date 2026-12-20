@@ -172,11 +172,13 @@ decision.
   was to stop on 3 December, then on 25 January). To stop it sooner: an empty file
   `state/us-rewards/STOP`, or "Disable workflow" for *us-rewards* and
   *us-rewards-watchdog* in the Actions tab.
-- **One small job is new: *e2-quotes*.** Once a day it stores
+- **One small job is new: *e2-quotes*.** A few times a day it stores
   polymarket.com's public five-minute quotes for E2, because
-  polymarket.com drops them some weeks after a market closes. No key, no
-  order. It stops itself after 20 June 2027; "Disable workflow" stops it
-  sooner.
+  polymarket.com drops them some weeks after a market closes. (Its first
+  timetable was once a day, and on 20 December GitHub had not started it
+  three hours after its time; it now asks every two hours, which GitHub
+  grants a few times a day.) No key, no order. It stops itself after 20 June 2027; "Disable workflow"
+  stops it sooner.
 
 A fourth round, before those tests, went looking for what carries over
 from polymarket.com. Its answers are below, under "The fourth round"; in

@@ -715,10 +715,19 @@ the quotes it used, one file a market in `reports/research/e2_pm/`.
 polymarket.com serves that five-minute history for some weeks after a
 market has closed and only twelve-hour steps after that. So a workflow,
 `.github/workflows/e2-quotes.yml`, runs
-`python scripts/us_twin_score.py --keep` once a day at 05:41 UTC. That
-mode reads the recorder's list of markets and not its books, finds the
-twins, adds the new quotes to the stored ones and scores nothing; the
-job then commits `e2_twins.csv` and `e2_pm/`. A quote once stored is
+`python scripts/us_twin_score.py --keep` a few times a day. Its timetable
+asks for every two hours, because GitHub starts this repository's timed
+jobs only a few times a day whatever their timetable says: over the 39
+days to 19 December, three times a day at the median for the two jobs
+that ask every quarter of an hour, and twice a day for the one that asks
+every two hours, which was started at least once on each of those days.
+The first timetable, once a day at 05:41 UTC, had still not been started
+three hours after its time on 20 December and was changed that morning. A run that finds nothing new
+commits nothing.
+
+That mode reads the recorder's list of markets and not its books, finds
+the twins, adds the new quotes to the stored ones and scores nothing;
+the job then commits `e2_twins.csv` and `e2_pm/`. A quote once stored is
 never rewritten. The job reads public pages, holds no key and places no
 order, and it switches itself off after 20 June 2027.
 
