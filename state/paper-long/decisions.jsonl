@@ -173,3 +173,5 @@
 {"action": "screened", "by_limit": {"event": 15, "theme 'iran'": 1, "theme 'nvidia'": 12, "theme 'tech'": 3, "theme 'weather'": 1}, "count": 32, "ts": 1797799523.380175}
 {"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 2, "theme 'business'": 12, "theme 'tech'": 1, "theme 'weather'": 1, "theme 'world'": 1}, "count": 32, "ts": 1797811318.320222}
 {"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 3, "theme 'climate-science'": 1, "theme 'tech'": 12, "theme 'world'": 1}, "count": 32, "ts": 1797830934.5261333}
+{"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 2, "theme 'climate-science'": 1, "theme 'iran'": 1, "theme 'nvidia'": 13, "theme 'tech'": 1}, "count": 33, "ts": 1797859947.4659321}
+{"action": "order", "dte": 83.60176544060033, "edge": 0.014471145023341014, "filled": 5.0, "kind": "TAKER", "market_id": 5686376, "order_id": "paper-137", "p_win": 0.974471145023341, "price": 0.96, "reason": "Will \"Forgotten Island\" be nominated for Best Animated Featu | buy 'No' at 0.960, est. 0.974, edge 1.45c, 84d", "side": "BUY", "size": 20.83, "status": "CANCELLED", "ts": 1797859947.4659321}
