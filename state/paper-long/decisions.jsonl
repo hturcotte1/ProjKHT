@@ -172,3 +172,4 @@
 {"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 2, "theme 'iran'": 1, "theme 'natural-disaster'": 1, "theme 'nvidia'": 12, "theme 'tech'": 1}, "count": 32, "ts": 1797788115.385663}
 {"action": "screened", "by_limit": {"event": 15, "theme 'iran'": 1, "theme 'nvidia'": 12, "theme 'tech'": 3, "theme 'weather'": 1}, "count": 32, "ts": 1797799523.380175}
 {"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 2, "theme 'business'": 12, "theme 'tech'": 1, "theme 'weather'": 1, "theme 'world'": 1}, "count": 32, "ts": 1797811318.320222}
+{"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 3, "theme 'climate-science'": 1, "theme 'tech'": 12, "theme 'world'": 1}, "count": 32, "ts": 1797830934.5261333}

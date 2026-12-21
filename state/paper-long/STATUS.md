@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-21 00:02 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-21 05:29 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $998.44 |
+| Equity (positions marked at the bid) | $998.48 |
 | Starting bankroll | $1,000.00 |
-| Change | $-1.56 (-0.16%) |
+| Change | $-1.52 (-0.15%) |
 | Cash | $500.69 |
 | In positions (cost) | $500.25 |
 | Realised profit | $+0.94 |
@@ -20,18 +20,18 @@ As of 2026-12-21 00:02 UTC. Started 2026-11-10 20:50 UTC.
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
 | Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.982 | $+0.02 | 39 |
-| US recession by end of 2026? | No | 20.4 | 0.979 | 0.986 | $+0.14 | 41 |
-| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.985 | $+0.25 | 42 |
+| US recession by end of 2026? | No | 20.4 | 0.979 | 0.987 | $+0.16 | 41 |
+| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.990 | $+0.35 | 42 |
 | Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.978 | $+0.59 | 42 |
 | US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.964 | $+1.42 | 42 |
 | Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.972 | $+0.79 | 59 |
-| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.981 | $+0.16 | 70 |
+| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.980 | $+0.14 | 70 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 70 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.960 | $+1.01 | 101 |
-| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.964 | $+0.29 | 101 |
+| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.961 | $+0.23 | 101 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.931 | $-0.25 | 101 |
 | Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.940 | $-0.06 | 101 |
-| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.570 | $-7.47 | 101 |
+| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.560 | $-7.69 | 101 |
 | Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.910 | $-0.49 | 101 |
 | Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.940 | $+1.12 | 101 |
 | Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.955 | $-0.30 | 101 |
@@ -41,7 +41,7 @@ As of 2026-12-21 00:02 UTC. Started 2026-11-10 20:50 UTC.
 | GTA VI Online released by March 31, 2027? | No | 21.3 | 0.941 | 0.900 | $-0.86 | 101 |
 | Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.910 | $+0.00 | 101 |
 | Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.975 | $+0.04 | 101 |
-| Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.910 | $-0.22 | 101 |
+| Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.920 | $+0.00 | 101 |
 | Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.908 | $-0.59 | 119 |
 | Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.940 | $+0.16 | 119 |
 
@@ -76,4 +76,4 @@ As of 2026-12-21 00:02 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-120 cycles from 2026-11-10 20:50 UTC to 2026-12-21 00:01 UTC; equity $1,000.00 → $998.44. The longest gap between two cycles was 28.8 hours.
+121 cycles from 2026-11-10 20:50 UTC to 2026-12-21 05:28 UTC; equity $1,000.00 → $998.48. The longest gap between two cycles was 28.8 hours.
