@@ -419793,3 +419793,7 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1797866321,place,aec-utr-deathe-gaitim-2026-12-21,ask,ORDER_INTENT_SELL_LONG,0.75,8.0,1797866400,paper-669840,
 1797866321,place,aec-utr-deathe-gaitim-2026-12-21,ask,ORDER_INTENT_BUY_SHORT,0.75,224.0,1797866400,paper-669842,
 1797867581,stop,,,,,,,,the run ended
+1797867781,place,aec-utr-panaar-zlosam-2026-12-21,bid,ORDER_INTENT_BUY_LONG,0.49,250.0,1797867961,paper-669929,
+1797867781,place,aec-utr-panaar-zlosam-2026-12-21,ask,ORDER_INTENT_BUY_SHORT,0.54,250.0,1797867961,paper-669930,
+1797870031,cancel,aec-utr-panaar-zlosam-2026-12-21,bid,ORDER_INTENT_BUY_LONG,0.49,250.0,1797870121,paper-669977,
+1797870031,cancel,aec-utr-panaar-zlosam-2026-12-21,ask,ORDER_INTENT_BUY_SHORT,0.54,250.0,1797870121,paper-669978,
