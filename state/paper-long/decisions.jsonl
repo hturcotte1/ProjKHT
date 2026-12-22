@@ -180,3 +180,4 @@
 {"action": "screened", "by_limit": {"event": 14, "theme 'iran'": 1, "theme 'tech'": 20, "theme 'weather'": 1, "theme 'world'": 1}, "count": 37, "ts": 1797908450.2225487}
 {"action": "screened", "by_limit": {"event": 13, "theme 'tech'": 18, "theme 'weather'": 1, "theme 'world'": 2}, "count": 34, "ts": 1797933920.0925496}
 {"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 2, "theme 'business'": 13, "theme 'natural-disaster'": 1, "theme 'tech'": 1, "theme 'world'": 2}, "count": 32, "ts": 1797960820.0230246}
+{"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 15, "theme 'climate-science'": 1, "theme 'tech'": 1, "theme 'world'": 2}, "count": 32, "ts": 1797978567.290261}
