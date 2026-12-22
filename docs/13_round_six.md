@@ -2519,6 +2519,18 @@ markets in the reward schedule. Every earnings market so far has been in
 it. If the exchange lists one outside it, the recorder will not read it
 and it cannot count. Each check-in compares the two lists.
 
+*Added at 09:01 UTC on 22 December: the two-hourly timetable is being
+started, and the recorder holds what was listed.* In the 48 hours since
+the change GitHub started *e2-quotes* seven times by its timetable,
+three times on 20 December, three on the 21st and once so far on the
+22nd, and every run succeeded. None found anything new to store. On
+21 December Polymarket US listed ten markets, two events of five
+thresholds each, on Anthropic's operating cash flow for 2026 and its
+revenue for 2028. Both are in the reward schedule, the recorder holds
+all ten, and it first read them 24 and 46 minutes after their listing.
+Neither asks about earnings per share, so E1 and E2 still have no
+market that can count.
+
 One thing the scan of the reward schedule showed after the rules were
 fixed, which changes nothing in them: of 15,929 open markets in daily
 programmes, many are paying nobody at the moment they were read, because
