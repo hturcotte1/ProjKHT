@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 21 December 2026, 20:41 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 22 December 2026, 01:41 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261221T154301Z`: 298 minutes, 87,612 readings of 147 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261221T204352Z`: 298 minutes, 91,612 readings of 157 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -39,11 +39,21 @@
 | `kpic-amzn-fy27capexg-2027-02-04-above-305b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-amzn-fy27capexg-2027-02-04-above-325b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-amzn-fy27capexg-2027-02-04-above-345b` | kpic_20261215 | $100 | 500 | 596 |
+| `kpic-ant-fy26ocf-2027-03-31-above-11b` | kpic_20261215 | $100 | 500 | 445 |
+| `kpic-ant-fy26ocf-2027-03-31-above-13b` | kpic_20261215 | $100 | 500 | 445 |
+| `kpic-ant-fy26ocf-2027-03-31-above-5b` | kpic_20261215 | $100 | 500 | 445 |
+| `kpic-ant-fy26ocf-2027-03-31-above-7b` | kpic_20261215 | $100 | 500 | 445 |
+| `kpic-ant-fy26ocf-2027-03-31-above-9b` | kpic_20261215 | $100 | 500 | 445 |
 | `kpic-ant-fy27rev-2028-02-24-above-100b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-120b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-140b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-160b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-ant-fy27rev-2028-02-24-above-180b` | kpic_20261215 | $100 | 500 | 596 |
+| `kpic-ant-fy28rev-2029-02-22-above-225b` | kpic_20261215 | $100 | 500 | 355 |
+| `kpic-ant-fy28rev-2029-02-22-above-250b` | kpic_20261215 | $100 | 500 | 355 |
+| `kpic-ant-fy28rev-2029-02-22-above-275b` | kpic_20261215 | $100 | 500 | 355 |
+| `kpic-ant-fy28rev-2029-02-22-above-300b` | kpic_20261215 | $100 | 500 | 355 |
+| `kpic-ant-fy28rev-2029-02-22-above-325b` | kpic_20261215 | $100 | 500 | 355 |
 | `kpic-ant-q1rev-2027-05-13-above-23pt0b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-ant-q1rev-2027-05-13-above-25pt0b` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-ant-q1rev-2027-05-13-above-27pt0b` | kpic_20261215 | $100 | 500 | 596 |
