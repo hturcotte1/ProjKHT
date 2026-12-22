@@ -428428,3 +428428,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1797952849,place,aec-utr-blafre-tomnao-2026-12-22,ask,ORDER_INTENT_BUY_SHORT,0.37,250.0,1797953029,paper-686404,
 1797953149,cancel,aec-utr-blafre-tomnao-2026-12-22,bid,ORDER_INTENT_BUY_LONG,0.3,250.0,1797953299,paper-686409,
 1797953149,cancel,aec-utr-blafre-tomnao-2026-12-22,ask,ORDER_INTENT_BUY_SHORT,0.37,250.0,1797953299,paper-686410,
+1797957889,stop,,,,,,,,the run ended
