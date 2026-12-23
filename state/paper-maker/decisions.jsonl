@@ -929,3 +929,4 @@
 {"action": "screened", "by_limit": {"event": 3, "theme 'middle-east'": 4, "theme 'ukraine'": 1, "theme 'ukraine-map'": 2, "theme 'venezuela'": 2, "total": 29}, "count": 41, "ts": 1797960799.851993}
 {"action": "screened", "by_limit": {"event": 3, "theme 'middle-east'": 2, "theme 'ukraine'": 1, "theme 'ukraine-map'": 2, "theme 'venezuela'": 2, "total": 29}, "count": 39, "ts": 1797978553.1118028}
 {"action": "screened", "by_limit": {"event": 3, "theme 'middle-east'": 2, "theme 'ukraine'": 1, "theme 'ukraine-map'": 3, "theme 'venezuela'": 2, "total": 29}, "count": 40, "ts": 1797994598.5763505}
+{"action": "screened", "by_limit": {"event": 3, "theme 'middle-east'": 2, "theme 'ukraine'": 1, "theme 'ukraine-map'": 2, "theme 'venezuela'": 2, "total": 28}, "count": 38, "ts": 1798019615.7425013}

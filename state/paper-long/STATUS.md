@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-23 02:57 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-23 09:54 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $996.09 |
+| Equity (positions marked at the bid) | $997.49 |
 | Starting bankroll | $1,000.00 |
-| Change | $-3.91 (-0.39%) |
+| Change | $-2.51 (-0.25%) |
 | Cash | $475.89 |
 | In positions (cost) | $525.04 |
 | Realised profit | $+0.94 |
@@ -22,12 +22,12 @@ As of 2026-12-23 02:57 UTC. Started 2026-11-10 20:50 UTC.
 | Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.983 | $+0.04 | 37 |
 | US recession by end of 2026? | No | 20.4 | 0.979 | 0.988 | $+0.18 | 39 |
 | 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.989 | $+0.33 | 40 |
-| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.979 | $+0.61 | 40 |
+| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.978 | $+0.59 | 40 |
 | US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.960 | $+1.33 | 40 |
 | Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.972 | $+0.79 | 57 |
 | Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.980 | $+0.14 | 68 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 68 |
-| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.915 | $-0.23 | 82 |
+| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.933 | $-0.14 | 82 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.960 | $+1.01 | 99 |
 | Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.964 | $+0.29 | 99 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.932 | $-0.23 | 99 |
@@ -37,15 +37,21 @@ As of 2026-12-23 02:57 UTC. Started 2026-11-10 20:50 UTC.
 | Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.940 | $+1.12 | 99 |
 | Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.960 | $-0.20 | 99 |
 | Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.963 | $+0.49 | 99 |
-| Will the US confirm that aliens exist by March 31, 2027? | No | 20.9 | 0.959 | 0.960 | $+0.02 | 99 |
-| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.968 | $+0.49 | 99 |
+| Will the US confirm that aliens exist by March 31, 2027? | No | 20.9 | 0.959 | 0.962 | $+0.06 | 99 |
+| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.969 | $+0.51 | 99 |
 | Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.954 | $+0.97 | 99 |
-| GTA VI Online released by March 31, 2027? | No | 21.3 | 0.941 | 0.830 | $-2.35 | 99 |
-| Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.900 | $-0.22 | 99 |
-| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.976 | $+0.06 | 99 |
+| GTA VI Online released by March 31, 2027? | No | 21.3 | 0.941 | 0.860 | $-1.71 | 99 |
+| Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.920 | $+0.22 | 99 |
+| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.975 | $+0.04 | 99 |
 | Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.920 | $+0.00 | 99 |
 | Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.908 | $-0.59 | 117 |
-| Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.920 | $-0.27 | 117 |
+| Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.930 | $-0.06 | 117 |
+
+## Resting orders
+
+| Market | Side | Price | Size | Filled |
+|---|---|---:|---:|---:|
+| Will Russia capture Orikhiv by March 31, 2027? | BUY No | 0.890 | 22.5 | 0.0 |
 
 ## Settled
 
@@ -78,4 +84,4 @@ As of 2026-12-23 02:57 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-128 cycles from 2026-11-10 20:50 UTC to 2026-12-23 02:56 UTC; equity $1,000.00 → $996.09. The longest gap between two cycles was 28.8 hours.
+129 cycles from 2026-11-10 20:50 UTC to 2026-12-23 09:53 UTC; equity $1,000.00 → $997.49. The longest gap between two cycles was 28.8 hours.

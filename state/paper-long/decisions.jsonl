@@ -182,3 +182,5 @@
 {"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 2, "theme 'business'": 13, "theme 'natural-disaster'": 1, "theme 'tech'": 1, "theme 'world'": 2}, "count": 32, "ts": 1797960820.0230246}
 {"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 15, "theme 'climate-science'": 1, "theme 'tech'": 1, "theme 'world'": 2}, "count": 32, "ts": 1797978567.290261}
 {"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 2, "theme 'business'": 13, "theme 'iran'": 1, "theme 'tech'": 1, "theme 'weather'": 1, "theme 'world'": 1}, "count": 32, "ts": 1797994619.4085445}
+{"action": "screened", "by_limit": {"event": 12, "theme 'ai'": 13, "theme 'iran'": 1, "theme 'tech'": 3, "theme 'weather'": 1, "theme 'world'": 1}, "count": 31, "ts": 1798019636.093078}
+{"action": "order", "dte": 98.75351744122803, "edge": 0.022717577265273348, "filled": 0.0, "kind": "MAKER", "market_id": 5605529, "order_id": "paper-144", "p_win": 0.9327175772652734, "price": 0.89, "reason": "Will Russia capture Orikhiv by March 31, 2027? | buy 'No' at 0.910, est. 0.933, edge 2.27c, 99d", "side": "BUY", "size": 22.47, "status": "OPEN", "ts": 1798019636.093078}
