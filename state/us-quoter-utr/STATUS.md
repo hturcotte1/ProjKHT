@@ -1,4 +1,4 @@
-# Orders before games on Polymarket US (paper): 2026-12-23 17:37 UTC
+# Orders before games on Polymarket US (paper): 2026-12-23 22:40 UTC
 
 On paper: nothing is sent to the exchange.
 

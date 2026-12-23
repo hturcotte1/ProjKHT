@@ -432757,3 +432757,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1798031875,place,aec-utr-redfer-davdyl-2026-12-23,bid,ORDER_INTENT_SELL_SHORT,0.52,54.0,1798032055,paper-694939,
 1798031935,fill,aec-utr-redfer-davdyl-2026-12-23,bid,ORDER_INTENT_SELL_SHORT,0.52,54.0,,paper-694939,
 1798047475,stop,,,,,,,,the run ended
+1798065652,stop,,,,,,,,the run ended
