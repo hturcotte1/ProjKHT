@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-24 09:23 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-24 16:44 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $999.73 |
+| Equity (positions marked at the bid) | $999.62 |
 | Starting bankroll | $1,000.00 |
-| Change | $-0.27 (-0.03%) |
+| Change | $-0.38 (-0.04%) |
 | Cash | $475.89 |
 | In positions (cost) | $525.04 |
 | Realised profit | $+0.94 |
@@ -19,33 +19,33 @@ As of 2026-12-24 09:23 UTC. Started 2026-11-10 20:50 UTC.
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.983 | $+0.04 | 36 |
-| US recession by end of 2026? | No | 20.4 | 0.979 | 0.993 | $+0.28 | 38 |
-| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.983 | $+0.21 | 39 |
+| Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.983 | $+0.04 | 35 |
+| US recession by end of 2026? | No | 20.4 | 0.979 | 0.993 | $+0.28 | 37 |
+| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.985 | $+0.25 | 39 |
 | Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.978 | $+0.59 | 39 |
-| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.957 | $+1.27 | 39 |
+| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.979 | $+1.76 | 39 |
 | Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.972 | $+0.79 | 56 |
 | Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.980 | $+0.14 | 67 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 67 |
-| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.930 | $-0.15 | 81 |
-| Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.960 | $+1.01 | 98 |
-| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.964 | $+0.29 | 98 |
-| Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.933 | $-0.21 | 98 |
-| Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.940 | $-0.06 | 98 |
-| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.640 | $-5.93 | 98 |
-| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.930 | $-0.06 | 98 |
-| Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.940 | $+1.12 | 98 |
-| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.960 | $-0.20 | 98 |
-| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.963 | $+0.49 | 98 |
-| Will the US confirm that aliens exist by March 31, 2027? | No | 20.9 | 0.959 | 0.963 | $+0.08 | 98 |
-| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.969 | $+0.51 | 98 |
-| Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.957 | $+1.03 | 98 |
-| GTA VI Online released by March 31, 2027? | No | 21.3 | 0.941 | 0.850 | $-1.93 | 98 |
-| Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.920 | $+0.22 | 98 |
-| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.984 | $+0.23 | 98 |
-| Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.920 | $+0.00 | 98 |
-| Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.911 | $-0.53 | 116 |
-| Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.920 | $-0.27 | 116 |
+| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.895 | $-0.33 | 80 |
+| Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.960 | $+1.01 | 97 |
+| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.964 | $+0.29 | 97 |
+| Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.933 | $-0.21 | 97 |
+| Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.940 | $-0.06 | 97 |
+| Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.620 | $-6.37 | 97 |
+| Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.930 | $-0.06 | 97 |
+| Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.940 | $+1.12 | 97 |
+| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.960 | $-0.20 | 97 |
+| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.963 | $+0.49 | 97 |
+| Will the US confirm that aliens exist by March 31, 2027? | No | 20.9 | 0.959 | 0.963 | $+0.08 | 97 |
+| Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.969 | $+0.51 | 97 |
+| Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.957 | $+1.03 | 97 |
+| GTA VI Online released by March 31, 2027? | No | 21.3 | 0.941 | 0.840 | $-2.14 | 97 |
+| Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.920 | $+0.22 | 97 |
+| Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.984 | $+0.23 | 97 |
+| Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.910 | $-0.22 | 97 |
+| Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.910 | $-0.55 | 115 |
+| Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.940 | $+0.16 | 115 |
 
 ## Resting orders
 
@@ -84,4 +84,4 @@ As of 2026-12-24 09:23 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-133 cycles from 2026-11-10 20:50 UTC to 2026-12-24 09:23 UTC; equity $1,000.00 → $999.73. The longest gap between two cycles was 28.8 hours.
+134 cycles from 2026-11-10 20:50 UTC to 2026-12-24 16:44 UTC; equity $1,000.00 → $999.62. The longest gap between two cycles was 28.8 hours.
