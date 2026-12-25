@@ -162,3 +162,8 @@ run,slug,program,pool,target,discount,max_spread,period,question,window_start,wi
 20261224T234946Z,kpic-spcx-q1launches-2027-05-04-above-29,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q1 2027 Total Rocket Launches?,,,1810695600.0,,1798159824.9,,1798155522.0,
 20261224T234946Z,kpic-spcx-q1launches-2027-05-04-above-31,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q1 2027 Total Rocket Launches?,,,1810695600.0,,1798159824.9,,1798155522.0,
 20261224T234946Z,kpic-spcx-q1launches-2027-05-04-above-33,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q1 2027 Total Rocket Launches?,,,1810695600.0,,1798159824.9,,1798155522.0,
+20261224T234946Z,kpic-spcx-q4launches-2027-02-17-above-28,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q4 2026 Total Rocket Launches?,,,1804132800.0,,1798167025.7,,1798163129.0,
+20261224T234946Z,kpic-spcx-q4launches-2027-02-17-above-29,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q4 2026 Total Rocket Launches?,,,1804132800.0,,1798167025.7,,1798163129.0,
+20261224T234946Z,kpic-spcx-q4launches-2027-02-17-above-31,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q4 2026 Total Rocket Launches?,,,1804132800.0,,1798167025.7,,1798163130.0,
+20261224T234946Z,kpic-spcx-q4launches-2027-02-17-above-33,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q4 2026 Total Rocket Launches?,,,1804132800.0,,1798167025.7,,1798163130.0,
+20261224T234946Z,kpic-spcx-q4launches-2027-02-17-above-35,kpic_20261215,100.0,500.0,0.5,0.06,daily_event,SpaceX Q4 2026 Total Rocket Launches?,,,1804132800.0,,1798167025.7,,1798163130.0,
