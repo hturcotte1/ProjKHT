@@ -434095,3 +434095,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1798183134,cancel,aec-utr-dejes-nakakos-2026-12-25,bid,ORDER_INTENT_BUY_LONG,0.82,55.0,1798183200,paper-697549,
 1798183134,cancel,aec-utr-dejes-nakakos-2026-12-25,ask,ORDER_INTENT_BUY_SHORT,0.92,55.0,1798183200,paper-697550,
 1798192134,stop,,,,,,,,the run ended
+1798210266,stop,,,,,,,,the run ended
