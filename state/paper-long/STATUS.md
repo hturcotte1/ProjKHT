@@ -1,18 +1,18 @@
 # Account status (paper)
 
-As of 2026-12-25 16:33 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-25 21:38 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,001.30 |
+| Equity (positions marked at the bid) | $1,000.27 |
 | Starting bankroll | $1,000.00 |
-| Change | $+1.30 (+0.13%) |
-| Cash | $455.90 |
-| In positions (cost) | $545.04 |
+| Change | $+0.27 (+0.03%) |
+| Cash | $435.90 |
+| In positions (cost) | $565.04 |
 | Realised profit | $+0.94 |
 | Fees paid | $0.43 |
-| Open positions | 28 |
-| Fills | 31 |
+| Open positions | 29 |
+| Fills | 32 |
 | Settled positions | 2 |
 
 ## Open positions
@@ -21,13 +21,13 @@ As of 2026-12-25 16:33 UTC. Started 2026-11-10 20:50 UTC.
 |---|---|---:|---:|---:|---:|---:|
 | Negative GDP growth in 2026? | No | 20.4 | 0.981 | 0.983 | $+0.04 | 34 |
 | US recession by end of 2026? | No | 20.4 | 0.979 | 0.993 | $+0.28 | 36 |
-| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.989 | $+0.33 | 38 |
-| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.978 | $+0.59 | 38 |
-| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.956 | $+1.24 | 38 |
-| Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.972 | $+0.79 | 55 |
-| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.981 | $+0.16 | 66 |
-| Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 66 |
-| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.898 | $-0.31 | 79 |
+| 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.989 | $+0.33 | 37 |
+| Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.975 | $+0.53 | 37 |
+| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.963 | $+1.40 | 37 |
+| Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.972 | $+0.79 | 54 |
+| Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.981 | $+0.16 | 65 |
+| Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 65 |
+| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.895 | $-0.33 | 79 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.961 | $+1.03 | 96 |
 | Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.963 | $+0.27 | 96 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.936 | $-0.15 | 96 |
@@ -36,8 +36,9 @@ As of 2026-12-25 16:33 UTC. Started 2026-11-10 20:50 UTC.
 | Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.930 | $-0.06 | 96 |
 | Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.950 | $+1.35 | 96 |
 | Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.960 | $-0.20 | 96 |
-| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.962 | $+0.47 | 96 |
+| Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.961 | $+0.45 | 96 |
 | Will Russia capture Orikhiv by March 31, 2027? | No | 22.5 | 0.890 | 0.890 | $+0.00 | 96 |
+| Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027? | No | 22.2 | 0.900 | 0.850 | $-1.11 | 96 |
 | Will the US confirm that aliens exist by March 31, 2027? | No | 20.9 | 0.959 | 0.964 | $+0.10 | 96 |
 | Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.969 | $+0.51 | 96 |
 | Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.961 | $+1.12 | 96 |
@@ -45,14 +46,13 @@ As of 2026-12-25 16:33 UTC. Started 2026-11-10 20:50 UTC.
 | Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.920 | $+0.22 | 96 |
 | Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.984 | $+0.23 | 96 |
 | Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.910 | $-0.22 | 96 |
-| Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.920 | $-0.33 | 114 |
+| Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.921 | $-0.31 | 114 |
 | Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.940 | $+0.16 | 114 |
 
 ## Resting orders
 
 | Market | Side | Price | Size | Filled |
 |---|---|---:|---:|---:|
-| Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027? | BUY No | 0.900 | 22.2 | 0.0 |
 | Marco Rubio out as Secretary of State by February 28, 2027? | BUY No | 0.910 | 22.0 | 0.0 |
 
 ## Settled
@@ -68,7 +68,6 @@ As of 2026-12-25 16:33 UTC. Started 2026-11-10 20:50 UTC.
 
 | When | Market | Side | Price | Size | Fee |
 |---|---|---|---:|---:|---:|
-| 2026-11-26 18:01 UTC | Strait of Hormuz traffic returns to normal by January 31, 20 | BUY | 0.950 | 21.1 | 0.0000 |
 | 2026-11-26 15:50 UTC | Will the average Ornn B300 rental price in March 2027 be abo | BUY | 0.945 | 21.2 | 0.0000 |
 | 2026-11-26 22:17 UTC | Will the Iranian regime fall by March 31, 2027? | BUY | 0.940 | 21.3 | 0.0000 |
 | 2026-12-02 09:03 UTC | Will an open-source model be ranked #1 on Arena by March 31, | BUY | 0.940 | 21.3 | 0.0600 |
@@ -83,7 +82,8 @@ As of 2026-12-25 16:33 UTC. Started 2026-11-10 20:50 UTC.
 | 2026-12-21 13:32 UTC | Will "Forgotten Island" be nominated for Best Animated Featu | BUY | 0.960 | 5.0 | 0.0019 |
 | 2026-12-22 08:20 UTC | Will the US confirm that aliens exist by March 31, 2027? | BUY | 0.959 | 20.9 | 0.0000 |
 | 2026-12-24 20:59 UTC | Will Russia capture Orikhiv by March 31, 2027? | BUY | 0.890 | 22.5 | 0.0000 |
+| 2026-12-25 18:29 UTC | Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027? | BUY | 0.900 | 22.2 | 0.0000 |
 
 ## Equity history
 
-138 cycles from 2026-11-10 20:50 UTC to 2026-12-25 16:33 UTC; equity $1,000.00 → $1,001.30. The longest gap between two cycles was 28.8 hours.
+139 cycles from 2026-11-10 20:50 UTC to 2026-12-25 21:38 UTC; equity $1,000.00 → $1,000.27. The longest gap between two cycles was 28.8 hours.
