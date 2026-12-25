@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 24 December 2026, 23:46 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 25 December 2026, 04:47 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20261224T184855Z`: 298 minutes, 93,572 readings of 157 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261224T234946Z`: 298 minutes, 97,597 readings of 168 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -119,12 +119,23 @@
 | `kpic-nvda-q4gm-2027-02-24-71pt75-72pt25pct` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-nvda-q4gm-2027-02-24-gte72pt25pct` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-nvda-q4gm-2027-02-24-lt70pt75pct` | kpic_20261215 | $100 | 500 | 596 |
+| `kpic-spcx-q1launches-2027-05-04-above-23` | kpic_20261215 | $100 | 500 | 475 |
+| `kpic-spcx-q1launches-2027-05-04-above-25` | kpic_20261215 | $100 | 500 | 475 |
+| `kpic-spcx-q1launches-2027-05-04-above-27` | kpic_20261215 | $100 | 500 | 475 |
+| `kpic-spcx-q1launches-2027-05-04-above-29` | kpic_20261215 | $100 | 500 | 475 |
+| `kpic-spcx-q1launches-2027-05-04-above-31` | kpic_20261215 | $100 | 500 | 475 |
+| `kpic-spcx-q1launches-2027-05-04-above-33` | kpic_20261215 | $100 | 500 | 475 |
 | `kpic-spcx-q4compute-2027-02-17-above-2pt45gw` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-spcx-q4compute-2027-02-17-above-2pt55gw` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-spcx-q4compute-2027-02-17-above-2pt65gw` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-spcx-q4compute-2027-02-17-above-2pt75gw` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-spcx-q4compute-2027-02-17-above-2pt85gw` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-spcx-q4compute-2027-02-17-above-2pt95gw` | kpic_20261215 | $100 | 500 | 596 |
+| `kpic-spcx-q4launches-2027-02-17-above-28` | kpic_20261215 | $100 | 500 | 235 |
+| `kpic-spcx-q4launches-2027-02-17-above-29` | kpic_20261215 | $100 | 500 | 235 |
+| `kpic-spcx-q4launches-2027-02-17-above-31` | kpic_20261215 | $100 | 500 | 235 |
+| `kpic-spcx-q4launches-2027-02-17-above-33` | kpic_20261215 | $100 | 500 | 235 |
+| `kpic-spcx-q4launches-2027-02-17-above-35` | kpic_20261215 | $100 | 500 | 235 |
 | `kpic-spcx-q4launches-2027-02-17-above-37` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-spcx-q4launches-2027-02-17-above-39` | kpic_20261215 | $100 | 500 | 596 |
 | `kpic-spcx-q4launches-2027-02-17-above-41` | kpic_20261215 | $100 | 500 | 596 |
