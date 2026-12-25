@@ -1,9 +1,9 @@
-# Orders before games on Polymarket US (paper): 2026-12-25 04:47 UTC
+# Orders before games on Polymarket US (paper): 2026-12-25 09:48 UTC
 
 On paper: nothing is sent to the exchange.
 
-- reward accrued by the published formula: $4,702.92; counting only a market and date that reached $1: $4,250.32
-- games with a position: 6; at risk in them: $663.66
+- reward accrued by the published formula: $4,703.14; counting only a market and date that reached $1: $4,250.32
+- games with a position: 7; at risk in them: $772.05
 - markets left alone because their reward is now tied to the account's own trading: 0
 - settled so far: $-3,431.70
 
