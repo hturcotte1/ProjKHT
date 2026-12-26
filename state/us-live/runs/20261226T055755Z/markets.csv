@@ -1,0 +1,5 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20261226T055755Z,aec-utr-dejes-nakrik-2026-12-26,utr-dejes-nakrik-2026-12-26,Jesse de Jager vs. Riku Nakamoto,1798264675.6,1798251000.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261226T055755Z,aec-utr-kawyut-kikyut-2026-12-26,utr-kawyut-kikyut-2026-12-26,Yuta Kawahashi vs. Yuta Kikuchi,1798264675.6,1798251300.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261226T055755Z,aec-utr-tamkur-sasmai-2026-12-26,utr-tamkur-sasmai-2026-12-26,Kurumi Tamura vs. Mai Sasaki,1798264675.6,1798249800.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261226T055755Z,aec-utr-tanren-namjun-2026-12-26,utr-tanren-namjun-2026-12-26,Rena Tanaka vs. Junri Namigata,1798264675.6,1798249500.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
