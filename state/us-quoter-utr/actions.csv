@@ -436156,3 +436156,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1798252241,cancel,aec-utr-shikos-waktai-2026-12-26,ask,ORDER_INTENT_BUY_SHORT,0.69,233.0,1798252391,paper-701682,
 1798264481,stop,,,,,,,,the run ended
 1798282555,stop,,,,,,,,the run ended
+1798300704,stop,,,,,,,,the run ended
