@@ -436157,3 +436157,15 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1798264481,stop,,,,,,,,the run ended
 1798282555,stop,,,,,,,,the run ended
 1798300704,stop,,,,,,,,the run ended
+1798317175,place,aec-utr-nisser-uedram-2026-12-26,bid,ORDER_INTENT_BUY_LONG,0.63,250.0,1798317355,paper-701683,
+1798317175,place,aec-utr-nisser-uedram-2026-12-26,ask,ORDER_INTENT_BUY_SHORT,0.73,250.0,1798317355,paper-701684,
+1798317265,fill,aec-utr-nisser-uedram-2026-12-26,bid,ORDER_INTENT_BUY_LONG,0.63,15.16,,paper-701683,
+1798317265,cancel,aec-utr-nisser-uedram-2026-12-26,bid,ORDER_INTENT_BUY_LONG,0.63,234.84,1798317355,paper-701683,
+1798317265,cancel,aec-utr-nisser-uedram-2026-12-26,ask,ORDER_INTENT_BUY_SHORT,0.73,250.0,1798317355,paper-701684,
+1798317955,place,aec-utr-nisser-uedram-2026-12-26,ask,ORDER_INTENT_SELL_LONG,0.73,15.0,1798318135,paper-701685,
+1798317955,place,aec-utr-nisser-uedram-2026-12-26,bid,ORDER_INTENT_BUY_LONG,0.63,234.0,1798318135,paper-701686,
+1798317955,place,aec-utr-nisser-uedram-2026-12-26,ask,ORDER_INTENT_BUY_SHORT,0.73,235.0,1798318135,paper-701687,
+1798318135,cancel,aec-utr-nisser-uedram-2026-12-26,ask,ORDER_INTENT_SELL_LONG,0.73,15.0,1798318225,paper-701688,
+1798318135,cancel,aec-utr-nisser-uedram-2026-12-26,bid,ORDER_INTENT_BUY_LONG,0.63,234.0,1798318225,paper-701689,
+1798318135,cancel,aec-utr-nisser-uedram-2026-12-26,ask,ORDER_INTENT_BUY_SHORT,0.73,235.0,1798318225,paper-701690,
+1798318825,stop,,,,,,,,the run ended
