@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-25 21:38 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-26 01:48 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,000.27 |
+| Equity (positions marked at the bid) | $1,000.23 |
 | Starting bankroll | $1,000.00 |
-| Change | $+0.27 (+0.03%) |
+| Change | $+0.23 (+0.02%) |
 | Cash | $435.90 |
 | In positions (cost) | $565.04 |
 | Realised profit | $+0.94 |
@@ -23,19 +23,19 @@ As of 2026-12-25 21:38 UTC. Started 2026-11-10 20:50 UTC.
 | US recession by end of 2026? | No | 20.4 | 0.979 | 0.993 | $+0.28 | 36 |
 | 9.0 or above earthquake before 2027? | No | 20.6 | 0.973 | 0.989 | $+0.33 | 37 |
 | Strait of Hormuz traffic returns to normal by January 31, 2027? | No | 21.1 | 0.950 | 0.975 | $+0.53 | 37 |
-| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.963 | $+1.40 | 37 |
+| US imports Russian diesel by January 31? | No | 22.2 | 0.900 | 0.966 | $+1.47 | 37 |
 | Will Dua Lipa appear at the 2027 Big Game halftime show? | No | 21.4 | 0.935 | 0.972 | $+0.79 | 54 |
 | Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.981 | $+0.16 | 65 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.960 | $-0.19 | 65 |
-| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.895 | $-0.33 | 79 |
+| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.890 | $-0.35 | 79 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.961 | $+1.03 | 96 |
-| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.963 | $+0.27 | 96 |
+| Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.964 | $+0.29 | 96 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.936 | $-0.15 | 96 |
 | Will an open-source model be ranked #1 on Arena by March 31, 2027? | No | 21.3 | 0.943 | 0.940 | $-0.06 | 96 |
 | Will Alice Huang be federally charged by March 31, 2027? | No | 22.0 | 0.910 | 0.610 | $-6.59 | 96 |
 | Ilhan Omar denaturalization case filed by March 31, 2027? | No | 21.5 | 0.933 | 0.930 | $-0.06 | 96 |
 | Will Crude Oil reach a new all-time high by March 31, 2027? | No | 22.5 | 0.890 | 0.950 | $+1.35 | 96 |
-| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.960 | $-0.20 | 96 |
+| Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.955 | $-0.30 | 96 |
 | Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.961 | $+0.45 | 96 |
 | Will Russia capture Orikhiv by March 31, 2027? | No | 22.5 | 0.890 | 0.890 | $+0.00 | 96 |
 | Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027? | No | 22.2 | 0.900 | 0.850 | $-1.11 | 96 |
@@ -86,4 +86,4 @@ As of 2026-12-25 21:38 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-139 cycles from 2026-11-10 20:50 UTC to 2026-12-25 21:38 UTC; equity $1,000.00 → $1,000.27. The longest gap between two cycles was 28.8 hours.
+140 cycles from 2026-11-10 20:50 UTC to 2026-12-26 01:48 UTC; equity $1,000.00 → $1,000.23. The longest gap between two cycles was 28.8 hours.
