@@ -202,3 +202,5 @@
 {"action": "screened", "by_limit": {"event": 11, "theme 'ai'": 24, "theme 'economy'": 1, "theme 'tech'": 1, "theme 'world'": 2}, "count": 39, "ts": 1798312788.6633246}
 {"action": "screened", "by_limit": {"event": 10, "theme 'business'": 19, "theme 'economy'": 1, "theme 'nvidia'": 1, "theme 'tech'": 4, "theme 'world'": 3}, "count": 38, "ts": 1798325796.1153188}
 {"action": "screened", "by_limit": {"event": 10, "theme 'economy'": 1, "theme 'tech'": 23, "theme 'trump'": 1, "theme 'world'": 3}, "count": 38, "ts": 1798338845.8949137}
+{"action": "screened", "by_limit": {"event": 12, "theme 'ai'": 2, "theme 'economy'": 1, "theme 'nvidia'": 19, "theme 'tech'": 2, "theme 'trump'": 2, "theme 'world'": 2}, "count": 40, "ts": 1798363720.6693027}
+{"action": "order", "dte": 94.77105706825576, "edge": 0.022717577265273348, "filled": 0.0, "kind": "MAKER", "market_id": 5234654, "order_id": "paper-161", "p_win": 0.9327175772652734, "price": 0.89, "reason": "Will Russia capture all of Kostyantynivka by March 31, 2027? | buy 'No' at 0.910, est. 0.933, edge 2.27c, 95d", "side": "BUY", "size": 22.47, "status": "OPEN", "ts": 1798363720.6693027}
