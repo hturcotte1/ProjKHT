@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-26 22:56 UTC. Started 2026-11-10 19:18 UTC.
+As of 2026-12-27 02:34 UTC. Started 2026-11-10 19:18 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,005.35 |
+| Equity (positions marked at the bid) | $1,004.59 |
 | Starting bankroll | $1,000.00 |
-| Change | $+5.35 (+0.53%) |
+| Change | $+4.59 (+0.46%) |
 | Cash | $194.96 |
 | In positions (cost) | $792.80 |
 | Realised profit | $-12.24 |
@@ -30,13 +30,13 @@ As of 2026-12-26 22:56 UTC. Started 2026-11-10 19:18 UTC.
 | Will Greece recognize Palestine before 2027? | No | 20.8 | 0.964 | 0.966 | $+0.03 | 5 |
 | U.S. evacuates Beirut Embassy by December 31? | No | 20.8 | 0.963 | 0.970 | $+0.15 | 5 |
 | Fetterman out by December 31, 2026? | No | 20.9 | 0.960 | 0.996 | $+0.76 | 5 |
-| Will Ricardo Ruiz Velasco be arrested in 2026? | No | 20.7 | 0.964 | 0.963 | $-0.02 | 5 |
+| Will Ricardo Ruiz Velasco be arrested in 2026? | No | 20.7 | 0.964 | 0.962 | $-0.04 | 5 |
 | Greece x Turkey military engagement by December 31? | No | 20.8 | 0.960 | 0.982 | $+0.46 | 5 |
 | Fetterman leaves the Democrats by December 31, 2026? | No | 20.7 | 0.969 | 0.997 | $+0.57 | 5 |
 | U.S. agrees to give Ukraine security guarantee by December 31, 2026? | No | 21.0 | 0.951 | 0.971 | $+0.42 | 5 |
-| Will Tom Homan be arrested before 2027? | No | 20.6 | 0.971 | 0.990 | $+0.39 | 5 |
+| Will Tom Homan be arrested before 2027? | No | 20.6 | 0.971 | 0.987 | $+0.33 | 5 |
 | Lecornu  out as French PM by December 31, 2026? | No | 20.9 | 0.956 | 0.992 | $+0.74 | 5 |
-| Greenland snap election called by December 31? | No | 21.0 | 0.954 | 0.989 | $+0.74 | 5 |
+| Greenland snap election called by December 31? | No | 21.0 | 0.954 | 0.988 | $+0.72 | 5 |
 | Will Russia capture Borova by December 31, 2026? | No | 20.5 | 0.976 | 0.995 | $+0.39 | 5 |
 | U.S. recognizes Russian sovereignty over Crimea by December 31, 2026? | No | 20.6 | 0.969 | 0.984 | $+0.31 | 5 |
 | Will Tucker Carlson announce a presidential run before 2027? | No | 21.0 | 0.954 | 0.992 | $+0.80 | 5 |
@@ -44,8 +44,8 @@ As of 2026-12-26 22:56 UTC. Started 2026-11-10 19:18 UTC.
 | Will Russia capture Serhiivka by December 31? | No | 20.7 | 0.964 | 0.990 | $+0.54 | 5 |
 | Ukraine peace referendum scheduled by December 31? | No | 12.5 | 0.960 | 0.974 | $+0.18 | 5 |
 | Will the US federal government take a stake in Anduril Industries, Inc | No | 20.8 | 0.962 | 0.969 | $+0.16 | 5 |
-| Will Trump pardon Himself before 2027? | No | 20.9 | 0.961 | 0.998 | $+0.78 | 5 |
-| Will Trump visit Greenland by December 31? | No | 20.6 | 0.971 | 0.965 | $-0.13 | 5 |
+| Will Trump pardon Himself before 2027? | No | 20.9 | 0.961 | 0.993 | $+0.68 | 5 |
+| Will Trump visit Greenland by December 31? | No | 20.6 | 0.971 | 0.966 | $-0.11 | 5 |
 | Will Gavin Newsom announce a Presidential run by December 31, 2026? | No | 15.5 | 0.953 | 0.994 | $+0.63 | 5 |
 | Will Lee Zeldin leave the Trump administration before 2027? | No | 20.9 | 0.955 | 0.987 | $+0.66 | 5 |
 | U.S. agrees to a new trade deal with "Indonesia" before 2027? | No | 20.6 | 0.970 | 0.992 | $+0.45 | 5 |
@@ -54,9 +54,9 @@ As of 2026-12-26 22:56 UTC. Started 2026-11-10 19:18 UTC.
 | Joseph Aoun out as President of Lebanon by December 31? | No | 20.6 | 0.971 | 0.988 | $+0.35 | 5 |
 | Meloni out as Prime Minister of Italy by December 31? | No | 20.6 | 0.972 | 0.990 | $+0.37 | 5 |
 | Will the OpenAI spy be accused of working for Russia by December 31? | No | 20.7 | 0.967 | 0.975 | $+0.16 | 5 |
-| Ukraine peace referendum passed by December 31, 2026? | No | 20.6 | 0.973 | 0.994 | $+0.43 | 5 |
+| Ukraine peace referendum passed by December 31, 2026? | No | 20.6 | 0.973 | 0.993 | $+0.41 | 5 |
 | Will NATO countries clash with each other before 2027? | No | 20.5 | 0.977 | 0.981 | $+0.08 | 5 |
-| Will Russia enter Kherson by December 31, 2026? | No | 20.5 | 0.976 | 0.995 | $+0.39 | 5 |
+| Will Russia enter Kherson by December 31, 2026? | No | 20.5 | 0.976 | 0.968 | $-0.16 | 5 |
 | Aryeh Deri out as Shas Leader by December 31? | No | 20.8 | 0.960 | 0.981 | $+0.44 | 5 |
 | Will Daylight Savings Time become permanent in the US in 2026? | No | 20.8 | 0.962 | 0.992 | $+0.63 | 5 |
 | Will Donald Trump visit Israel in 2026? | No | 20.8 | 0.962 | 0.989 | $+0.57 | 6 |
@@ -101,4 +101,4 @@ As of 2026-12-26 22:56 UTC. Started 2026-11-10 19:18 UTC.
 
 ## Equity history
 
-145 cycles from 2026-11-10 19:18 UTC to 2026-12-26 22:56 UTC; equity $997.69 → $1,005.35. The longest gap between two cycles was 28.8 hours.
+146 cycles from 2026-11-10 19:18 UTC to 2026-12-27 02:33 UTC; equity $997.69 → $1,004.59. The longest gap between two cycles was 28.8 hours.

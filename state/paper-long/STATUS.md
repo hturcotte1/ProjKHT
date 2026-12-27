@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-26 22:56 UTC. Started 2026-11-10 20:50 UTC.
+As of 2026-12-27 02:34 UTC. Started 2026-11-10 20:50 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $994.43 |
+| Equity (positions marked at the bid) | $993.75 |
 | Starting bankroll | $1,000.00 |
-| Change | $-5.57 (-0.56%) |
+| Change | $-6.25 (-0.63%) |
 | Cash | $415.91 |
 | In positions (cost) | $585.03 |
 | Realised profit | $+0.94 |
@@ -28,7 +28,7 @@ As of 2026-12-26 22:56 UTC. Started 2026-11-10 20:50 UTC.
 | Major meteor strike (10kt+) in 2026? | No | 20.6 | 0.973 | 0.981 | $+0.16 | 64 |
 | Marco Rubio out as Secretary of State by February 28, 2027? | No | 22.0 | 0.910 | 0.870 | $-0.88 | 64 |
 | Natural Disaster in 2026? | No | 20.6 | 0.969 | 0.961 | $-0.17 | 64 |
-| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.891 | $-0.35 | 78 |
+| Will "Forgotten Island" be nominated for Best Animated Feature Film at | No | 5.0 | 0.960 | 0.852 | $-0.54 | 78 |
 | Will Jensen Huang join SpaceX by March 31, 2027? | No | 22.0 | 0.914 | 0.961 | $+1.03 | 95 |
 | Putin out as President of Russia by March 31, 2027? | No | 21.1 | 0.950 | 0.964 | $+0.29 | 95 |
 | Friedrich Merz out as Chancellor of Germany before March 31, 2027? | No | 21.2 | 0.943 | 0.938 | $-0.11 | 95 |
@@ -39,14 +39,14 @@ As of 2026-12-26 22:56 UTC. Started 2026-11-10 20:50 UTC.
 | Major volcano eruption (VEI ≥6) in 2026? | No | 20.7 | 0.970 | 0.956 | $-0.28 | 95 |
 | Will the Iranian regime fall by March 31, 2027? | No | 21.3 | 0.940 | 0.963 | $+0.49 | 95 |
 | Will Russia capture Orikhiv by March 31, 2027? | No | 22.5 | 0.890 | 0.810 | $-1.80 | 95 |
-| Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027? | No | 22.2 | 0.900 | 0.730 | $-3.78 | 95 |
-| Will the US confirm that aliens exist by March 31, 2027? | No | 20.9 | 0.959 | 0.965 | $+0.13 | 95 |
+| Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027? | No | 22.2 | 0.900 | 0.700 | $-4.44 | 95 |
+| Will the US confirm that aliens exist by March 31, 2027? | No | 20.9 | 0.959 | 0.964 | $+0.10 | 95 |
 | Will the average Ornn B300 rental price in March 2027 be above $21.00? | No | 21.2 | 0.945 | 0.969 | $+0.51 | 95 |
-| Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.962 | $+1.14 | 95 |
+| Trump impeached and removed by March 31, 2027? | No | 22.0 | 0.910 | 0.961 | $+1.12 | 95 |
 | GTA VI Online released by March 31, 2027? | No | 21.3 | 0.941 | 0.910 | $-0.65 | 95 |
 | Gadi Eisenkot announced resignation or removal by March 31, 2027? | No | 22.0 | 0.910 | 0.910 | $+0.00 | 95 |
 | Will Russia capture Sumy by March 31, 2027? | No | 20.5 | 0.973 | 0.986 | $+0.27 | 95 |
-| Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.910 | $-0.22 | 95 |
+| Iran leadership change by March 31, 2027? | No | 21.7 | 0.920 | 0.920 | $+0.00 | 95 |
 | Will Jordan Bardella be on the ballot for the 2027 French presidential | No | 21.4 | 0.936 | 0.921 | $-0.31 | 113 |
 | Will Jordan Bardella advance to the second round of the next French pr | No | 21.5 | 0.933 | 0.920 | $-0.27 | 113 |
 
@@ -81,4 +81,4 @@ As of 2026-12-26 22:56 UTC. Started 2026-11-10 20:50 UTC.
 
 ## Equity history
 
-144 cycles from 2026-11-10 20:50 UTC to 2026-12-26 22:56 UTC; equity $1,000.00 → $994.43. The longest gap between two cycles was 28.8 hours.
+145 cycles from 2026-11-10 20:50 UTC to 2026-12-27 02:34 UTC; equity $1,000.00 → $993.75. The longest gap between two cycles was 28.8 hours.
