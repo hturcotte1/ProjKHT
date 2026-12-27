@@ -436807,3 +436807,4 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1798341552,cancel,aec-utr-kurkei-takhik-2026-12-27,bid,ORDER_INTENT_SELL_SHORT,0.37,173.0,1798341600,paper-702993,
 1798341552,cancel,aec-utr-kurkei-takhik-2026-12-27,bid,ORDER_INTENT_BUY_LONG,0.37,18.0,1798341600,paper-702994,
 1798341552,cancel,aec-utr-kurkei-takhik-2026-12-27,ask,ORDER_INTENT_BUY_SHORT,0.43,18.0,1798341600,paper-702995,
+1798355022,stop,,,,,,,,the run ended
