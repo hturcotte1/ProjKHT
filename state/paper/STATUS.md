@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-27 09:28 UTC. Started 2026-11-10 07:37 UTC.
+As of 2026-12-27 16:39 UTC. Started 2026-11-10 07:37 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,008.19 |
+| Equity (positions marked at the bid) | $1,007.67 |
 | Starting bankroll | $1,000.00 |
-| Change | $+8.19 (+0.82%) |
+| Change | $+7.67 (+0.77%) |
 | Cash | $225.21 |
 | In positions (cost) | $781.23 |
 | Realised profit | $+6.44 |
@@ -20,9 +20,9 @@ As of 2026-12-27 09:28 UTC. Started 2026-11-10 07:37 UTC.
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
 | UAE x Saudi Arabia sever diplomatic relations in 2026? | No | 20.6 | 0.969 | 0.966 | $-0.06 | 4 |
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.989 | $+0.60 | 5 |
-| Will Mohammad Bagher Ghalibaf attend a US x Iran diplomatic meeting by | No | 20.8 | 0.960 | 0.985 | $+0.52 | 5 |
-| China x Japan military clash before 2027? | No | 18.5 | 0.978 | 0.994 | $+0.30 | 5 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.990 | $+0.62 | 4 |
+| Will Mohammad Bagher Ghalibaf attend a US x Iran diplomatic meeting by | No | 20.8 | 0.960 | 0.984 | $+0.50 | 4 |
+| China x Japan military clash before 2027? | No | 18.5 | 0.978 | 0.995 | $+0.32 | 5 |
 | US recognizes Russian sovereignty over Ukraine by December 31, 2026? | No | 20.8 | 0.961 | 0.968 | $+0.15 | 5 |
 | Will Missouri enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.972 | 0.997 | $+0.51 | 5 |
 | Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.998 | $+0.75 | 5 |
@@ -34,31 +34,31 @@ As of 2026-12-27 09:28 UTC. Started 2026-11-10 07:37 UTC.
 | Will Russia enter Kramatorsk by December 31, 2026? | No | 20.8 | 0.960 | 0.987 | $+0.56 | 5 |
 | NATO article 5 before 2027? | No | 20.6 | 0.973 | 0.997 | $+0.49 | 5 |
 | Will Russia capture Sloviansk by December 31? | No | 0.5 | 0.965 | 0.977 | $+0.01 | 5 |
-| Trump out as President before 2027? | No | 20.5 | 0.977 | 0.998 | $+0.43 | 5 |
-| Marco Rubio out as Secretary of State by December 31, 2026? | No | 11.5 | 0.953 | 0.991 | $+0.43 | 5 |
-| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.969 | $+0.19 | 5 |
+| Trump out as President before 2027? | No | 20.5 | 0.977 | 0.997 | $+0.41 | 5 |
+| Marco Rubio out as Secretary of State by December 31, 2026? | No | 11.5 | 0.953 | 0.992 | $+0.44 | 5 |
+| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.971 | $+0.23 | 5 |
 | Delcy Rodríguez out as leader of Venezuela by December 31, 2026? | No | 20.8 | 0.964 | 0.995 | $+0.63 | 5 |
 | Andrew Tate released from custody by December 31, 2026? | No | 20.6 | 0.971 | 0.996 | $+0.51 | 5 |
 | Will Trump recognize Somaliland before 2027? | No | 20.9 | 0.957 | 0.992 | $+0.73 | 5 |
 | Will the U.S. invade Cuba in 2026? | No | 20.5 | 0.977 | 0.943 | $-0.70 | 5 |
 | China x Taiwan military clash before 2027? | No | 6.6 | 0.968 | 0.997 | $+0.19 | 5 |
-| Will Russia capture Lyman by December 31, 2026? | No | 20.8 | 0.963 | 0.973 | $+0.21 | 5 |
-| China x Philippines military clash before 2027? | No | 20.9 | 0.956 | 0.985 | $+0.61 | 5 |
-| JD Vance out as VP by December 31? | No | 20.5 | 0.977 | 0.996 | $+0.39 | 5 |
-| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.8 | 0.961 | 0.243 | $-14.94 | 5 |
+| Will Russia capture Lyman by December 31, 2026? | No | 20.8 | 0.963 | 0.977 | $+0.29 | 5 |
+| China x Philippines military clash before 2027? | No | 20.9 | 0.956 | 0.986 | $+0.63 | 5 |
+| JD Vance out as VP by December 31? | No | 20.5 | 0.977 | 0.993 | $+0.33 | 5 |
+| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.8 | 0.961 | 0.212 | $-15.59 | 5 |
 | Will Lebanon recognize Israel by December 31? | No | 20.8 | 0.960 | 0.990 | $+0.62 | 5 |
 | Will Syria join the Abraham Accords before 2027? | No | 20.8 | 0.961 | 0.986 | $+0.52 | 5 |
 | Will Samuel Alito announce his retirement by December 31, 2026? | No | 20.7 | 0.965 | 0.998 | $+0.68 | 5 |
-| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 16.2 | 0.960 | 0.947 | $-0.21 | 5 |
-| Milei out as President of Argentina before 2027? | No | 20.5 | 0.975 | 0.991 | $+0.33 | 5 |
-| Cuban regime falls in 2026? | No | 20.5 | 0.974 | 0.979 | $+0.10 | 5 |
+| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 16.2 | 0.960 | 0.944 | $-0.26 | 5 |
+| Milei out as President of Argentina before 2027? | No | 20.5 | 0.975 | 0.990 | $+0.31 | 5 |
+| Cuban regime falls in 2026? | No | 20.5 | 0.974 | 0.984 | $+0.21 | 5 |
 | Will Russia capture Orikhiv by December 31, 2026? | No | 20.9 | 0.955 | 0.981 | $+0.54 | 5 |
 | US x Russia military clash by December 31, 2026? | No | 20.5 | 0.974 | 0.996 | $+0.45 | 5 |
-| Will Iran withdraw from the NPT before 2027? | No | 20.9 | 0.958 | 0.986 | $+0.58 | 5 |
+| Will Iran withdraw from the NPT before 2027? | No | 20.9 | 0.958 | 0.991 | $+0.69 | 5 |
 | U.S. agrees to a new trade deal with "Pakistan" before 2027? | No | 20.6 | 0.971 | 0.993 | $+0.45 | 5 |
 | Will Austria recognize Palestine before 2027? | No | 20.8 | 0.962 | 0.975 | $+0.26 | 5 |
-| Cilia Flores released from custody by December 31, 2026? | No | 20.7 | 0.965 | 0.993 | $+0.58 | 5 |
-| Alexandre de Moraes out as Brazil Supreme Court Justice? | No | 20.9 | 0.960 | 0.995 | $+0.74 | 5 |
+| Cilia Flores released from custody by December 31, 2026? | No | 20.7 | 0.965 | 0.995 | $+0.62 | 5 |
+| Alexandre de Moraes out as Brazil Supreme Court Justice? | No | 20.9 | 0.960 | 0.988 | $+0.59 | 5 |
 | Will Louisiana enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.973 | 0.991 | $+0.37 | 5 |
 | Will India strike Pakistan by December 31, 2026? | No | 20.6 | 0.969 | 0.995 | $+0.54 | 5 |
 | Iran-Oman Hormuz Agreement by December 31? | No | 20.9 | 0.957 | 0.981 | $+0.50 | 5 |
@@ -103,4 +103,4 @@ As of 2026-12-27 09:28 UTC. Started 2026-11-10 07:37 UTC.
 
 ## Equity history
 
-152 cycles from 2026-11-10 07:37 UTC to 2026-12-27 09:28 UTC; equity $999.24 → $1,008.19. The longest gap between two cycles was 28.8 hours.
+153 cycles from 2026-11-10 07:37 UTC to 2026-12-27 16:39 UTC; equity $999.24 → $1,007.67. The longest gap between two cycles was 28.8 hours.
