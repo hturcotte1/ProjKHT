@@ -1,0 +1,4 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20261228T031412Z,aec-utr-gaacor-evatom-2026-12-27,utr-gaacor-evatom-2026-12-27,Corey Gaal vs. Tom Evans,1798427653.0,1798418400.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261228T031412Z,aec-utr-adazac-nawmin-2026-12-27,utr-adazac-nawmin-2026-12-27,Zachary Adam-Gedge vs. Mineth Nawarathna,1798427653.0,1798427400.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
+20261228T031412Z,aec-utr-kosdor-arcadr-2026-12-27,utr-kosdor-arcadr-2026-12-27,Dorian Kos vs. Adrian Arcon,1798427653.0,1798424400.0,utr_moneyline_day_of_20261205,6.0,250.0,0.35,0.07,utr_moneyline_live_20261205,30.0,500.0,0.3,0.06
