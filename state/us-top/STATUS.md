@@ -1,20 +1,14 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 28 December 2026, 23:19 UTC. It lists what was read. The rule of test G1 (`docs/13_round_six.md`) is applied by `scripts/us_top_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 29 December 2026, 04:21 UTC. It lists what was read. The rule of test G1 (`docs/13_round_six.md`) is applied by `scripts/us_top_score.py`, not here.*
 
-- Run `20261228T182205Z`: 298 minutes, 3,274 readings of 12 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20261228T232406Z`: 298 minutes, 3,576 readings of 6 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
-| `cpagsp-silver-updown-1d-2026-12-27-2315z` | metals_silver_updown_1d_20261110 | $750 | 3,000 | 441 |
-| `cpagsp-silver-updown-1d-2026-12-28-2315z` | metals_silver_updown_1d_20261110 | $750 | 3,000 | 3 |
-| `cpausp-gold-updown-1d-2026-12-27-2315z` | metals_gold_updown_1d_20261110 | $1,000 | 5,000 | 442 |
-| `cpausp-gold-updown-1d-2026-12-28-2315z` | metals_gold_updown_1d_20261110 | $1,000 | 5,000 | 3 |
-| `cpc-btc-updown-1d-2026-12-27-2200z` | crypto_btc_updown_1d_20261110 | $400 | 10,000 | 441 |
-| `cpc-btc-updown-1d-2026-12-28-2200z` | crypto_btc_updown_1d_20261110 | $400 | 10,000 | 152 |
-| `cpceth-eth-updown-1d-2026-12-27-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 442 |
-| `cpceth-eth-updown-1d-2026-12-28-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 158 |
-| `cpcsol-sol-updown-1d-2026-12-27-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 441 |
-| `cpcsol-sol-updown-1d-2026-12-28-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 155 |
-| `cpcxrp-xrp-updown-1d-2026-12-27-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 441 |
-| `cpcxrp-xrp-updown-1d-2026-12-28-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 155 |
+| `cpagsp-silver-updown-1d-2026-12-28-2315z` | metals_silver_updown_1d_20261110 | $750 | 3,000 | 596 |
+| `cpausp-gold-updown-1d-2026-12-28-2315z` | metals_gold_updown_1d_20261110 | $1,000 | 5,000 | 596 |
+| `cpc-btc-updown-1d-2026-12-28-2200z` | crypto_btc_updown_1d_20261110 | $400 | 10,000 | 596 |
+| `cpceth-eth-updown-1d-2026-12-28-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 596 |
+| `cpcsol-sol-updown-1d-2026-12-28-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 596 |
+| `cpcxrp-xrp-updown-1d-2026-12-28-2200z` | crypto_alt_updown_1d_20261110 | $150 | 2,000 | 596 |
