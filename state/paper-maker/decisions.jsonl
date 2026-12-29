@@ -974,3 +974,4 @@
 {"action": "blocked", "market_id": 7277653, "reason": "Will the average Ornn B300 rental price in January 2027 be a | buy 'No' at 0.910, est. 0.916, edge 0.65c, 34d", "ts": 1798484360.6881542, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7277901, "reason": "Will the average Ornn B200 rental price in January 2027 be a | buy 'No' at 0.977, est. 0.984, edge 0.66c, 34d", "ts": 1798484360.6881542, "why": "total exposure cap"}
 {"action": "screened", "by_limit": {"event": 2, "theme 'middle-east'": 1, "theme 'ukraine'": 1, "theme 'ukraine-map'": 2, "theme 'venezuela'": 1, "total": 19}, "count": 26, "ts": 1798511050.1185374}
+{"action": "screened", "by_limit": {"event": 1, "total": 15}, "count": 16, "ts": 1798538084.2018356}
