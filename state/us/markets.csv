@@ -16754,3 +16754,11 @@ windcli-wind-daily-kmdw-2027-01-01-15to19,4026521,climate,WEATHER,futures,470544
 windcli-wind-daily-kmdw-2027-01-01-20to24,4026520,climate,WEATHER,futures,470544,Peak wind in Chicago on Jan 1?,20 to 24 mph,Peak wind in Chicago on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798675628
 windcli-wind-daily-ksea-2027-01-01-10to14,4026544,climate,WEATHER,futures,470557,Peak wind in Seattle on Jan 1?,10 to 14 mph,Peak wind in Seattle on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798675628
 windcli-wind-daily-ksea-2027-01-01-20to24,4026545,climate,WEATHER,futures,470557,Peak wind in Seattle on Jan 1?,20 to 24 mph,Peak wind in Seattle on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798675628
+cpagsp-silver-updown-1h-2026-12-31-0600z,4021662,finance,COMMODITY,,469387,Silver Up or Down Hourly,Silver Up or Down Hourly,Silver Up or Down Hourly,2026-12-31T07:30:00Z,0.01,0.11,1798697471
+cpausp-gold-updown-1h-2026-12-31-0600z,4021681,finance,COMMODITY,,469396,Gold Up or Down Hourly,Gold Up or Down Hourly,Gold Up or Down Hourly,2026-12-31T07:30:00Z,0.01,0.11,1798697471
+cpngf-natgas-updown-1h-2026-12-31-0600z,4021753,finance,COMMODITY,,469400,Natural Gas Up or Down Hourly,Natural Gas Up or Down Hourly,Natural Gas Up or Down Hourly,2026-12-31T07:30:00Z,0.01,0.11,1798697471
+cpwtif-wti-updown-1h-2026-12-31-0600z,4021759,finance,COMMODITY,,469401,WTI Crude Up or Down Hourly,WTI Crude Up or Down Hourly,WTI Crude Up or Down Hourly,2026-12-31T07:30:00Z,0.01,0.11,1798697471
+windcli-wind-daily-klga-2026-12-31-gte35,3986532,climate,WEATHER,futures,464662,Peak wind in New York on Dec 31?,35 mph or above,Peak wind in New York on Dec 31?,2027-01-15T19:00:00Z,0.01,0.11,1798697471
+windcli-wind-daily-kmdw-2026-12-31-lte14,3986537,climate,WEATHER,futures,464670,Peak wind in Chicago on Dec 31?,14 mph or below,Peak wind in Chicago on Dec 31?,2027-01-15T19:00:00Z,0.01,0.11,1798697471
+windcli-wind-daily-kmdw-2027-01-01-25to29,4026519,climate,WEATHER,futures,470544,Peak wind in Chicago on Jan 1?,25 to 29 mph,Peak wind in Chicago on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798697471
+windcli-wind-daily-ksea-2026-12-31-gte35,3986546,climate,WEATHER,futures,464677,Peak wind in Seattle on Dec 31?,35 mph or above,Peak wind in Seattle on Dec 31?,2027-01-15T19:00:00Z,0.01,0.11,1798697471

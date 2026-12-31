@@ -981,3 +981,4 @@
 {"action": "screened", "by_limit": {"event": 1, "total": 14}, "count": 15, "ts": 1798629483.7754405}
 {"action": "screened", "by_limit": {"event": 1, "total": 13}, "count": 14, "ts": 1798655958.487055}
 {"action": "screened", "by_limit": {"event": 1, "total": 13}, "count": 14, "ts": 1798675612.664841}
+{"action": "screened", "by_limit": {"event": 2, "theme 'middle-east'": 2, "total": 18}, "count": 22, "ts": 1798697444.5684245}
