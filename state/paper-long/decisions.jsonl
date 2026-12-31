@@ -219,3 +219,4 @@
 {"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 4, "theme 'economy'": 1, "theme 'nvidia'": 1, "theme 'tech'": 21, "theme 'trump'": 1, "theme 'world'": 5}, "count": 46, "ts": 1798675623.8064392}
 {"action": "screened", "by_limit": {"event": 13, "theme 'ai'": 12, "theme 'economy'": 1, "theme 'trump'": 1, "theme 'world'": 2}, "count": 29, "ts": 1798697467.9172654}
 {"action": "order", "dte": 90.90824169831696, "edge": 0.022717577265273348, "filled": 0.0, "kind": "MAKER", "market_id": 7829133, "order_id": "paper-175", "p_win": 0.9327175772652734, "price": 0.89, "reason": "Will Pete Hegseth visit Cuba by March 31, 2027? | buy 'No' at 0.910, est. 0.933, edge 2.27c, 91d", "side": "BUY", "size": 22.47, "status": "OPEN", "ts": 1798697467.9172654}
+{"action": "screened", "by_limit": {"event": 15, "theme 'ai'": 1, "theme 'economy'": 1, "theme 'tech'": 12, "theme 'trump'": 3, "theme 'world'": 2}, "count": 34, "ts": 1798727804.5069504}
