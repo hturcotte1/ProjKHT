@@ -16532,3 +16532,225 @@ windcli-wind-daily-klga-2027-01-01-20to24,4026510,climate,WEATHER,futures,470539
 windcli-wind-daily-klga-2027-01-01-25to29,4026509,climate,WEATHER,futures,470539,Peak wind in New York on Jan 1?,25 to 29 mph,Peak wind in New York on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798655982
 windcli-wind-daily-klga-2027-01-01-lte9,4026512,climate,WEATHER,futures,470539,Peak wind in New York on Jan 1?,9 mph or below,Peak wind in New York on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798655982
 windcli-wind-daily-ksea-2027-01-01-15to19,4026549,climate,WEATHER,futures,470557,Peak wind in Seattle on Jan 1?,15 to 19 mph,Peak wind in Seattle on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798655982
+aaagaspc-usdsl-day-2026-12-31-gt4pt8800,4025793,macro,COMMODITY,futures,470351,US Diesel Prices on December 31st,Above $4.8800,US Diesel Prices on December 31st,2027-01-08T04:59:00Z,0.01,0.11,1798675628
+aimc-deepseek-v5-2027-06-30,4000989,technology,AI,futures,467243,DeepSeek V5 Released?,"By June 30, 2027",DeepSeek V5 Released?,2027-07-15T03:00:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-aitbon,3784871,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Aitana Bonmati,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-buksak,3784858,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Bukayo Saka,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-colpal,3784860,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Cole Palmer,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-criron,3784869,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Cristiano Ronaldo,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-decric,3784859,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Declan Rice,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-erlhaa,3784852,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Erling Haaland,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-flowir,3784861,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Florian Wirtz,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-harkan,3784855,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Harry Kane,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-judbel,3784853,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Jude Bellingham,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-julalv,3784868,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Julian Alvarez,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-khvkva,3784863,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Khvicha Kvaratskhelia,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-kylmba,3784850,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Kylian Mbappe,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-lamyam,3784851,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Lamine Yamal,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-laumar,3784870,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Lautaro Martinez,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-liomes,3784867,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Lionel Messi,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-micoli,3784864,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Michael Olise,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-mohsal,3784854,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Mohamed Salah,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-ousdem,3784857,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Ousmane Dembele,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-pedri,3784862,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Pedri,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-rodri,3784865,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Rodri,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-vinjun,3784856,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Vinicius Junior,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacefd-eafc-cover-2027-09-30-vitinh,3784866,culture,ENTERTAIN,futures,429528,EA SPORTS FC 28: Cover Athlete,Vitinha,EA SPORTS FC 28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-bijrob,3784821,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Bijan Robinson,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-bonix,3784812,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Bo Nix,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-calwil,3784809,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Caleb Williams,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-dramay,3784810,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Drake Maye,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-jahgib,3784819,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Jahmyr Gibbs,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-jalhur,3784808,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Jalen Hurts,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-jamcha,3784820,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Ja'Marr Chase,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-jaxsmi,3784817,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Jaxon Smith-Njigba,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-jaydan,3784807,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Jayden Daniels,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-joebur,3784811,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Joe Burrow,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-jontay,3784822,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Jonathan Taylor,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-josall,3784804,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Josh Allen,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-jusjef,3784818,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Justin Jefferson,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-lamjac,3784805,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Lamar Jackson,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-matsta,3784815,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Matthew Stafford,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-maxcro,3784826,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Maxx Crosby,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-micpar,3784824,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Micah Parsons,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-mylgar,3784825,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Myles Garrett,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-patmah,3784806,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Patrick Mahomes,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-puknac,3784816,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Puka Nacua,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-samdar,3784813,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Sam Darnold,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-saqbar,3784823,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Saquon Barkley,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacmnd-madden-cover-2027-08-31-shesan,3784814,culture,ENTERTAIN,futures,429526,Madden NFL 28: Cover Athlete,Shedeur Sanders,Madden NFL 28: Cover Athlete,2027-09-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-ajawil,3784849,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,A'ja Wilson,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-antedw,3784831,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Anthony Edwards,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-cadcun,3784838,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Cade Cunningham,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-caicla,3784848,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Caitlin Clark,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-chehol,3784841,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Chet Holmgren,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-coofla,3784830,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Cooper Flagg,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-donmit,3784843,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Donovan Mitchell,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-giaant,3784836,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Giannis Antetokounmpo,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-jalbru,3784833,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Jalen Brunson,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-jaybro,3784842,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Jaylen Brown,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-jaytat,3784837,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Jayson Tatum,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-kartow,3784844,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Karl-Anthony Towns,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-kevdur,3784845,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Kevin Durant,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-lambal,3784847,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,LaMelo Ball,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-lebjam,3784835,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,LeBron James,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-lukdon,3784832,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Luka Doncic,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-nikjok,3784828,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Nikola Jokic,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-paoban,3784840,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Paolo Banchero,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-shagil,3784829,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Shai Gilgeous-Alexander,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-stecas,3784846,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Stephon Castle,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-stecur,3784834,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Stephen Curry,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-tyrhal,3784839,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Tyrese Haliburton,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cacnkd-nba2k-cover-2027-09-30-vicwem,3784827,culture,ENTERTAIN,futures,429527,NBA 2K28: Cover Athlete,Victor Wembanyama,NBA 2K28: Cover Athlete,2027-10-01T03:59:00Z,0.01,0.11,1798675628
+cberacus-usfed-emergency-cut-2027-12-31-cut,3996730,macro,MONETARY,futures,466485,Emergency Fed Rate Cut in 2027?,Cut,Emergency Fed Rate Cut in 2027?,2028-01-15T04:00:00Z,0.01,0.11,1798675628
+cberacusd-usfed-emergency-hike-2027-12-31-hike,3996724,macro,MONETARY,futures,466484,Emergency Fed Rate Hike in 2027?,Hike,Emergency Fed Rate Hike in 2027?,2028-01-15T04:00:00Z,0.01,0.11,1798675628
+ccdoc-scotus-carroll-trump,3624652,politics,USFEDGOV,futures,405653,Supreme Court Rules for Trump in E. Jean Carroll Case?,Rules for Trump?,Supreme Court Rules for Trump in E. Jean Carroll Case?,2027-08-15T03:00:00Z,0.01,0.11,1798675628
+ccdoc-scotus-homedistill-overturn,4003882,politics,USFEDGOV,futures,467272,Supreme Court Overturns Federal Ban on Home Distilleries?,Overturns?,Supreme Court Overturns Federal Ban on Home Distilleries?,2027-08-15T03:00:00Z,0.01,0.11,1798675628
+ccrc-ntflx-1movglbl-2027-01-05-frathe,4013413,culture,MOVIES,futures,468344,Top Global Netflix Movie This Week?,Frankenstein: The Reborn Cut,Top Global Netflix Movie This Week?,2027-01-20T04:00:00Z,0.01,0.11,1798675628
+ccrc-ntflx-1shwglbl-2027-01-05-thetwi,4013642,culture,TV,futures,468414,Top Global Netflix Show This Week?,The Twin: Limited Series,Top Global Netflix Show This Week?,2027-01-20T04:00:00Z,0.01,0.11,1798675628
+ccrc-ntflx-1shwus-2027-01-05-thetwi,4013662,culture,TV,futures,468415,Top US Netflix Show This Week?,The Twin: Limited Series,Top US Netflix Show This Week?,2027-01-20T04:00:00Z,0.01,0.11,1798675628
+cpagsp-silver-updown-15m-2026-12-31-0000z,4027193,finance,COMMODITY,,470636,Silver Up or Down 15m,Silver Up or Down 15m,Silver Up or Down 15m,2026-12-31T00:45:00Z,0.01,0.11,1798675628
+cpagsp-silver-updown-1d-2026-12-30-2315z,4008141,finance,COMMODITY,,467622,Silver Up or Down Daily,Silver Up or Down Daily,Silver Up or Down Daily,2026-12-31T22:30:00Z,0.01,0.11,1798675628
+cpagsp-silver-updown-1h-2026-12-31-0000z,4011036,finance,COMMODITY,,467968,Silver Up or Down Hourly,Silver Up or Down Hourly,Silver Up or Down Hourly,2026-12-31T01:30:00Z,0.01,0.11,1798675628
+cpausp-gold-updown-15m-2026-12-31-0000z,4027228,finance,COMMODITY,,470654,Gold Up or Down 15m,Gold Up or Down 15m,Gold Up or Down 15m,2026-12-31T00:45:00Z,0.01,0.11,1798675628
+cpausp-gold-updown-1d-2026-12-30-2315z,4008160,finance,COMMODITY,,467641,Gold Up or Down Daily,Gold Up or Down Daily,Gold Up or Down Daily,2026-12-31T22:30:00Z,0.01,0.11,1798675628
+cpausp-gold-updown-1h-2026-12-31-0000z,4011034,finance,COMMODITY,,467966,Gold Up or Down Hourly,Gold Up or Down Hourly,Gold Up or Down Hourly,2026-12-31T01:30:00Z,0.01,0.11,1798675628
+cpngf-natgas-updown-15m-2026-12-31-0000z,4027213,finance,COMMODITY,,470639,Natural Gas Up or Down 15m,Natural Gas Up or Down 15m,Natural Gas Up or Down 15m,2026-12-31T00:45:00Z,0.01,0.11,1798675628
+cpngf-natgas-updown-1d-2026-12-30-2315z,4008134,finance,COMMODITY,,467615,Natural Gas Up or Down Daily,Natural Gas Up or Down Daily,Natural Gas Up or Down Daily,2026-12-31T22:30:00Z,0.01,0.11,1798675628
+cpngf-natgas-updown-1h-2026-12-31-0000z,4010998,finance,COMMODITY,,467953,Natural Gas Up or Down Hourly,Natural Gas Up or Down Hourly,Natural Gas Up or Down Hourly,2026-12-31T01:30:00Z,0.01,0.11,1798675628
+cpwtif-wti-updown-15m-2026-12-31-0000z,4027219,finance,COMMODITY,,470645,WTI Crude Up or Down 15m,WTI Crude Up or Down 15m,WTI Crude Up or Down 15m,2026-12-31T00:45:00Z,0.01,0.11,1798675628
+cpwtif-wti-updown-1d-2026-12-30-2315z,4008140,finance,COMMODITY,,467621,WTI Crude Up or Down Daily,WTI Crude Up or Down Daily,WTI Crude Up or Down Daily,2026-12-31T22:30:00Z,0.01,0.11,1798675628
+cpwtif-wti-updown-1h-2026-12-31-0000z,4011017,finance,COMMODITY,,467959,WTI Crude Up or Down Hourly,WTI Crude Up or Down Hourly,WTI Crude Up or Down Hourly,2026-12-31T01:30:00Z,0.01,0.11,1798675628
+enwc-ussep-az-2028-07-18-dem-markel,3966504,politics,USCONGRESS,futures,461457,2028 Arizona Senate Democratic Primary Winner,Mark Kelly,2028 Arizona Senate Democratic Primary Winner,2028-08-02T03:00:00Z,0.01,0.11,1798675628
+enwc-ussep-co-2028-06-27-dem-bripet,3966455,politics,USCONGRESS,futures,461454,2028 Colorado Senate Democratic Primary Winner,Brittany Pettersen,2028 Colorado Senate Democratic Primary Winner,2028-07-12T03:00:00Z,0.01,0.11,1798675628
+enwc-ussep-co-2028-06-27-dem-jascro,3966453,politics,USCONGRESS,futures,461454,2028 Colorado Senate Democratic Primary Winner,Jason Crow,2028 Colorado Senate Democratic Primary Winner,2028-07-12T03:00:00Z,0.01,0.11,1798675628
+enwc-ussep-co-2028-06-27-dem-joeneg,3966454,politics,USCONGRESS,futures,461454,2028 Colorado Senate Democratic Primary Winner,Joe Neguse,2028 Colorado Senate Democratic Primary Winner,2028-07-12T03:00:00Z,0.01,0.11,1798675628
+enwc-ussep-ct-2028-08-08-dem-ricblu,3966482,politics,USCONGRESS,futures,461456,2028 Connecticut Senate Democratic Primary Winner,Richard Blumenthal,2028 Connecticut Senate Democratic Primary Winner,2028-08-23T03:00:00Z,0.01,0.11,1798675628
+enwc-ussep-ks-2028-08-01-rep-jermor,3966447,politics,USCONGRESS,futures,461453,2028 Kansas Senate Republican Primary Winner,Jerry Moran,2028 Kansas Senate Republican Primary Winner,2028-08-16T03:00:00Z,0.01,0.11,1798675628
+enwc-ussep-ut-2028-06-27-rep-miklee,3966460,politics,USCONGRESS,futures,461455,2028 Utah Senate Republican Primary Winner,Mike Lee,2028 Utah Senate Republican Primary Winner,2028-07-12T03:00:00Z,0.01,0.11,1798675628
+ismpmircd-usism-mfg-december-2027-01-05-gt55pt4,3790885,macro,GROWTH,futures,430662,ISM Manufacturing PMI in December,Above 55.4,ISM Manufacturing PMI in December,2027-01-20T04:00:00Z,0.01,0.11,1798675628
+ismpmircd-usism-mfg-december-2027-01-05-gt56pt4,3790882,macro,GROWTH,futures,430662,ISM Manufacturing PMI in December,Above 56.4,ISM Manufacturing PMI in December,2027-01-20T04:00:00Z,0.01,0.11,1798675628
+ivcusohmh-usa100-updown-1d-2026-12-30-2100z,4006870,finance,INDICES,,467417,USA100 Up or Down Daily,USA100 Up or Down Daily,USA100 Up or Down Daily,2026-12-31T21:30:00Z,0.01,0.11,1798675628
+ivcustmh-usa30-updown-1d-2026-12-30-2100z,4006839,finance,INDICES,,467416,USA30 Up or Down Daily,USA30 Up or Down Daily,USA30 Up or Down Daily,2026-12-31T21:30:00Z,0.01,0.11,1798675628
+lawec-nyc-minwage20-2027-12-31,4003252,politics,USSTATE,futures,467264,NYC Enacts $20 Minimum Wage?,"By December 31, 2027",NYC Enacts $20 Minimum Wage?,2028-01-15T04:00:00Z,0.01,0.11,1798675628
+lawec-usleg-cccap-2027-06-30,3966534,politics,USFEDGOV,futures,461461,US Enacts 20% Credit Card Interest Rate Cap?,"By June 30, 2027",US Enacts 20% Credit Card Interest Rate Cap?,2028-01-15T04:00:00Z,0.01,0.11,1798675628
+lawec-usleg-cccap-2027-12-31,3966535,politics,USFEDGOV,futures,461461,US Enacts 20% Credit Card Interest Rate Cap?,"By December 31, 2027",US Enacts 20% Credit Card Interest Rate Cap?,2028-01-15T04:00:00Z,0.01,0.11,1798675628
+pandc-mers-pand-2027-03-31,4034800,science,DISEASE,futures,472000,MERS Pandemic?,"By March 31, 2027",MERS Pandemic?,2027-04-15T03:59:00Z,0.01,0.11,1798675628
+pvwc-uspp-nm-2028-02-15-dem-micoba,3408666,politics,USPRES,futures,372599,2028 New Mexico Democratic Presidential Primary Winner,Michelle Obama,2028 New Mexico Democratic Presidential Primary Winner,2028-03-01T04:00:00Z,0.001,0.11,1798675628
+raincli-rain-daily-2027-01-01-kaus,4026504,climate,WEATHER,futures,470530,Where will it rain on Jan 1?,Austin,Where will it rain on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+raincli-rain-daily-2027-01-01-kdfw,4026502,climate,WEATHER,futures,470530,Where will it rain on Jan 1?,Dallas,Where will it rain on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+raincli-rain-daily-2027-01-01-khou,4026499,climate,WEATHER,futures,470530,Where will it rain on Jan 1?,Houston,Where will it rain on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+raincli-rain-daily-2027-01-01-klax,4026501,climate,WEATHER,futures,470530,Where will it rain on Jan 1?,Los Angeles,Where will it rain on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+rccusd-fedfnds-cuts-2027-12-31-eq0,3961048,macro,MONETARY,futures,460929,How Many Fed Rate Cuts in 2027?,0,How Many Fed Rate Cuts in 2027?,2028-01-02T04:59:59Z,0.01,0.11,1798675628
+rccusd-fedfnds-cuts-2027-12-31-eq1,3961049,macro,MONETARY,futures,460929,How Many Fed Rate Cuts in 2027?,1,How Many Fed Rate Cuts in 2027?,2028-01-02T04:59:59Z,0.01,0.11,1798675628
+rccusd-fedfnds-hikes-2027-12-31-eq2,3961058,macro,MONETARY,futures,460930,How Many Fed Rate Hikes in 2027?,2,How Many Fed Rate Hikes in 2027?,2028-01-02T04:59:59Z,0.01,0.11,1798675628
+snowcli-snow-daily-2027-01-01-kdca,4026492,climate,WEATHER,futures,470522,Where will it snow on Jan 1?,Washington DC,Where will it snow on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+snowcli-snow-daily-2027-01-01-kdtw,4026494,climate,WEATHER,futures,470522,Where will it snow on Jan 1?,Detroit,Where will it snow on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+snowcli-snow-daily-2027-01-01-kmke,4026491,climate,WEATHER,futures,470522,Where will it snow on Jan 1?,Milwaukee,Where will it snow on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+snowcli-snow-daily-2027-01-01-kmsp,4026495,climate,WEATHER,futures,470522,Where will it snow on Jan 1?,Minneapolis,Where will it snow on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+snowcli-snow-daily-2027-01-01-kord,4026497,climate,WEATHER,futures,470522,Where will it snow on Jan 1?,Chicago,Where will it snow on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+snowcli-snow-daily-2027-01-01-kphl,4026498,climate,WEATHER,futures,470522,Where will it snow on Jan 1?,Philadelphia,Where will it snow on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+snowcli-snow-daily-2027-01-01-kpit,4026493,climate,WEATHER,futures,470522,Where will it snow on Jan 1?,Pittsburgh,Where will it snow on Jan 1?,2027-01-16T04:59:59Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-antipp,3993051,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Anthony Ippolito,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-jacelo,3993055,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Jacob Elordi,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-johmal,3993050,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,John Malkovich,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-johtur,3993052,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,John Turturro,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-josoco,3993058,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Josh O'Connor,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-matdam,3993045,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Matt Damon,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-pedpas,3993062,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Pedro Pascal,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-robpat,3993057,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Robert Pattinson,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-ryagos,3993056,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Ryan Gosling,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-sebsta,3993059,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Sebastian Stan,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-setrog,3993061,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Seth Rogen,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-timcha,3993060,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Timothee Chalamet,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-tomcru,3993053,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Tom Cruise,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-act-2027-02-21-yurbor,3993063,culture,AWD,futures,465679,BAFTA Winner: Best Leading Actor,Yura Borisov,BAFTA Winner: Best Leading Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-emiblu,3993080,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Emily Blunt,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-indnav,3993079,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Inde Navarrette,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-jeodoy,3993084,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Jeon Do-yeon,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-marrob,3993085,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Margot Robbie,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-natpor,3993088,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Natalie Portman,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-olicol,3993090,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Olivia Colman,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-oliwil,3993089,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Olivia Wilde,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-pencru,3993091,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Penelope Cruz,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-renrei,3993083,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Renate Reinsve,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-rosele,3993086,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Rosalind Eleazar,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-rutmad,3993087,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Ruth Madeley,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-sanhul,3993081,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Sandra Huller,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-virefi,3993093,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Virginie Efira,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-actre-2027-02-21-zenday,3993092,culture,AWD,futures,465681,BAFTA Winner: Best Leading Actress,Zendaya,BAFTA Winner: Best Leading Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-allofa,4030318,culture,AWD,futures,471020,BAFTA Winner: Best Director,All of a Sudden,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-debut,4030317,culture,AWD,futures,471020,BAFTA Winner: Best Director,The Debut,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-digger,4030319,culture,AWD,futures,471020,BAFTA Winner: Best Director,Digger,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-disclo,4030328,culture,AWD,futures,471020,BAFTA Winner: Best Director,Disclosure Day,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-dunepa,4030320,culture,AWD,futures,471020,BAFTA Winner: Best Director,Dune: Part Three,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-elsino,4030323,culture,AWD,futures,471020,BAFTA Winner: Best Director,Elsinore,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-father,4030321,culture,AWD,futures,471020,BAFTA Winner: Best Director,Fatherland,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-fjord,4030325,culture,AWD,futures,471020,BAFTA Winner: Best Director,Fjord,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-invite,4030315,culture,AWD,futures,471020,BAFTA Winner: Best Director,The Invite,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-iplayr,4030326,culture,AWD,futures,471020,BAFTA Winner: Best Director,I Play Rocky,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-labola,4030311,culture,AWD,futures,471020,BAFTA Winner: Best Director,La Bola Negra,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-obsess,4030327,culture,AWD,futures,471020,BAFTA Winner: Best Director,Obsession,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-possib,4030324,culture,AWD,futures,471020,BAFTA Winner: Best Director,Possible Love,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-projec,4030316,culture,AWD,futures,471020,BAFTA Winner: Best Director,Project Hail Mary,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-wildho,4030314,culture,AWD,futures,471020,BAFTA Winner: Best Director,Wild Horse Nine,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-wuther,4030322,culture,AWD,futures,471020,BAFTA Winner: Best Director,Wuthering Heights,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-director-2027-02-21-youcan,4030313,culture,AWD,futures,471020,BAFTA Winner: Best Director,You Can See Everything,BAFTA Winner: Best Director,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-allofa,3992986,culture,AWD,futures,465675,BAFTA Winner: Best Film,All of a Sudden,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-artifi,3992991,culture,AWD,futures,465675,BAFTA Winner: Best Film,Artificial,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-clubki,3992992,culture,AWD,futures,465675,BAFTA Winner: Best Film,Club Kid,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-debut,3992982,culture,AWD,futures,465675,BAFTA Winner: Best Film,The Debut,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-digger,3992989,culture,AWD,futures,465675,BAFTA Winner: Best Film,Digger,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-disclo,3992995,culture,AWD,futures,465675,BAFTA Winner: Best Film,Disclosure Day,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-dunepa,3992987,culture,AWD,futures,465675,BAFTA Winner: Best Film,Dune: Part Three,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-elsino,3992985,culture,AWD,futures,465675,BAFTA Winner: Best Film,Elsinore,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-father,3992990,culture,AWD,futures,465675,BAFTA Winner: Best Film,Fatherland,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-fjord,3992993,culture,AWD,futures,465675,BAFTA Winner: Best Film,Fjord,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-invite,3992978,culture,AWD,futures,465675,BAFTA Winner: Best Film,The Invite,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-iplayr,3992979,culture,AWD,futures,465675,BAFTA Winner: Best Film,I Play Rocky,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-labola,3992984,culture,AWD,futures,465675,BAFTA Winner: Best Film,La Bola Negra,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-obsess,3992994,culture,AWD,futures,465675,BAFTA Winner: Best Film,Obsession,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-odysse,3992977,culture,AWD,futures,465675,BAFTA Winner: Best Film,The Odyssey,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-possib,3992980,culture,AWD,futures,465675,BAFTA Winner: Best Film,Possible Love,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-projec,3992981,culture,AWD,futures,465675,BAFTA Winner: Best Film,Project Hail Mary,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-wildho,3992983,culture,AWD,futures,465675,BAFTA Winner: Best Film,Wild Horse Nine,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-wuther,3992988,culture,AWD,futures,465675,BAFTA Winner: Best Film,Wuthering Heights,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-film-2027-02-21-youcan,3992976,culture,AWD,futures,465675,BAFTA Winner: Best Film,You Can See Everything,BAFTA Winner: Best Film,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-nom-film-2027-01-19-elsino,3992964,culture,AWD,futures,465674,BAFTA Nominees: Best Film,Elsinore,BAFTA Nominees: Best Film,2027-02-03T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-andgar,3993111,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Andrew Garfield,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-antban,3993116,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Antonio Banderas,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-edwnor,3993117,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Edward Norton,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-guitar,3993109,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Guitarricadelafuente,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-johgoo,3993120,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,John Goodman,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-johleg,3993110,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,John Leguizamo,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-micfas,3993121,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Michael Fassbender,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-miltel,3993119,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Miles Teller,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-paugia,3993114,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Paul Giamatti,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-rizahm,3993122,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Riz Ahmed,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-robpat,3993113,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Robert Pattinson,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-samroc,3993112,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Sam Rockwell,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-skygis,3993118,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Skyler Gisondo,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-stebus,3993115,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Steve Buscemi,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supact-2027-02-21-tomhol,3993123,culture,AWD,futures,465683,BAFTA Winner: Best Supporting Actor,Tom Holland,BAFTA Winner: Best Supporting Actor,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-annhat,3993139,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Anne Hathaway,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-betgil,3993152,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Betty Gilpin,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-gemcha,3993149,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Gemma Chan,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-isaros,3993148,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Isabella Rossellini,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-katofl,3993145,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Kate O'Flynn,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-marqua,3993151,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Margaret Qualley,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-merwev,3993147,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Merritt Wever,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-olicol,3993146,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Olivia Colman,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-parpos,3993153,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Parker Posey,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-pencru,3993144,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Penelope Cruz,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-sammor,3993141,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Samantha Morton,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-sanhul,3993143,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Sandra Huller,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-sopoko,3993140,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Sophie Okonedo,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-taooka,3993142,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Tao Okamoto,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+tac-bafta-supactre-2027-02-21-zenday,3993150,culture,AWD,futures,465685,BAFTA Winner: Best Supporting Actress,Zendaya,BAFTA Winner: Best Supporting Actress,2027-03-08T04:00:00Z,0.01,0.11,1798675628
+windcli-wind-daily-klga-2026-12-31-25to29,3986530,climate,WEATHER,futures,464662,Peak wind in New York on Dec 31?,25 to 29 mph,Peak wind in New York on Dec 31?,2027-01-15T19:00:00Z,0.01,0.11,1798675628
+windcli-wind-daily-klga-2026-12-31-30to34,3986529,climate,WEATHER,futures,464662,Peak wind in New York on Dec 31?,30 to 34 mph,Peak wind in New York on Dec 31?,2027-01-15T19:00:00Z,0.01,0.11,1798675628
+windcli-wind-daily-kmdw-2026-12-31-gte35,3986541,climate,WEATHER,futures,464670,Peak wind in Chicago on Dec 31?,35 mph or above,Peak wind in Chicago on Dec 31?,2027-01-15T19:00:00Z,0.01,0.11,1798675628
+windcli-wind-daily-kmdw-2027-01-01-15to19,4026521,climate,WEATHER,futures,470544,Peak wind in Chicago on Jan 1?,15 to 19 mph,Peak wind in Chicago on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798675628
+windcli-wind-daily-kmdw-2027-01-01-20to24,4026520,climate,WEATHER,futures,470544,Peak wind in Chicago on Jan 1?,20 to 24 mph,Peak wind in Chicago on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798675628
+windcli-wind-daily-ksea-2027-01-01-10to14,4026544,climate,WEATHER,futures,470557,Peak wind in Seattle on Jan 1?,10 to 14 mph,Peak wind in Seattle on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798675628
+windcli-wind-daily-ksea-2027-01-01-20to24,4026545,climate,WEATHER,futures,470557,Peak wind in Seattle on Jan 1?,20 to 24 mph,Peak wind in Seattle on Jan 1?,2027-01-16T19:00:00Z,0.01,0.11,1798675628
