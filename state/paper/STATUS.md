@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2026-12-31 14:36 UTC. Started 2026-11-10 07:37 UTC.
+As of 2026-12-31 21:05 UTC. Started 2026-11-10 07:37 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,029.42 |
+| Equity (positions marked at the bid) | $1,029.22 |
 | Starting bankroll | $1,000.00 |
-| Change | $+29.42 (+2.94%) |
+| Change | $+29.22 (+2.92%) |
 | Cash | $225.21 |
 | In positions (cost) | $781.23 |
 | Realised profit | $+6.44 |
@@ -19,49 +19,49 @@ As of 2026-12-31 14:36 UTC. Started 2026-11-10 07:37 UTC.
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| UAE x Saudi Arabia sever diplomatic relations in 2026? | No | 20.6 | 0.969 | 0.966 | $-0.06 | 0 |
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.996 | $+0.75 | 0 |
+| UAE x Saudi Arabia sever diplomatic relations in 2026? | No | 20.6 | 0.969 | 0.999 | $+0.62 | -0 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.998 | $+0.79 | 0 |
 | Will Mohammad Bagher Ghalibaf attend a US x Iran diplomatic meeting by | No | 20.8 | 0.960 | 0.989 | $+0.60 | 0 |
-| China x Japan military clash before 2027? | No | 18.5 | 0.978 | 0.995 | $+0.32 | 1 |
-| US recognizes Russian sovereignty over Ukraine by December 31, 2026? | No | 20.8 | 0.961 | 0.969 | $+0.17 | 1 |
-| Will Missouri enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.972 | 0.998 | $+0.53 | 1 |
-| Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.997 | $+0.73 | 1 |
-| Sudan civil war ceasefire by December 31, 2026? | No | 5.0 | 0.960 | 0.985 | $+0.13 | 1 |
-| France declares state of emergency by December 31, 2026? | No | 20.6 | 0.969 | 0.998 | $+0.59 | 1 |
-| Will Ukraine agree to give up the rest of Donbas by December 31, 2026? | No | 5.0 | 0.963 | 0.996 | $+0.17 | 1 |
-| Zelenskyy out as Ukraine president by end of 2026? | No | 20.8 | 0.961 | 0.997 | $+0.75 | 1 |
-| Will Anthony Fauci be arrested before 2027? | No | 20.6 | 0.970 | 0.995 | $+0.51 | 1 |
-| Will Russia enter Kramatorsk by December 31, 2026? | No | 20.8 | 0.960 | 0.998 | $+0.79 | 1 |
-| NATO article 5 before 2027? | No | 20.6 | 0.973 | 0.999 | $+0.53 | 1 |
-| Will Russia capture Sloviansk by December 31? | No | 0.5 | 0.965 | 0.988 | $+0.01 | 1 |
-| Trump out as President before 2027? | No | 20.5 | 0.977 | 0.999 | $+0.45 | 1 |
-| Marco Rubio out as Secretary of State by December 31, 2026? | No | 11.5 | 0.953 | 0.997 | $+0.50 | 1 |
-| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.993 | $+0.69 | 1 |
-| Delcy Rodríguez out as leader of Venezuela by December 31, 2026? | No | 20.8 | 0.964 | 0.999 | $+0.72 | 1 |
-| Andrew Tate released from custody by December 31, 2026? | No | 20.6 | 0.971 | 0.998 | $+0.55 | 1 |
-| Will Trump recognize Somaliland before 2027? | No | 20.9 | 0.957 | 0.994 | $+0.77 | 1 |
-| Will the U.S. invade Cuba in 2026? | No | 20.5 | 0.977 | 0.994 | $+0.35 | 1 |
-| China x Taiwan military clash before 2027? | No | 6.6 | 0.968 | 0.993 | $+0.17 | 1 |
-| Will Russia capture Lyman by December 31, 2026? | No | 20.8 | 0.963 | 0.986 | $+0.48 | 1 |
-| China x Philippines military clash before 2027? | No | 20.9 | 0.956 | 0.986 | $+0.63 | 1 |
-| JD Vance out as VP by December 31? | No | 20.5 | 0.977 | 0.998 | $+0.43 | 1 |
-| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.8 | 0.961 | 0.991 | $+0.62 | 1 |
-| Will Lebanon recognize Israel by December 31? | No | 20.8 | 0.960 | 0.998 | $+0.79 | 1 |
-| Will Syria join the Abraham Accords before 2027? | No | 20.8 | 0.961 | 0.988 | $+0.56 | 1 |
-| Will Samuel Alito announce his retirement by December 31, 2026? | No | 20.7 | 0.965 | 0.998 | $+0.68 | 1 |
-| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 16.2 | 0.960 | 0.994 | $+0.55 | 1 |
-| Milei out as President of Argentina before 2027? | No | 20.5 | 0.975 | 0.998 | $+0.47 | 1 |
-| Cuban regime falls in 2026? | No | 20.5 | 0.974 | 0.997 | $+0.47 | 1 |
-| Will Russia capture Orikhiv by December 31, 2026? | No | 20.9 | 0.955 | 0.996 | $+0.86 | 1 |
-| US x Russia military clash by December 31, 2026? | No | 20.5 | 0.974 | 0.997 | $+0.47 | 1 |
-| Will Iran withdraw from the NPT before 2027? | No | 20.9 | 0.958 | 0.992 | $+0.71 | 1 |
-| U.S. agrees to a new trade deal with "Pakistan" before 2027? | No | 20.6 | 0.971 | 0.998 | $+0.55 | 1 |
-| Will Austria recognize Palestine before 2027? | No | 20.8 | 0.962 | 0.988 | $+0.53 | 1 |
-| Cilia Flores released from custody by December 31, 2026? | No | 20.7 | 0.965 | 0.998 | $+0.68 | 1 |
-| Alexandre de Moraes out as Brazil Supreme Court Justice? | No | 20.9 | 0.960 | 0.998 | $+0.80 | 1 |
-| Will Louisiana enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.973 | 0.998 | $+0.51 | 1 |
-| Will India strike Pakistan by December 31, 2026? | No | 20.6 | 0.969 | 0.998 | $+0.60 | 1 |
-| Iran-Oman Hormuz Agreement by December 31? | No | 20.9 | 0.957 | 0.998 | $+0.86 | 1 |
+| China x Japan military clash before 2027? | No | 18.5 | 0.978 | 0.995 | $+0.32 | 0 |
+| US recognizes Russian sovereignty over Ukraine by December 31, 2026? | No | 20.8 | 0.961 | 0.969 | $+0.17 | 0 |
+| Will Missouri enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.972 | 0.998 | $+0.53 | 0 |
+| Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.998 | $+0.75 | 0 |
+| Sudan civil war ceasefire by December 31, 2026? | No | 5.0 | 0.960 | 0.993 | $+0.17 | 0 |
+| France declares state of emergency by December 31, 2026? | No | 20.6 | 0.969 | 0.998 | $+0.59 | 0 |
+| Will Ukraine agree to give up the rest of Donbas by December 31, 2026? | No | 5.0 | 0.963 | 0.996 | $+0.17 | 0 |
+| Zelenskyy out as Ukraine president by end of 2026? | No | 20.8 | 0.961 | 0.998 | $+0.77 | 0 |
+| Will Anthony Fauci be arrested before 2027? | No | 20.6 | 0.970 | 0.995 | $+0.51 | 0 |
+| Will Russia enter Kramatorsk by December 31, 2026? | No | 20.8 | 0.960 | 0.998 | $+0.79 | 0 |
+| NATO article 5 before 2027? | No | 20.6 | 0.973 | 0.999 | $+0.53 | 0 |
+| Will Russia capture Sloviansk by December 31? | No | 0.5 | 0.965 | 0.988 | $+0.01 | 0 |
+| Trump out as President before 2027? | No | 20.5 | 0.977 | 0.999 | $+0.45 | 0 |
+| Marco Rubio out as Secretary of State by December 31, 2026? | No | 11.5 | 0.953 | 0.998 | $+0.51 | 0 |
+| Will Hamas agree to disarm by December 31? | No | 20.8 | 0.960 | 0.991 | $+0.65 | 0 |
+| Delcy Rodríguez out as leader of Venezuela by December 31, 2026? | No | 20.8 | 0.964 | 0.999 | $+0.72 | 0 |
+| Andrew Tate released from custody by December 31, 2026? | No | 20.6 | 0.971 | 0.998 | $+0.55 | 0 |
+| Will Trump recognize Somaliland before 2027? | No | 20.9 | 0.957 | 0.996 | $+0.81 | 0 |
+| Will the U.S. invade Cuba in 2026? | No | 20.5 | 0.977 | 0.993 | $+0.33 | 0 |
+| China x Taiwan military clash before 2027? | No | 6.6 | 0.968 | 0.998 | $+0.20 | 0 |
+| Will Russia capture Lyman by December 31, 2026? | No | 20.8 | 0.963 | 0.986 | $+0.48 | 0 |
+| China x Philippines military clash before 2027? | No | 20.9 | 0.956 | 0.995 | $+0.82 | 0 |
+| JD Vance out as VP by December 31? | No | 20.5 | 0.977 | 0.998 | $+0.43 | 0 |
+| Will there be at least 10000 measles cases in the U.S. in 2026? | No | 20.8 | 0.961 | 0.991 | $+0.62 | 0 |
+| Will Lebanon recognize Israel by December 31? | No | 20.8 | 0.960 | 0.990 | $+0.62 | 0 |
+| Will Syria join the Abraham Accords before 2027? | No | 20.8 | 0.961 | 0.987 | $+0.54 | 0 |
+| Will Samuel Alito announce his retirement by December 31, 2026? | No | 20.7 | 0.965 | 0.999 | $+0.70 | 0 |
+| Miguel Díaz-Canel out as leader of Cuba by December 31? | No | 16.2 | 0.960 | 0.995 | $+0.57 | 0 |
+| Milei out as President of Argentina before 2027? | No | 20.5 | 0.975 | 0.998 | $+0.47 | 0 |
+| Cuban regime falls in 2026? | No | 20.5 | 0.974 | 0.996 | $+0.45 | 0 |
+| Will Russia capture Orikhiv by December 31, 2026? | No | 20.9 | 0.955 | 0.998 | $+0.90 | 0 |
+| US x Russia military clash by December 31, 2026? | No | 20.5 | 0.974 | 0.997 | $+0.47 | 0 |
+| Will Iran withdraw from the NPT before 2027? | No | 20.9 | 0.958 | 0.957 | $-0.02 | 0 |
+| U.S. agrees to a new trade deal with "Pakistan" before 2027? | No | 20.6 | 0.971 | 0.998 | $+0.55 | 0 |
+| Will Austria recognize Palestine before 2027? | No | 20.8 | 0.962 | 0.971 | $+0.18 | 0 |
+| Cilia Flores released from custody by December 31, 2026? | No | 20.7 | 0.965 | 0.998 | $+0.68 | 0 |
+| Alexandre de Moraes out as Brazil Supreme Court Justice? | No | 20.9 | 0.960 | 0.998 | $+0.80 | 0 |
+| Will Louisiana enact a data center moratorium by December 31, 2026? | No | 20.6 | 0.973 | 0.998 | $+0.51 | 0 |
+| Will India strike Pakistan by December 31, 2026? | No | 20.6 | 0.969 | 0.998 | $+0.60 | 0 |
+| Iran-Oman Hormuz Agreement by December 31? | No | 20.9 | 0.957 | 0.998 | $+0.86 | 0 |
 
 ## Settled
 
@@ -103,4 +103,4 @@ As of 2026-12-31 14:36 UTC. Started 2026-11-10 07:37 UTC.
 
 ## Equity history
 
-167 cycles from 2026-11-10 07:37 UTC to 2026-12-31 14:36 UTC; equity $999.24 → $1,029.42. The longest gap between two cycles was 28.8 hours.
+168 cycles from 2026-11-10 07:37 UTC to 2026-12-31 21:05 UTC; equity $999.24 → $1,029.22. The longest gap between two cycles was 28.8 hours.
