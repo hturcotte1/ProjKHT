@@ -492025,3 +492025,11 @@ ts,action,slug,side,intent,price,qty,expires,id,why
 1798788563,cancel,aec-utr-chisho-aihkaz-2026-12-31,bid,ORDER_INTENT_BUY_LONG,0.84,250.0,1798788683,paper-802201,
 1798788563,cancel,aec-utr-chisho-aihkaz-2026-12-31,ask,ORDER_INTENT_BUY_SHORT,0.85,250.0,1798788683,paper-802202,
 1798788863,stop,,,,,,,,the run ended
+1798790087,place,aec-utr-chisho-aihkaz-2026-12-31,bid,ORDER_INTENT_BUY_LONG,0.84,250.0,1798790267,paper-802203,
+1798790087,place,aec-utr-chisho-aihkaz-2026-12-31,ask,ORDER_INTENT_BUY_SHORT,0.85,250.0,1798790267,paper-802204,
+1798790657,cancel,aec-utr-chisho-aihkaz-2026-12-31,bid,ORDER_INTENT_BUY_LONG,0.84,250.0,1798790807,paper-802215,
+1798790657,cancel,aec-utr-chisho-aihkaz-2026-12-31,ask,ORDER_INTENT_BUY_SHORT,0.85,250.0,1798790807,paper-802216,
+1798791557,place,aec-utr-chisho-aihkaz-2026-12-31,bid,ORDER_INTENT_BUY_LONG,0.84,250.0,1798791737,paper-802217,
+1798791557,place,aec-utr-chisho-aihkaz-2026-12-31,ask,ORDER_INTENT_BUY_SHORT,0.85,250.0,1798791737,paper-802218,
+1798791647,cancel,aec-utr-chisho-aihkaz-2026-12-31,bid,ORDER_INTENT_BUY_LONG,0.84,250.0,1798791737,paper-802217,
+1798791647,cancel,aec-utr-chisho-aihkaz-2026-12-31,ask,ORDER_INTENT_BUY_SHORT,0.85,250.0,1798791737,paper-802218,
