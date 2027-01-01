@@ -1,8 +1,8 @@
 # The top of the book in single-market reward programmes
 
-*Written by `kht us-top` at the end of a run: 01 January 2027, 07:34 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
+*Written by `kht us-top` at the end of a run: 01 January 2027, 12:36 UTC. It lists what was read. The rule of test K1 (`docs/13_round_six.md`) is applied by `scripts/us_kpi_score.py`, not here.*
 
-- Run `20270101T023623Z`: 298 minutes, 98,004 readings of 168 markets, 20 readings of the reward schedule, 0 errors.
+- Run `20270101T073817Z`: 298 minutes, 94,168 readings of 158 markets, 20 readings of the reward schedule, 0 errors.
 
 | Market | Programme | Pool a day | Target size | Readings |
 |---|---|---:|---:|---:|
@@ -157,16 +157,6 @@
 | `kpic-tsm-fy27capexg-2027-01-14-above-85b` | kpic_20270101 | $100 | 500 | 596 |
 | `kpic-tsm-fy27capexg-2027-01-14-above-89b` | kpic_20270101 | $100 | 500 | 596 |
 | `kpic-tsm-fy27capexg-2027-01-14-above-93b` | kpic_20270101 | $100 | 500 | 596 |
-| `kpic-ttwo-gta6units-2026-12-31-gte33m` | kpic_20270101 | $100 | 500 | 384 |
-| `kpic-ttwo-gta6units-2026-12-31-gte36m` | kpic_20270101 | $100 | 500 | 383 |
-| `kpic-ttwo-gta6units-2026-12-31-gte39m` | kpic_20270101 | $100 | 500 | 384 |
-| `kpic-ttwo-gta6units-2026-12-31-gte42m` | kpic_20270101 | $100 | 500 | 383 |
-| `kpic-ttwo-gta6units-2026-12-31-gte45m` | kpic_20270101 | $100 | 500 | 383 |
-| `kpic-ttwo-gta6units-2026-12-31-gte48m` | kpic_20270101 | $100 | 500 | 383 |
-| `kpic-ttwo-gta6units-2026-12-31-gte51m` | kpic_20270101 | $100 | 500 | 384 |
-| `kpic-ttwo-gta6units-2026-12-31-gte54m` | kpic_20270101 | $100 | 500 | 384 |
-| `kpic-ttwo-gta6units-2026-12-31-gte57m` | kpic_20270101 | $100 | 500 | 384 |
-| `kpic-ttwo-gta6units-2026-12-31-gte60m` | kpic_20270101 | $100 | 500 | 384 |
 | `kpic-ttwo-gta6units-2027-03-31-gte100m` | kpic_20270101 | $100 | 500 | 596 |
 | `kpic-ttwo-gta6units-2027-03-31-gte40m` | kpic_20270101 | $100 | 500 | 596 |
 | `kpic-ttwo-gta6units-2027-03-31-gte50m` | kpic_20270101 | $100 | 500 | 596 |
