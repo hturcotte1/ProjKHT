@@ -353,3 +353,4 @@
 {"action": "screened", "by_limit": {"theme 'israel'": 1, "theme 'middle-east'": 1, "theme 'tech'": 14, "total": 1}, "count": 17, "ts": 1798697448.0543425}
 {"action": "screened", "by_limit": {"theme 'israel'": 1, "theme 'middle-east'": 1, "theme 'tech'": 12, "theme 'trump'": 1, "total": 1}, "count": 16, "ts": 1798727793.3562608}
 {"action": "screened", "by_limit": {"theme 'israel'": 1, "theme 'middle-east'": 1, "theme 'tech'": 10, "theme 'trump'": 1, "total": 1}, "count": 14, "ts": 1798751140.1951227}
+{"action": "screened", "by_limit": {"theme 'middle-east'": 1, "theme 'tech'": 10, "theme 'trump'": 1, "theme 'world'": 1, "total": 1}, "count": 14, "ts": 1798768574.1226695}

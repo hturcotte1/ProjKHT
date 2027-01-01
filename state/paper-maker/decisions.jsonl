@@ -1000,3 +1000,4 @@
 {"action": "blocked", "market_id": 7277663, "reason": "Will the average Ornn B300 rental price in February 2027 be  | buy 'No' at 0.920, est. 0.927, edge 0.74c, 59d", "ts": 1798751135.781195, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7277916, "reason": "Will the average Ornn B200 rental price in February 2027 be  | buy 'No' at 0.910, est. 0.916, edge 0.65c, 59d", "ts": 1798751135.781195, "why": "total exposure cap"}
 {"action": "blocked", "market_id": 7278014, "reason": "Will the average Ornn H100 rental price in February 2027 be  | buy 'No' at 0.910, est. 0.916, edge 0.65c, 59d", "ts": 1798751135.781195, "why": "total exposure cap"}
+{"action": "screened", "by_limit": {"event": 2, "total": 18}, "count": 20, "ts": 1798768572.9827557}
