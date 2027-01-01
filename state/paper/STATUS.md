@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2027-01-01 17:45 UTC. Started 2026-11-10 07:37 UTC.
+As of 2027-01-01 23:02 UTC. Started 2026-11-10 07:37 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,034.86 |
+| Equity (positions marked at the bid) | $1,034.78 |
 | Starting bankroll | $1,000.00 |
-| Change | $+34.86 (+3.49%) |
+| Change | $+34.78 (+3.48%) |
 | Cash | $909.95 |
 | In positions (cost) | $122.78 |
 | Realised profit | $+32.73 |
@@ -19,13 +19,13 @@ As of 2027-01-01 17:45 UTC. Started 2026-11-10 07:37 UTC.
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.997 | $+0.77 | -1 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.999 | $+0.81 | -1 |
 | Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.998 | $+0.75 | -1 |
-| Will the average Ornn H200 rental price in January 2027 be above $6.50 | No | 18.7 | 0.959 | 0.964 | $+0.09 | 30 |
+| Will the average Ornn H200 rental price in January 2027 be above $6.50 | No | 18.7 | 0.959 | 0.962 | $+0.06 | 30 |
 | Will the average Ornn H100 rental price in January 2027 be above $3.10 | No | 5.0 | 0.963 | 0.961 | $-0.01 | 30 |
 | Will the average Ornn B300 rental price in January 2027 be above $12.0 | No | 20.7 | 0.965 | 0.976 | $+0.23 | 30 |
 | Tesla and SpaceX merger officially announced by January 31, 2027? | No | 20.4 | 0.980 | 0.972 | $-0.16 | 30 |
-| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.957 | 0.979 | $+0.46 | 30 |
+| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.957 | 0.975 | $+0.38 | 30 |
 
 ## Settled
 
@@ -71,4 +71,4 @@ As of 2027-01-01 17:45 UTC. Started 2026-11-10 07:37 UTC.
 
 ## Equity history
 
-171 cycles from 2026-11-10 07:37 UTC to 2027-01-01 17:45 UTC; equity $999.24 → $1,034.86. The longest gap between two cycles was 28.8 hours.
+172 cycles from 2026-11-10 07:37 UTC to 2027-01-01 23:02 UTC; equity $999.24 → $1,034.78. The longest gap between two cycles was 28.8 hours.

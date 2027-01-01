@@ -1,30 +1,31 @@
 # Account status (paper)
 
-As of 2027-01-01 17:46 UTC. Started 2026-11-10 19:18 UTC.
+As of 2027-01-01 23:02 UTC. Started 2026-11-10 19:18 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,016.19 |
+| Equity (positions marked at the bid) | $1,015.30 |
 | Starting bankroll | $1,000.00 |
-| Change | $+16.19 (+1.62%) |
-| Cash | $857.04 |
-| In positions (cost) | $159.21 |
+| Change | $+15.30 (+1.53%) |
+| Cash | $837.05 |
+| In positions (cost) | $179.20 |
 | Realised profit | $+16.25 |
 | Fees paid | $0.81 |
-| Open positions | 8 |
-| Fills | 59 |
+| Open positions | 9 |
+| Fills | 60 |
 | Settled positions | 51 |
 
 ## Open positions
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? | No | 20.6 | 0.971 | 0.980 | $+0.20 | -2 |
-| Will "The Adventures of Cliff Booth" be nominated for Best Picture at  | No | 20.7 | 0.968 | 0.961 | $-0.15 | 19 |
-| Marco Rubio out as Secretary of State by January 31, 2027? | No | 20.8 | 0.960 | 0.968 | $+0.16 | 30 |
-| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.978 | 0.981 | $+0.06 | 30 |
+| Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? | No | 20.6 | 0.971 | 0.970 | $-0.01 | -2 |
+| Will "The Adventures of Cliff Booth" be nominated for Best Picture at  | No | 20.7 | 0.968 | 0.960 | $-0.17 | 19 |
+| Marco Rubio out as Secretary of State by January 31, 2027? | No | 20.8 | 0.960 | 0.957 | $-0.07 | 30 |
+| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.978 | 0.977 | $-0.02 | 30 |
 | Will the average Ornn H200 rental price in January 2027 be above $7.50 | No | 20.4 | 0.978 | 0.977 | $-0.02 | 30 |
-| Will Israel have an Alternate Prime Minister by February 28, 2027? | No | 20.5 | 0.975 | 0.972 | $-0.07 | 58 |
+| Will the average Ornn H100 rental price in February 2027 be above $3.8 | No | 20.8 | 0.960 | 0.959 | $-0.02 | 58 |
+| Will Israel have an Alternate Prime Minister by February 28, 2027? | No | 20.5 | 0.975 | 0.956 | $-0.39 | 58 |
 | Will the average Ornn B300 rental price in February 2027 be above $14. | No | 20.0 | 0.960 | 0.950 | $-0.20 | 58 |
 | Will the average Ornn B200 rental price in February 2027 be above $11. | No | 20.9 | 0.958 | 0.956 | $-0.04 | 58 |
 
@@ -54,7 +55,6 @@ As of 2027-01-01 17:46 UTC. Started 2026-11-10 19:18 UTC.
 
 | When | Market | Side | Price | Size | Fee |
 |---|---|---|---:|---:|---:|
-| 2026-12-01 12:47 UTC | Will Donald Trump attend a US x Iran diplomatic meeting by D | BUY | 0.960 | 20.8 | 0.0000 |
 | 2026-12-01 12:47 UTC | Will Lee Zeldin leave the Trump administration before 2027? | BUY | 0.955 | 20.9 | 0.0090 |
 | 2026-12-01 12:47 UTC | Will Russia capture Serhiivka by December 31? | BUY | 0.964 | 20.7 | 0.0000 |
 | 2026-12-01 12:47 UTC | Aryeh Deri out as Shas Leader by December 31? | BUY | 0.960 | 20.8 | 0.0000 |
@@ -69,7 +69,8 @@ As of 2027-01-01 17:46 UTC. Started 2026-11-10 19:18 UTC.
 | 2027-01-01 09:29 UTC | Will Israel have an Alternate Prime Minister by February 28, | BUY | 0.975 | 20.5 | 0.0050 |
 | 2027-01-01 17:45 UTC | Will the average Ornn B200 rental price in February 2027 be  | BUY | 0.958 | 20.9 | 0.0000 |
 | 2027-01-01 17:45 UTC | Will the average Ornn B300 rental price in February 2027 be  | BUY | 0.960 | 20.0 | 0.0000 |
+| 2027-01-01 23:02 UTC | Will the average Ornn H100 rental price in February 2027 be  | BUY | 0.960 | 20.8 | 0.0000 |
 
 ## Equity history
 
-166 cycles from 2026-11-10 19:18 UTC to 2027-01-01 17:45 UTC; equity $997.69 → $1,016.19. The longest gap between two cycles was 28.8 hours.
+167 cycles from 2026-11-10 19:18 UTC to 2027-01-01 23:02 UTC; equity $997.69 → $1,015.30. The longest gap between two cycles was 28.8 hours.

@@ -1,32 +1,31 @@
 # Account status (paper)
 
-As of 2027-01-01 17:45 UTC. Started 2026-11-10 07:39 UTC.
+As of 2027-01-01 23:02 UTC. Started 2026-11-10 07:39 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $986.58 |
+| Equity (positions marked at the bid) | $980.96 |
 | Starting bankroll | $1,000.00 |
-| Change | $-13.42 (-1.34%) |
-| Cash | $818.58 |
-| In positions (cost) | $159.96 |
-| Realised profit | $-21.46 |
+| Change | $-19.04 (-1.90%) |
+| Cash | $840.80 |
+| In positions (cost) | $139.97 |
+| Realised profit | $-19.24 |
 | Fees paid | $0.00 |
-| Open positions | 8 |
+| Open positions | 7 |
 | Fills | 67 |
-| Settled positions | 56 |
+| Settled positions | 57 |
 
 ## Open positions
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 21.7 | 0.920 | 0.997 | $+1.67 | -1 |
-| US strike on Colombia by December 31? | No | 21.7 | 0.920 | 0.999 | $+1.72 | -1 |
-| Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No | 22.5 | 0.890 | 0.907 | $+0.38 | -1 |
-| NATO x Russia military clash by December 31, 2026? | No | 22.2 | 0.900 | 0.999 | $+2.20 | -1 |
-| Houthis capture Taiz city by December 31? | No | 22.2 | 0.900 | 0.983 | $+1.84 | -1 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 21.7 | 0.920 | 0.999 | $+1.72 | -1 |
+| US strike on Colombia by December 31? | No | 21.7 | 0.920 | 0.995 | $+1.63 | -1 |
+| Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No | 22.5 | 0.890 | 0.980 | $+2.02 | -1 |
+| Houthis capture Taiz city by December 31? | No | 22.2 | 0.900 | 0.956 | $+1.24 | -1 |
 | Will the average Ornn B300 rental price in January 2027 be above $11.0 | No | 21.7 | 0.920 | 0.930 | $+0.22 | 30 |
-| Iran leadership change by January 31, 2027? | No | 21.6 | 0.924 | 0.902 | $-0.48 | 30 |
-| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.956 | 0.979 | $+0.48 | 30 |
+| Iran leadership change by January 31, 2027? | No | 21.6 | 0.924 | 0.599 | $-7.03 | 30 |
+| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.956 | 0.975 | $+0.40 | 30 |
 
 ## Resting orders
 
@@ -40,14 +39,14 @@ As of 2027-01-01 17:45 UTC. Started 2026-11-10 07:39 UTC.
 | Will the average Ornn H100 rental price in February 2027 be above $3.4 | BUY No | 0.920 | 21.7 | 0.0 |
 | Will the average Ornn B300 rental price in February 2027 be above $13. | BUY No | 0.940 | 21.3 | 0.0 |
 | Will the average Ornn H200 rental price in February 2027 be above $7.0 | BUY No | 0.900 | 22.2 | 0.0 |
+| US announces end of Iranian blockade by January 31, 2027? | BUY No | 0.900 | 22.2 | 0.0 |
 
 ## Settled
 
-56 positions settled: 51 won, 5 lost, net $-21.46.
+57 positions settled: 52 won, 5 lost, net $-19.24.
 
 | When | Market | Payoff | Profit |
 |---|---|---:|---:|
-| 2027-01-01 09:29 UTC | Will there be at least 10000 measles cases in the U.S. in 2026? | 1.0 | $+0.92 |
 | 2027-01-01 09:29 UTC | Insurrection Act invoked by December 31? | 1.0 | $+1.28 |
 | 2027-01-01 09:29 UTC | Will Samuel Alito announce his retirement by December 31, 2026? | 1.0 | $+0.88 |
 | 2027-01-01 09:29 UTC | Will Russia capture Dobropillia by December 31, 2026? | 1.0 | $+2.22 |
@@ -62,6 +61,7 @@ As of 2027-01-01 17:45 UTC. Started 2026-11-10 07:39 UTC.
 | 2027-01-01 17:45 UTC | Will a new country join the Abraham Accords before 2027? | 1.0 | $+2.17 |
 | 2027-01-01 17:45 UTC | Will Half-Life 3 be announced before 2027? | 1.0 | $+1.74 |
 | 2027-01-01 17:45 UTC | Next US-Iran senior diplomatic meeting by December 31, 2026? | 1.0 | $+2.22 |
+| 2027-01-01 23:02 UTC | NATO x Russia military clash by December 31, 2026? | 1.0 | $+2.22 |
 
 ## Latest fills
 
@@ -85,4 +85,4 @@ As of 2027-01-01 17:45 UTC. Started 2026-11-10 07:39 UTC.
 
 ## Equity history
 
-171 cycles from 2026-11-10 07:39 UTC to 2027-01-01 17:45 UTC; equity $1,000.00 → $986.58. The longest gap between two cycles was 28.8 hours.
+172 cycles from 2026-11-10 07:39 UTC to 2027-01-01 23:02 UTC; equity $1,000.00 → $980.96. The longest gap between two cycles was 28.8 hours.
