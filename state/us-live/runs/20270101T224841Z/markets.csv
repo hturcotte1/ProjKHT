@@ -1,0 +1,4 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20270101T224841Z,aec-utr-kosdor-vaseva-2026-12-31,utr-kosdor-vaseva-2026-12-31,Dorian Kos vs. Evan Vasiliadis,1798843721.6,1798844400.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
+20270101T224841Z,aec-utr-permat-gaacor-2027-01-02,utr-permat-gaacor-2027-01-02,Mathieu Perchicot vs. Corey Gaal,1798843721.6,1798844400.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
+20270101T224841Z,aec-utr-fercha-beajer-2027-01-02,utr-fercha-beajer-2027-01-02,Chase Ferguson vs. Jeremy Beale,1798843721.6,1798844400.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
