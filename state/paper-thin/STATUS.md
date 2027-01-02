@@ -1,33 +1,34 @@
 # Account status (paper)
 
-As of 2027-01-02 03:27 UTC. Started 2026-11-10 19:18 UTC.
+As of 2027-01-02 10:52 UTC. Started 2026-11-10 19:18 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,015.20 |
+| Equity (positions marked at the bid) | $1,015.75 |
 | Starting bankroll | $1,000.00 |
-| Change | $+15.20 (+1.52%) |
-| Cash | $837.05 |
-| In positions (cost) | $179.20 |
+| Change | $+15.75 (+1.57%) |
+| Cash | $817.05 |
+| In positions (cost) | $199.20 |
 | Realised profit | $+16.25 |
-| Fees paid | $0.81 |
-| Open positions | 9 |
-| Fills | 60 |
+| Fees paid | $0.82 |
+| Open positions | 10 |
+| Fills | 61 |
 | Settled positions | 51 |
 
 ## Open positions
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? | No | 20.6 | 0.971 | 0.970 | $-0.01 | -2 |
-| Will "The Adventures of Cliff Booth" be nominated for Best Picture at  | No | 20.7 | 0.968 | 0.961 | $-0.15 | 19 |
-| Marco Rubio out as Secretary of State by January 31, 2027? | No | 20.8 | 0.960 | 0.958 | $-0.05 | 30 |
-| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.978 | 0.970 | $-0.16 | 30 |
-| Will the average Ornn H200 rental price in January 2027 be above $7.50 | No | 20.4 | 0.978 | 0.978 | $+0.00 | 30 |
-| Will the average Ornn H100 rental price in February 2027 be above $3.8 | No | 20.8 | 0.960 | 0.961 | $+0.02 | 58 |
-| Will Israel have an Alternate Prime Minister by February 28, 2027? | No | 20.5 | 0.975 | 0.953 | $-0.46 | 58 |
+| Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? | No | 20.6 | 0.971 | 0.976 | $+0.11 | -2 |
+| Will "The Adventures of Cliff Booth" be nominated for Best Picture at  | No | 20.7 | 0.968 | 0.972 | $+0.08 | 19 |
+| Howard Lutnick out as Secretary of Commerce by January 31, 2027? | No | 20.8 | 0.963 | 0.943 | $-0.42 | 30 |
+| Marco Rubio out as Secretary of State by January 31, 2027? | No | 20.8 | 0.960 | 0.968 | $+0.16 | 30 |
+| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.978 | 0.973 | $-0.10 | 30 |
+| Will the average Ornn H200 rental price in January 2027 be above $7.50 | No | 20.4 | 0.978 | 0.980 | $+0.04 | 30 |
+| Will the average Ornn H100 rental price in February 2027 be above $3.8 | No | 20.8 | 0.960 | 0.962 | $+0.04 | 58 |
+| Will Israel have an Alternate Prime Minister by February 28, 2027? | No | 20.5 | 0.975 | 0.957 | $-0.37 | 58 |
 | Will the average Ornn B300 rental price in February 2027 be above $14. | No | 20.0 | 0.960 | 0.950 | $-0.20 | 58 |
-| Will the average Ornn B200 rental price in February 2027 be above $11. | No | 20.9 | 0.958 | 0.956 | $-0.04 | 58 |
+| Will the average Ornn B200 rental price in February 2027 be above $11. | No | 20.9 | 0.958 | 0.966 | $+0.17 | 58 |
 
 ## Settled
 
@@ -55,7 +56,6 @@ As of 2027-01-02 03:27 UTC. Started 2026-11-10 19:18 UTC.
 
 | When | Market | Side | Price | Size | Fee |
 |---|---|---|---:|---:|---:|
-| 2026-12-01 12:47 UTC | Will Lee Zeldin leave the Trump administration before 2027? | BUY | 0.955 | 20.9 | 0.0090 |
 | 2026-12-01 12:47 UTC | Will Russia capture Serhiivka by December 31? | BUY | 0.964 | 20.7 | 0.0000 |
 | 2026-12-01 12:47 UTC | Aryeh Deri out as Shas Leader by December 31? | BUY | 0.960 | 20.8 | 0.0000 |
 | 2026-12-02 09:03 UTC | Will the Fed’s upper bound reach 4.5% or higher before 2027? | BUY | 0.956 | 6.5 | 0.0027 |
@@ -70,7 +70,8 @@ As of 2027-01-02 03:27 UTC. Started 2026-11-10 19:18 UTC.
 | 2027-01-01 17:45 UTC | Will the average Ornn B200 rental price in February 2027 be  | BUY | 0.958 | 20.9 | 0.0000 |
 | 2027-01-01 17:45 UTC | Will the average Ornn B300 rental price in February 2027 be  | BUY | 0.960 | 20.0 | 0.0000 |
 | 2027-01-01 23:02 UTC | Will the average Ornn H100 rental price in February 2027 be  | BUY | 0.960 | 20.8 | 0.0000 |
+| 2027-01-02 10:52 UTC | Howard Lutnick out as Secretary of Commerce by January 31, 2 | BUY | 0.963 | 20.8 | 0.0074 |
 
 ## Equity history
 
-168 cycles from 2026-11-10 19:18 UTC to 2027-01-02 03:27 UTC; equity $997.69 → $1,015.20. The longest gap between two cycles was 28.8 hours.
+169 cycles from 2026-11-10 19:18 UTC to 2027-01-02 10:52 UTC; equity $997.69 → $1,015.75. The longest gap between two cycles was 28.8 hours.

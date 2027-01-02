@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2027-01-02 03:27 UTC. Started 2026-11-10 07:37 UTC.
+As of 2027-01-02 10:52 UTC. Started 2026-11-10 07:37 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,034.14 |
+| Equity (positions marked at the bid) | $1,034.63 |
 | Starting bankroll | $1,000.00 |
-| Change | $+34.14 (+3.41%) |
+| Change | $+34.63 (+3.46%) |
 | Cash | $889.98 |
 | In positions (cost) | $142.75 |
 | Realised profit | $+32.73 |
@@ -19,14 +19,14 @@ As of 2027-01-02 03:27 UTC. Started 2026-11-10 07:37 UTC.
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.998 | $+0.79 | -1 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 20.8 | 0.960 | 0.998 | $+0.79 | -2 |
 | Will inflation reach more than 5% in 2026? | No | 20.8 | 0.962 | 0.997 | $+0.73 | -1 |
-| Will the average Ornn H200 rental price in January 2027 be above $6.50 | No | 18.7 | 0.959 | 0.961 | $+0.04 | 30 |
+| Will the average Ornn H200 rental price in January 2027 be above $6.50 | No | 18.7 | 0.959 | 0.964 | $+0.09 | 30 |
 | Will the average Ornn H100 rental price in January 2027 be above $3.10 | No | 5.0 | 0.963 | 0.966 | $+0.02 | 30 |
-| Will the average Ornn B300 rental price in January 2027 be above $12.0 | No | 20.7 | 0.965 | 0.979 | $+0.29 | 30 |
-| Tesla and SpaceX merger officially announced by January 31, 2027? | No | 20.4 | 0.980 | 0.972 | $-0.16 | 30 |
-| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.977 | 0.970 | $-0.14 | 30 |
-| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.957 | 0.950 | $-0.15 | 30 |
+| Will the average Ornn B300 rental price in January 2027 be above $12.0 | No | 20.7 | 0.965 | 0.978 | $+0.27 | 30 |
+| Tesla and SpaceX merger officially announced by January 31, 2027? | No | 20.4 | 0.980 | 0.974 | $-0.12 | 30 |
+| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.977 | 0.973 | $-0.08 | 30 |
+| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.957 | 0.967 | $+0.21 | 30 |
 
 ## Settled
 
@@ -72,4 +72,4 @@ As of 2027-01-02 03:27 UTC. Started 2026-11-10 07:37 UTC.
 
 ## Equity history
 
-173 cycles from 2026-11-10 07:37 UTC to 2027-01-02 03:27 UTC; equity $999.24 → $1,034.14. The longest gap between two cycles was 28.8 hours.
+174 cycles from 2026-11-10 07:37 UTC to 2027-01-02 10:52 UTC; equity $999.24 → $1,034.63. The longest gap between two cycles was 28.8 hours.

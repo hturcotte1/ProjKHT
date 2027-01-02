@@ -427,3 +427,4 @@
 {"action": "screened", "by_limit": {"event": 2, "theme 'tech'": 3}, "count": 5, "ts": 1798844528.2863228}
 {"action": "screened", "by_limit": {"event": 2, "theme 'tech'": 3}, "count": 5, "ts": 1798860441.7013083}
 {"action": "order", "dte": 30.063637716339695, "edge": 0.009670076467756306, "filled": 20.44, "kind": "TAKER", "market_id": 7523883, "order_id": "paper-215", "p_win": 0.9876700764677563, "price": 0.978, "reason": "US-Iran Nuclear Deal by January 31, 2027? | buy 'No' at 0.978, est. 0.988, edge 0.97c, 30d", "side": "BUY", "size": 20.44, "status": "FILLED", "ts": 1798860441.7013083}
+{"action": "screened", "by_limit": {"event": 3, "theme 'tech'": 3}, "count": 6, "ts": 1798887124.7092102}

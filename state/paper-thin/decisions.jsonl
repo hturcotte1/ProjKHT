@@ -368,3 +368,5 @@
 {"action": "blocked", "market_id": 7290242, "reason": "Will the average Ornn H100 rental price in February 2027 be  | buy 'No' at 0.979, est. 0.985, edge 0.63c, 58d", "ts": 1798844536.380872, "why": "event exposure 39.99 above cap 25.00"}
 {"action": "blocked", "market_id": 7290241, "reason": "Will the average Ornn H100 rental price in February 2027 be  | buy 'No' at 0.980, est. 0.986, edge 0.61c, 58d", "ts": 1798844536.380872, "why": "event exposure 39.99 above cap 25.00"}
 {"action": "screened", "by_limit": {"event": 3, "ranged too far": 1}, "count": 4, "ts": 1798860454.4219022}
+{"action": "screened", "by_limit": {"event": 3}, "count": 3, "ts": 1798887133.222207}
+{"action": "order", "dte": 29.754708076307068, "edge": 0.012955965773978173, "filled": 20.76, "kind": "TAKER", "market_id": 7751490, "order_id": "paper-212", "p_win": 0.9759559657739781, "price": 0.963, "reason": "Howard Lutnick out as Secretary of Commerce by January 31, 2 | buy 'No' at 0.963, est. 0.976, edge 1.26c, 30d", "side": "BUY", "size": 20.76, "status": "FILLED", "ts": 1798887133.222207}
