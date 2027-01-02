@@ -1,0 +1,6 @@
+run,slug,event,title,first_seen,start_first,dayof_program,dayof_pool,dayof_target,dayof_discount,dayof_max_spread,live_program,live_pool,live_target,live_discount,live_max_spread
+20270102T035106Z,aec-utr-winhug-vujste-2027-01-02,utr-winhug-vujste-2027-01-02,Hugh Winter vs. Stefan Vujic,1798861866.2,1798855200.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
+20270102T035106Z,aec-utr-ohwyui-ishazu-2027-01-02,utr-ohwyui-ishazu-2027-01-02,Yui Ohwaki vs. Azusa Ishii,1798861866.2,1798857000.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
+20270102T035106Z,aec-utr-pesali-sugyun-2027-01-02,utr-pesali-sugyun-2027-01-02,Alice Pesci vs. Yuna Sugiyama,1798861866.2,1798851600.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
+20270102T035106Z,aec-utr-furmic-wadnan-2027-01-02,utr-furmic-wadnan-2027-01-02,Michiru Furuya vs. Nanayo Wada,1798861866.2,1798860600.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
+20270102T035106Z,aec-utr-suzeit-endkan-2027-01-02,utr-suzeit-endkan-2027-01-02,Eita Suzuki vs. Kango Endoh,1798861866.2,1798857600.0,utr_moneyline_day_of_20270101,6.0,250.0,0.35,,utr_moneyline_live_20270101,30.0,500.0,0.3,
