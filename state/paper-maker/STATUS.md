@@ -1,31 +1,32 @@
 # Account status (paper)
 
-As of 2027-01-01 23:02 UTC. Started 2026-11-10 07:39 UTC.
+As of 2027-01-02 03:27 UTC. Started 2026-11-10 07:39 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $980.96 |
+| Equity (positions marked at the bid) | $974.35 |
 | Starting bankroll | $1,000.00 |
-| Change | $-19.04 (-1.90%) |
-| Cash | $840.80 |
-| In positions (cost) | $139.97 |
+| Change | $-25.65 (-2.56%) |
+| Cash | $820.80 |
+| In positions (cost) | $159.96 |
 | Realised profit | $-19.24 |
 | Fees paid | $0.00 |
-| Open positions | 7 |
-| Fills | 67 |
+| Open positions | 8 |
+| Fills | 68 |
 | Settled positions | 57 |
 
 ## Open positions
 
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
-| Russia x Ukraine ceasefire by December 31, 2026? | No | 21.7 | 0.920 | 0.999 | $+1.72 | -1 |
+| Russia x Ukraine ceasefire by December 31, 2026? | No | 21.7 | 0.920 | 0.998 | $+1.69 | -1 |
 | US strike on Colombia by December 31? | No | 21.7 | 0.920 | 0.995 | $+1.63 | -1 |
-| Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No | 22.5 | 0.890 | 0.980 | $+2.02 | -1 |
-| Houthis capture Taiz city by December 31? | No | 22.2 | 0.900 | 0.956 | $+1.24 | -1 |
+| Next Russia-Ukraine senior diplomatic meeting by December 31, 2026? | No | 22.5 | 0.890 | 0.999 | $+2.45 | -1 |
+| Houthis capture Taiz city by December 31? | No | 22.2 | 0.900 | 0.972 | $+1.60 | -1 |
+| US announces end of Iranian blockade by January 31, 2027? | No | 22.2 | 0.900 | 0.890 | $-0.22 | 30 |
 | Will the average Ornn B300 rental price in January 2027 be above $11.0 | No | 21.7 | 0.920 | 0.930 | $+0.22 | 30 |
-| Iran leadership change by January 31, 2027? | No | 21.6 | 0.924 | 0.599 | $-7.03 | 30 |
-| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.956 | 0.975 | $+0.40 | 30 |
+| Iran leadership change by January 31, 2027? | No | 21.6 | 0.924 | 0.293 | $-13.65 | 30 |
+| Cuban regime falls by January 31, 2027? | No | 20.9 | 0.956 | 0.950 | $-0.13 | 30 |
 
 ## Resting orders
 
@@ -39,7 +40,7 @@ As of 2027-01-01 23:02 UTC. Started 2026-11-10 07:39 UTC.
 | Will the average Ornn H100 rental price in February 2027 be above $3.4 | BUY No | 0.920 | 21.7 | 0.0 |
 | Will the average Ornn B300 rental price in February 2027 be above $13. | BUY No | 0.940 | 21.3 | 0.0 |
 | Will the average Ornn H200 rental price in February 2027 be above $7.0 | BUY No | 0.900 | 22.2 | 0.0 |
-| US announces end of Iranian blockade by January 31, 2027? | BUY No | 0.900 | 22.2 | 0.0 |
+| US-Iran Nuclear Deal by January 31, 2027? | BUY No | 0.970 | 20.6 | 0.0 |
 
 ## Settled
 
@@ -67,7 +68,6 @@ As of 2027-01-01 23:02 UTC. Started 2026-11-10 07:39 UTC.
 
 | When | Market | Side | Price | Size | Fee |
 |---|---|---|---:|---:|---:|
-| 2026-12-04 21:42 UTC | Next US-Iran senior diplomatic meeting by December 31, 2026? | BUY | 0.900 | 22.2 | 0.0000 |
 | 2026-12-04 23:10 UTC | Iran full airspace closure by December 15, 2026? | BUY | 0.958 | 20.9 | 0.0000 |
 | 2026-12-04 20:16 UTC | Houthis capture Taiz city by December 31? | BUY | 0.900 | 22.2 | 0.0000 |
 | 2026-12-05 23:45 UTC | Kash Patel out by December 31? | BUY | 0.929 | 21.5 | 0.0000 |
@@ -82,7 +82,8 @@ As of 2027-01-01 23:02 UTC. Started 2026-11-10 07:39 UTC.
 | 2026-12-31 21:32 UTC | Cuban regime falls by January 31, 2027? | BUY | 0.956 | 20.9 | 0.0000 |
 | 2027-01-01 09:47 UTC | Iran leadership change by January 31, 2027? | BUY | 0.924 | 21.6 | 0.0000 |
 | 2027-01-01 10:59 UTC | Will the average Ornn B300 rental price in January 2027 be a | BUY | 0.920 | 21.7 | 0.0000 |
+| 2027-01-01 23:08 UTC | US announces end of Iranian blockade by January 31, 2027? | BUY | 0.900 | 22.2 | 0.0000 |
 
 ## Equity history
 
-172 cycles from 2026-11-10 07:39 UTC to 2027-01-01 23:02 UTC; equity $1,000.00 → $980.96. The longest gap between two cycles was 28.8 hours.
+173 cycles from 2026-11-10 07:39 UTC to 2027-01-02 03:27 UTC; equity $1,000.00 → $974.35. The longest gap between two cycles was 28.8 hours.

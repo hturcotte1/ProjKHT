@@ -1,12 +1,12 @@
 # Account status (paper)
 
-As of 2027-01-01 23:02 UTC. Started 2026-11-10 19:18 UTC.
+As of 2027-01-02 03:27 UTC. Started 2026-11-10 19:18 UTC.
 
 | | |
 |---|---|
-| Equity (positions marked at the bid) | $1,015.30 |
+| Equity (positions marked at the bid) | $1,015.20 |
 | Starting bankroll | $1,000.00 |
-| Change | $+15.30 (+1.53%) |
+| Change | $+15.20 (+1.52%) |
 | Cash | $837.05 |
 | In positions (cost) | $179.20 |
 | Realised profit | $+16.25 |
@@ -20,12 +20,12 @@ As of 2027-01-01 23:02 UTC. Started 2026-11-10 19:18 UTC.
 | Market | Holding | Shares | Avg cost | Bid now | Unrealised | Days to end |
 |---|---|---:|---:|---:|---:|---:|
 | Will Billie Eilish have a #1 song on the Billboard Hot 100 in 2026? | No | 20.6 | 0.971 | 0.970 | $-0.01 | -2 |
-| Will "The Adventures of Cliff Booth" be nominated for Best Picture at  | No | 20.7 | 0.968 | 0.960 | $-0.17 | 19 |
-| Marco Rubio out as Secretary of State by January 31, 2027? | No | 20.8 | 0.960 | 0.957 | $-0.07 | 30 |
-| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.978 | 0.977 | $-0.02 | 30 |
-| Will the average Ornn H200 rental price in January 2027 be above $7.50 | No | 20.4 | 0.978 | 0.977 | $-0.02 | 30 |
-| Will the average Ornn H100 rental price in February 2027 be above $3.8 | No | 20.8 | 0.960 | 0.959 | $-0.02 | 58 |
-| Will Israel have an Alternate Prime Minister by February 28, 2027? | No | 20.5 | 0.975 | 0.956 | $-0.39 | 58 |
+| Will "The Adventures of Cliff Booth" be nominated for Best Picture at  | No | 20.7 | 0.968 | 0.961 | $-0.15 | 19 |
+| Marco Rubio out as Secretary of State by January 31, 2027? | No | 20.8 | 0.960 | 0.958 | $-0.05 | 30 |
+| US-Iran Nuclear Deal by January 31, 2027? | No | 20.4 | 0.978 | 0.970 | $-0.16 | 30 |
+| Will the average Ornn H200 rental price in January 2027 be above $7.50 | No | 20.4 | 0.978 | 0.978 | $+0.00 | 30 |
+| Will the average Ornn H100 rental price in February 2027 be above $3.8 | No | 20.8 | 0.960 | 0.961 | $+0.02 | 58 |
+| Will Israel have an Alternate Prime Minister by February 28, 2027? | No | 20.5 | 0.975 | 0.953 | $-0.46 | 58 |
 | Will the average Ornn B300 rental price in February 2027 be above $14. | No | 20.0 | 0.960 | 0.950 | $-0.20 | 58 |
 | Will the average Ornn B200 rental price in February 2027 be above $11. | No | 20.9 | 0.958 | 0.956 | $-0.04 | 58 |
 
@@ -73,4 +73,4 @@ As of 2027-01-01 23:02 UTC. Started 2026-11-10 19:18 UTC.
 
 ## Equity history
 
-167 cycles from 2026-11-10 19:18 UTC to 2027-01-01 23:02 UTC; equity $997.69 → $1,015.30. The longest gap between two cycles was 28.8 hours.
+168 cycles from 2026-11-10 19:18 UTC to 2027-01-02 03:27 UTC; equity $997.69 → $1,015.20. The longest gap between two cycles was 28.8 hours.
